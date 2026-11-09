@@ -1,0 +1,14 @@
+# R/RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data (download from Kaggle, then run 01_clean_data.R)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# macOS
+.DS_Store
+._*
