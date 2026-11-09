@@ -1,7 +1,13 @@
 # What's Cooking? Predicting Cuisine from Ingredients
 
 Final project for CSC 3220, Fundamentals of Data Science, Tennessee Tech.
-Team 6: Avery Abad, Roozbeh Davoodi, Darby Keen, Ashley Smutnik, Teagan Tobias.
+
+Team 6 members: 
+* Avery Abad
+* Roozbeh Davoodi
+* Darby Keen
+* Ashley Smutnik
+* Teagan Tobias
  
 We predict a recipe's cuisine (20 classes) from its list of ingredients using machine learning models in R.
  
