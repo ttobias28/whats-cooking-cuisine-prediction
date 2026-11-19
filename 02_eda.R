@@ -31,8 +31,9 @@ p1 <- recipes %>%
   geom_col(fill = "palevioletred1") +
   labs(title = "Number of recipes per cuisine",
        x = "Number of recipes", y = "Cuisine") +
-  theme_minimal()
-ggsave("figures/fig1_recipes_per_cuisine.png", p1, width = 6, height = 4.5, dpi = 300)
+  theme_minimal(base_size = 15) +
+  theme(plot.title.position = "plot")
+ggsave("figures/fig1_recipes_per_cuisine.png", p1, width = 7.5, height = 5, dpi = 300)
 
 # Figure 2: ingredients per recipe, by cuisine
 p2 <- recipes %>%
@@ -41,8 +42,9 @@ p2 <- recipes %>%
   geom_boxplot(fill = "pink1", outlier.size = 0.5) +
   labs(title = "Number of ingredients per recipe, by cuisine",
        x = "Number of ingredients per recipe", y = "Cuisine") +
-  theme_minimal()
-ggsave("figures/fig2_ingredients_per_recipe.png", p2, width = 6, height = 4.5, dpi = 300)
+  theme_minimal(base_size = 15) +
+  theme(plot.title.position = "plot")
+ggsave("figures/fig2_ingredients_per_recipe.png", p2, width = 7.5, height = 5, dpi = 300)
 
 # Figure 3: 20 most common ingredients overall
 ingr_freq <- recipes %>%
@@ -58,8 +60,9 @@ p3 <- ingr_freq %>%
   geom_col(fill = "palevioletred1") +
   labs(title = "20 most common ingredients",
        x = "Number of recipes containing the ingredient", y = "Ingredient") +
-  theme_minimal()
-ggsave("figures/fig3_top_ingredients.png", p3, width = 6, height = 4.5, dpi = 300)
+  theme_minimal(base_size = 15) +
+  theme(plot.title.position = "plot")
+ggsave("figures/fig3_top_ingredients.png", p3, width = 7.5, height = 5, dpi = 300)
 
 # Figure 4: most distinctive ingredients for six cuisines
 
@@ -93,7 +96,8 @@ p4 <- distinctive %>%
   scale_y_discrete(labels = function(x) sub("___.*", "", x)) +
   labs(title = "Most distinctive ingredients for six cuisines",
        x = "Lift (times more common than in all recipes)", y = "Ingredient") +
-  theme_minimal()
-ggsave("figures/fig4_distinctive_ingredients.png", p4, width = 7, height = 5, dpi = 300)
+  theme_minimal(base_size = 15) +
+  theme(plot.title.position = "plot")
+ggsave("figures/fig4_distinctive_ingredients.png", p4, width = 8, height = 5.5, dpi = 300)
 
 cat("Figures saved to figures/\n")
