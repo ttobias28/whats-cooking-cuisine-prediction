@@ -1,0 +1,2 @@
+model,variant,owner,package,package_version,settings,n_features,cv_seconds,fit_seconds,predict_seconds,threads,r_version,date,notes
+xgb,top300,Your Name,xgboost,3.2.1.1,"eta = 0.1, max_depth = 6, nrounds = 468, subsample = 0.8, colsample_bytree = 0.5",301,343.8,10.6,1.87,8,4.5.2,2026-11-24,

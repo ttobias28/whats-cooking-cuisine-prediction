@@ -1,0 +1,4 @@
+setting,max_depth,nrounds,cv_accuracy,cv_sd,chosen
+"max_depth = 4, 699 rounds",4,699,0.6810713023070596,0.0031043864765955575,FALSE
+"max_depth = 6, 468 rounds",6,468,0.6832394732969187,0.002399678445980555,TRUE
+"max_depth = 8, 341 rounds",8,341,0.6822964823159722,0.003239009856529151,FALSE
