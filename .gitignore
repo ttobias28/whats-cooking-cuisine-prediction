@@ -9,10 +9,6 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
-# Fitted model objects (can be hundreds of MB; rebuild by rerunning the script)
-models/
-*.model
-
 # macOS
 .DS_Store
 ._*
