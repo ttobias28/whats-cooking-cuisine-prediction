@@ -1,0 +1,2 @@
+model,variant,owner,package,package_version,settings,n_features,cv_seconds,fit_seconds,predict_seconds,threads,r_version,date,notes
+tree,top300,Avery Abad,rpart,4.1.27,"cp = 0.00053, 72 splits",301,39.6,7.7,0.1,1,4.6.1,2026-11-23,17 of 20 cuisines ever predicted in CV
