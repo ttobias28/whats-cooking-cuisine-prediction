@@ -1,0 +1,2 @@
+model,variant,owner,package,package_version,settings,n_features,cv_seconds,fit_seconds,predict_seconds,threads,r_version,date,notes
+forest,top300,Roozbeh Davoodi,ranger,0.18.0,"num.trees = 500, mtry = 35",301,1120.9,87.8,2.01,8,4.6.1,2026-11-25,OOB error 0.352
