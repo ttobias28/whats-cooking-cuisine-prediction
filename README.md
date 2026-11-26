@@ -74,7 +74,7 @@ Each model is tuned on the shared folds, refit on the full training set, and use
 | `session_<model>_<variant>.txt` | `sessionInfo()` from the run |
 
 ## How to run
-1. Use R 4.6.1 or newer, and open the project folder in RStudio.
+1. Use R 4.5 or newer (we used 4.5.2–4.6.1), and open the project folder in RStudio.
 2. Install the packages once:
    ```r
    install.packages(c("tidyverse", "jsonlite", "stringi", "janitor", "rsample"))
