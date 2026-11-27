@@ -1,18 +1,23 @@
 # 06_tree.R
-# Decision tree (rpart). Grows a deep tree (cp = 0.0005) and prunes it to the
+# Decision tree (rpart). Grows a deep tree (cp = CP_MIN) and prunes it to the
 # cp with the lowest CV error on the shared folds.
+# CP_MIN was 0.0005, but CV error was still falling at that floor (best cp = the
+# last rows of the table), so the grid didn't reach the real optimum. Lowered.
 # Run after 01_clean_data.R and 03_setup_modeling.R.
 
 source("helpers.R"); library(rpart); library(rpart.plot)
 s <- load_split("top300")
 train_df <- select(s$train, -id)
+CP_MIN <- 0.0001   # if the check below warns, lower this again (e.g. 0.00003)
 
 cv_seconds <- system.time(
   big <- rpart(cuisine ~ ., data = train_df, method = "class",
-               control = rpart.control(cp = 0.0005, xval = s$fold))   # shared folds, not rpart's own
+               control = rpart.control(cp = CP_MIN, xval = s$fold))   # shared folds, not rpart's own
 )[["elapsed"]]
 cpt <- as_tibble(big$cptable)
 best <- which.min(cpt$xerror)
+if (best >= nrow(cpt) - 1)
+  warning("Best cp is at the bottom of the grid; CV error may still be falling. Lower CP_MIN and rerun.", call. = FALSE)
 root_err <- 1 - max(prop.table(table(s$train$cuisine)))   # xerror is relative to this
 tuning <- cpt %>% mutate(setting = sprintf("cp = %.5f (%d splits)", CP, nsplit),
                          cv_accuracy = 1 - xerror * root_err, chosen = row_number() == best)
@@ -23,7 +28,7 @@ cv_pred <- levels(s$train$cuisine)[xp[, best]]
 
 fit_seconds <- system.time(
   fit <- prune(rpart(cuisine ~ ., data = train_df, method = "class",
-                     control = rpart.control(cp = 0.0005, xval = 0)), cp = cpt$CP[best])
+                     control = rpart.control(cp = CP_MIN, xval = 0)), cp = cpt$CP[best])
 )[["elapsed"]]
 predict_seconds <- system.time(test_pred <- predict(fit, s$test, type = "class"))[["elapsed"]]
 
