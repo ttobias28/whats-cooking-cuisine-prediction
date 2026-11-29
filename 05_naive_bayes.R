@@ -8,7 +8,8 @@ library(naivebayes)
 s <- load_split("top300")
 x <- make_x(s$train, drop_n_ingredients = TRUE)   # Bernoulli needs 0/1 inputs only
 y <- s$train$cuisine
-grid <- c(0.5, 1, 2)                               # Laplace smoothing values (Section III.D)
+grid <- c(0.01, 0.05, 0.1, 0.25, 0.5, 1, 2)       # Laplace smoothing values (Section III.D)
+# 0.5 (the smallest value first tried) won, so the grid now reaches lower to find the real best value
 cv_pred_all <- matrix(NA_character_, nrow(x), length(grid))
 
 # tune on the shared folds
@@ -22,6 +23,7 @@ cv_seconds <- system.time(
 
 acc <- sapply(seq_along(grid), function(j) mean(tapply(cv_pred_all[, j] == y, s$fold, mean)))
 best <- which.max(acc)
+if (best == 1) warning("Best laplace is the smallest value tried; consider adding smaller values.", call. = FALSE)
 tuning <- tibble(setting = paste("laplace =", grid), laplace = grid,
                  cv_accuracy = acc, chosen = seq_along(grid) == best)
 print(tuning)

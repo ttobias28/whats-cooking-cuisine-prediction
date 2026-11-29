@@ -15,14 +15,14 @@ nb,top300,28302,3,italian,italian
 nb,top300,31634,3,brazilian,mexican
 nb,top300,31119,1,italian,italian
 nb,top300,3535,4,jamaican,jamaican
-nb,top300,47028,2,japanese,southern_us
+nb,top300,47028,2,japanese,british
 nb,top300,38112,2,indian,irish
 nb,top300,2646,2,italian,italian
 nb,top300,5206,3,irish,italian
 nb,top300,39267,5,thai,thai
 nb,top300,20591,4,jamaican,jamaican
 nb,top300,70,1,italian,italian
-nb,top300,45839,4,indian,moroccan
+nb,top300,45839,4,indian,indian
 nb,top300,24568,1,italian,italian
 nb,top300,8820,4,italian,italian
 nb,top300,14874,3,indian,indian
@@ -70,7 +70,7 @@ nb,top300,15273,3,italian,italian
 nb,top300,18643,3,french,southern_us
 nb,top300,26498,2,italian,southern_us
 nb,top300,27140,4,japanese,japanese
-nb,top300,23521,4,italian,british
+nb,top300,23521,4,italian,irish
 nb,top300,8791,5,italian,italian
 nb,top300,39391,4,italian,italian
 nb,top300,23147,5,indian,indian
@@ -226,8 +226,8 @@ nb,top300,45906,1,indian,indian
 nb,top300,43317,2,chinese,chinese
 nb,top300,20485,2,italian,french
 nb,top300,15765,5,chinese,chinese
-nb,top300,7382,5,moroccan,russian
-nb,top300,9906,1,indian,indian
+nb,top300,7382,5,moroccan,french
+nb,top300,9906,1,indian,moroccan
 nb,top300,12411,4,japanese,southern_us
 nb,top300,36156,2,indian,indian
 nb,top300,28832,5,thai,filipino
@@ -318,7 +318,7 @@ nb,top300,14864,1,french,spanish
 nb,top300,48165,3,italian,italian
 nb,top300,31918,1,indian,moroccan
 nb,top300,1112,5,italian,italian
-nb,top300,24843,5,indian,russian
+nb,top300,24843,5,indian,british
 nb,top300,31991,2,italian,italian
 nb,top300,20671,5,indian,indian
 nb,top300,27940,4,indian,indian
@@ -337,7 +337,7 @@ nb,top300,13752,4,italian,italian
 nb,top300,7719,4,italian,italian
 nb,top300,45785,1,japanese,japanese
 nb,top300,3301,2,italian,italian
-nb,top300,6231,2,brazilian,mexican
+nb,top300,6231,2,brazilian,brazilian
 nb,top300,1031,2,indian,indian
 nb,top300,957,3,italian,italian
 nb,top300,47016,3,jamaican,jamaican
@@ -462,7 +462,7 @@ nb,top300,4194,3,italian,italian
 nb,top300,12656,5,cajun_creole,cajun_creole
 nb,top300,28242,2,italian,italian
 nb,top300,2974,3,italian,italian
-nb,top300,13195,2,italian,brazilian
+nb,top300,13195,2,italian,indian
 nb,top300,27305,1,chinese,chinese
 nb,top300,2760,4,italian,italian
 nb,top300,196,5,korean,chinese
@@ -480,11 +480,11 @@ nb,top300,39568,4,italian,italian
 nb,top300,1333,4,italian,italian
 nb,top300,46189,3,italian,french
 nb,top300,5222,1,italian,southern_us
-nb,top300,1990,3,british,russian
+nb,top300,1990,3,british,italian
 nb,top300,5698,1,chinese,chinese
 nb,top300,29970,1,italian,french
-nb,top300,45088,3,indian,mexican
-nb,top300,19705,5,italian,italian
+nb,top300,45088,3,indian,thai
+nb,top300,19705,5,italian,greek
 nb,top300,45814,1,cajun_creole,italian
 nb,top300,23946,4,italian,french
 nb,top300,44093,2,italian,italian
@@ -531,7 +531,7 @@ nb,top300,37082,3,italian,italian
 nb,top300,46523,2,japanese,indian
 nb,top300,34465,3,italian,italian
 nb,top300,4384,5,italian,italian
-nb,top300,35179,3,greek,mexican
+nb,top300,35179,3,greek,greek
 nb,top300,7094,5,indian,indian
 nb,top300,36445,2,italian,russian
 nb,top300,17457,5,french,southern_us
@@ -707,7 +707,7 @@ nb,top300,13810,4,indian,indian
 nb,top300,7948,5,italian,greek
 nb,top300,30437,3,italian,italian
 nb,top300,15116,3,greek,greek
-nb,top300,45168,3,italian,spanish
+nb,top300,45168,3,italian,french
 nb,top300,48781,5,italian,french
 nb,top300,30840,3,cajun_creole,cajun_creole
 nb,top300,17607,5,italian,italian
@@ -734,7 +734,7 @@ nb,top300,3023,4,filipino,thai
 nb,top300,15041,2,italian,italian
 nb,top300,7831,5,italian,italian
 nb,top300,31838,3,italian,cajun_creole
-nb,top300,2301,3,french,french
+nb,top300,2301,3,french,british
 nb,top300,13856,4,vietnamese,vietnamese
 nb,top300,22442,1,korean,korean
 nb,top300,27572,1,irish,irish
@@ -753,7 +753,7 @@ nb,top300,28327,1,italian,italian
 nb,top300,18747,4,cajun_creole,french
 nb,top300,44903,3,korean,chinese
 nb,top300,10999,2,spanish,mexican
-nb,top300,35093,5,korean,southern_us
+nb,top300,35093,5,korean,japanese
 nb,top300,16623,1,british,italian
 nb,top300,5143,3,french,southern_us
 nb,top300,15400,1,chinese,chinese
@@ -761,7 +761,7 @@ nb,top300,128,2,cajun_creole,southern_us
 nb,top300,7649,1,chinese,chinese
 nb,top300,29317,3,italian,french
 nb,top300,18050,1,italian,southern_us
-nb,top300,4423,5,indian,japanese
+nb,top300,4423,5,indian,jamaican
 nb,top300,46059,4,indian,british
 nb,top300,39523,3,italian,italian
 nb,top300,18742,1,korean,korean
@@ -936,7 +936,7 @@ nb,top300,27968,1,moroccan,italian
 nb,top300,44229,2,indian,indian
 nb,top300,46822,4,italian,italian
 nb,top300,4903,1,italian,italian
-nb,top300,38759,2,japanese,filipino
+nb,top300,38759,2,japanese,british
 nb,top300,4297,4,italian,italian
 nb,top300,19388,4,cajun_creole,cajun_creole
 nb,top300,913,5,cajun_creole,cajun_creole
@@ -1001,7 +1001,7 @@ nb,top300,5002,3,italian,french
 nb,top300,5864,1,italian,italian
 nb,top300,6283,1,italian,italian
 nb,top300,1399,3,irish,french
-nb,top300,44537,3,chinese,chinese
+nb,top300,44537,3,chinese,thai
 nb,top300,1853,2,italian,italian
 nb,top300,22205,1,italian,italian
 nb,top300,24492,2,italian,italian
@@ -1038,13 +1038,13 @@ nb,top300,21472,5,italian,italian
 nb,top300,26644,1,italian,italian
 nb,top300,24092,1,italian,italian
 nb,top300,12986,2,chinese,thai
-nb,top300,43966,3,italian,italian
+nb,top300,43966,3,italian,french
 nb,top300,29325,1,italian,italian
 nb,top300,25576,1,chinese,chinese
 nb,top300,30326,5,chinese,southern_us
 nb,top300,2401,3,italian,italian
 nb,top300,38167,5,italian,italian
-nb,top300,46807,3,chinese,korean
+nb,top300,46807,3,chinese,chinese
 nb,top300,28999,3,italian,french
 nb,top300,16070,4,spanish,italian
 nb,top300,153,3,spanish,southern_us
@@ -1116,7 +1116,7 @@ nb,top300,46797,2,italian,italian
 nb,top300,18577,4,cajun_creole,cajun_creole
 nb,top300,45330,1,spanish,spanish
 nb,top300,7760,4,spanish,moroccan
-nb,top300,26873,5,chinese,korean
+nb,top300,26873,5,chinese,japanese
 nb,top300,8877,4,french,british
 nb,top300,19102,4,korean,korean
 nb,top300,18212,4,italian,italian
@@ -1136,7 +1136,7 @@ nb,top300,45920,4,italian,italian
 nb,top300,22275,4,moroccan,thai
 nb,top300,15040,3,italian,italian
 nb,top300,44699,3,cajun_creole,russian
-nb,top300,12389,2,italian,cajun_creole
+nb,top300,12389,2,italian,spanish
 nb,top300,46240,5,french,greek
 nb,top300,48117,2,italian,mexican
 nb,top300,8649,4,indian,indian
@@ -1213,7 +1213,7 @@ nb,top300,20907,3,french,french
 nb,top300,42264,2,italian,greek
 nb,top300,25967,5,italian,italian
 nb,top300,45069,4,spanish,italian
-nb,top300,33408,1,chinese,chinese
+nb,top300,33408,1,chinese,korean
 nb,top300,11513,4,italian,italian
 nb,top300,4789,1,thai,thai
 nb,top300,46445,1,french,french
@@ -1227,7 +1227,7 @@ nb,top300,37471,4,brazilian,mexican
 nb,top300,37234,4,chinese,chinese
 nb,top300,10564,1,italian,southern_us
 nb,top300,30785,4,french,french
-nb,top300,28889,3,french,southern_us
+nb,top300,28889,3,french,japanese
 nb,top300,6844,5,french,irish
 nb,top300,44592,2,italian,french
 nb,top300,27732,2,moroccan,mexican
@@ -1339,7 +1339,7 @@ nb,top300,22565,2,vietnamese,southern_us
 nb,top300,42227,2,chinese,chinese
 nb,top300,6691,2,italian,italian
 nb,top300,35457,3,italian,italian
-nb,top300,20775,4,italian,southern_us
+nb,top300,20775,4,italian,british
 nb,top300,6673,4,cajun_creole,cajun_creole
 nb,top300,13562,3,italian,italian
 nb,top300,41098,5,french,french
@@ -1361,7 +1361,7 @@ nb,top300,12069,5,french,british
 nb,top300,5934,5,italian,italian
 nb,top300,24294,5,cajun_creole,cajun_creole
 nb,top300,4421,2,japanese,japanese
-nb,top300,41684,5,spanish,mexican
+nb,top300,41684,5,spanish,brazilian
 nb,top300,4228,2,brazilian,indian
 nb,top300,8220,1,italian,italian
 nb,top300,779,3,italian,italian
@@ -1416,7 +1416,7 @@ nb,top300,6580,4,japanese,japanese
 nb,top300,29406,5,french,italian
 nb,top300,33348,2,greek,italian
 nb,top300,39294,5,japanese,chinese
-nb,top300,36043,1,cajun_creole,mexican
+nb,top300,36043,1,cajun_creole,brazilian
 nb,top300,25471,2,italian,italian
 nb,top300,15357,5,italian,italian
 nb,top300,23165,4,indian,indian
@@ -1471,7 +1471,7 @@ nb,top300,42157,4,indian,indian
 nb,top300,34254,1,japanese,indian
 nb,top300,34362,1,italian,italian
 nb,top300,5427,5,vietnamese,chinese
-nb,top300,32386,3,french,mexican
+nb,top300,32386,3,french,russian
 nb,top300,4759,2,italian,italian
 nb,top300,9871,1,italian,italian
 nb,top300,44182,4,italian,french
@@ -1480,7 +1480,7 @@ nb,top300,28998,5,brazilian,mexican
 nb,top300,38418,5,italian,italian
 nb,top300,23109,2,british,southern_us
 nb,top300,7773,5,italian,southern_us
-nb,top300,10687,3,russian,filipino
+nb,top300,10687,3,russian,korean
 nb,top300,24788,3,italian,italian
 nb,top300,42430,4,italian,greek
 nb,top300,19122,5,italian,italian
@@ -1542,7 +1542,7 @@ nb,top300,24896,4,cajun_creole,cajun_creole
 nb,top300,34969,2,moroccan,moroccan
 nb,top300,30210,1,italian,italian
 nb,top300,1378,2,cajun_creole,cajun_creole
-nb,top300,43663,5,british,southern_us
+nb,top300,43663,5,british,british
 nb,top300,39188,4,italian,italian
 nb,top300,46739,3,cajun_creole,cajun_creole
 nb,top300,41384,2,cajun_creole,southern_us
@@ -1559,7 +1559,7 @@ nb,top300,20966,1,italian,italian
 nb,top300,38778,5,cajun_creole,cajun_creole
 nb,top300,47462,2,italian,italian
 nb,top300,6714,5,spanish,cajun_creole
-nb,top300,27264,1,british,italian
+nb,top300,27264,1,british,french
 nb,top300,3774,5,indian,indian
 nb,top300,24828,2,italian,italian
 nb,top300,39198,5,irish,french
@@ -1567,7 +1567,7 @@ nb,top300,16238,5,italian,italian
 nb,top300,27809,1,italian,italian
 nb,top300,5394,2,italian,french
 nb,top300,46115,4,british,italian
-nb,top300,37101,4,chinese,filipino
+nb,top300,37101,4,chinese,jamaican
 nb,top300,29199,4,thai,chinese
 nb,top300,43284,1,italian,italian
 nb,top300,10790,4,indian,indian
@@ -1636,7 +1636,7 @@ nb,top300,14910,2,italian,italian
 nb,top300,19343,5,filipino,chinese
 nb,top300,40486,5,italian,italian
 nb,top300,19471,2,italian,italian
-nb,top300,18386,5,italian,italian
+nb,top300,18386,5,italian,french
 nb,top300,4321,5,italian,italian
 nb,top300,3331,2,spanish,spanish
 nb,top300,23673,5,indian,indian
@@ -1708,7 +1708,7 @@ nb,top300,45107,1,korean,korean
 nb,top300,41393,5,italian,italian
 nb,top300,21509,3,indian,indian
 nb,top300,31514,2,italian,italian
-nb,top300,24982,1,italian,italian
+nb,top300,24982,1,italian,spanish
 nb,top300,17751,5,italian,brazilian
 nb,top300,43010,5,indian,indian
 nb,top300,36759,2,italian,italian
@@ -1732,7 +1732,7 @@ nb,top300,43102,2,korean,chinese
 nb,top300,46311,4,brazilian,mexican
 nb,top300,18411,2,vietnamese,thai
 nb,top300,2077,5,korean,korean
-nb,top300,31381,1,italian,italian
+nb,top300,31381,1,italian,greek
 nb,top300,20835,4,italian,british
 nb,top300,12508,3,italian,italian
 nb,top300,30825,1,italian,italian
@@ -1890,7 +1890,7 @@ nb,top300,45173,5,indian,indian
 nb,top300,32079,3,italian,italian
 nb,top300,496,2,cajun_creole,cajun_creole
 nb,top300,21499,4,italian,japanese
-nb,top300,44874,3,french,southern_us
+nb,top300,44874,3,french,british
 nb,top300,28940,5,italian,italian
 nb,top300,14806,5,greek,greek
 nb,top300,1374,5,italian,italian
@@ -1935,14 +1935,14 @@ nb,top300,24706,3,russian,cajun_creole
 nb,top300,13317,4,thai,thai
 nb,top300,20041,3,spanish,spanish
 nb,top300,39373,3,japanese,japanese
-nb,top300,11089,5,korean,italian
+nb,top300,11089,5,korean,korean
 nb,top300,43920,4,indian,indian
 nb,top300,17921,2,filipino,southern_us
 nb,top300,24274,5,indian,italian
 nb,top300,19100,2,japanese,mexican
 nb,top300,40294,3,italian,italian
 nb,top300,44410,4,italian,italian
-nb,top300,33030,4,french,french
+nb,top300,33030,4,french,russian
 nb,top300,3140,1,italian,southern_us
 nb,top300,32986,1,italian,italian
 nb,top300,24486,2,greek,greek
@@ -1955,7 +1955,7 @@ nb,top300,15055,3,indian,indian
 nb,top300,4335,3,greek,greek
 nb,top300,38176,4,chinese,chinese
 nb,top300,7110,5,italian,italian
-nb,top300,1761,1,italian,italian
+nb,top300,1761,1,italian,french
 nb,top300,22139,3,italian,italian
 nb,top300,17276,3,italian,italian
 nb,top300,31264,5,italian,italian
@@ -1998,7 +1998,7 @@ nb,top300,11622,1,cajun_creole,southern_us
 nb,top300,25991,4,thai,thai
 nb,top300,36505,4,vietnamese,korean
 nb,top300,35390,5,french,italian
-nb,top300,40218,1,italian,british
+nb,top300,40218,1,italian,russian
 nb,top300,23513,2,italian,italian
 nb,top300,18495,4,chinese,jamaican
 nb,top300,29491,4,japanese,chinese
@@ -2012,7 +2012,7 @@ nb,top300,16835,4,italian,italian
 nb,top300,44067,5,indian,moroccan
 nb,top300,17161,4,russian,british
 nb,top300,38833,2,chinese,thai
-nb,top300,32058,5,filipino,southern_us
+nb,top300,32058,5,filipino,japanese
 nb,top300,20531,4,italian,italian
 nb,top300,21522,1,cajun_creole,cajun_creole
 nb,top300,397,4,moroccan,french
@@ -2126,7 +2126,7 @@ nb,top300,22771,5,indian,indian
 nb,top300,38932,4,italian,italian
 nb,top300,36455,4,italian,italian
 nb,top300,36360,3,thai,thai
-nb,top300,41297,1,jamaican,jamaican
+nb,top300,41297,1,jamaican,filipino
 nb,top300,25199,2,italian,russian
 nb,top300,29593,4,greek,greek
 nb,top300,23367,5,italian,italian
@@ -2314,7 +2314,7 @@ nb,top300,8686,1,italian,southern_us
 nb,top300,45500,1,italian,italian
 nb,top300,29263,3,chinese,italian
 nb,top300,44564,2,italian,italian
-nb,top300,9390,5,japanese,korean
+nb,top300,9390,5,japanese,chinese
 nb,top300,5007,2,italian,italian
 nb,top300,24817,2,british,southern_us
 nb,top300,2901,5,italian,italian
@@ -2372,7 +2372,7 @@ nb,top300,8333,1,italian,italian
 nb,top300,8804,1,italian,italian
 nb,top300,42568,1,thai,mexican
 nb,top300,238,1,italian,italian
-nb,top300,24813,3,italian,british
+nb,top300,24813,3,italian,russian
 nb,top300,8964,2,italian,british
 nb,top300,13047,4,greek,greek
 nb,top300,12778,3,italian,italian
@@ -2391,7 +2391,7 @@ nb,top300,6670,5,thai,italian
 nb,top300,36139,5,cajun_creole,cajun_creole
 nb,top300,26428,5,italian,italian
 nb,top300,18671,3,greek,greek
-nb,top300,49608,1,italian,british
+nb,top300,49608,1,italian,southern_us
 nb,top300,21523,4,italian,italian
 nb,top300,17488,2,filipino,russian
 nb,top300,45836,4,italian,moroccan
@@ -2486,7 +2486,7 @@ nb,top300,8620,2,british,russian
 nb,top300,2415,2,italian,italian
 nb,top300,49706,1,indian,indian
 nb,top300,28883,5,italian,italian
-nb,top300,47150,3,filipino,southern_us
+nb,top300,47150,3,filipino,british
 nb,top300,32561,4,italian,greek
 nb,top300,1840,3,italian,italian
 nb,top300,26016,2,italian,mexican
@@ -2715,7 +2715,7 @@ nb,top300,46227,2,italian,italian
 nb,top300,41583,1,chinese,chinese
 nb,top300,29714,4,french,french
 nb,top300,46686,3,italian,italian
-nb,top300,27824,2,brazilian,british
+nb,top300,27824,2,brazilian,mexican
 nb,top300,47621,5,italian,cajun_creole
 nb,top300,37773,4,brazilian,thai
 nb,top300,7724,4,italian,italian
@@ -2818,7 +2818,7 @@ nb,top300,8113,5,italian,italian
 nb,top300,11801,1,korean,korean
 nb,top300,42044,3,italian,italian
 nb,top300,45282,4,french,french
-nb,top300,49650,3,italian,italian
+nb,top300,49650,3,italian,spanish
 nb,top300,1880,2,russian,french
 nb,top300,18139,1,spanish,jamaican
 nb,top300,2872,4,chinese,southern_us
@@ -2876,7 +2876,7 @@ nb,top300,29069,4,greek,greek
 nb,top300,43993,3,italian,italian
 nb,top300,38804,1,italian,italian
 nb,top300,646,5,filipino,southern_us
-nb,top300,28025,2,spanish,greek
+nb,top300,28025,2,spanish,italian
 nb,top300,28545,5,italian,italian
 nb,top300,42804,1,japanese,indian
 nb,top300,21789,1,italian,italian
@@ -2915,7 +2915,7 @@ nb,top300,31084,3,chinese,chinese
 nb,top300,44511,2,thai,thai
 nb,top300,29032,2,italian,italian
 nb,top300,9732,3,greek,greek
-nb,top300,33823,4,chinese,southern_us
+nb,top300,33823,4,chinese,british
 nb,top300,3609,2,italian,italian
 nb,top300,35382,2,chinese,chinese
 nb,top300,9217,4,italian,italian
@@ -3095,7 +3095,7 @@ nb,top300,24108,2,indian,indian
 nb,top300,44657,5,japanese,indian
 nb,top300,49189,3,irish,irish
 nb,top300,25596,2,italian,italian
-nb,top300,785,2,chinese,filipino
+nb,top300,785,2,chinese,chinese
 nb,top300,5514,1,italian,italian
 nb,top300,24231,4,italian,italian
 nb,top300,10778,4,chinese,chinese
@@ -3125,7 +3125,7 @@ nb,top300,19187,3,italian,italian
 nb,top300,28204,5,indian,indian
 nb,top300,2993,2,italian,italian
 nb,top300,48804,2,italian,italian
-nb,top300,17137,5,cajun_creole,italian
+nb,top300,17137,5,cajun_creole,french
 nb,top300,40926,1,french,french
 nb,top300,22807,4,chinese,chinese
 nb,top300,24980,1,chinese,chinese
@@ -3408,11 +3408,11 @@ nb,top300,33508,3,italian,southern_us
 nb,top300,24006,1,italian,italian
 nb,top300,41143,3,jamaican,jamaican
 nb,top300,39515,5,italian,southern_us
-nb,top300,20609,4,spanish,french
+nb,top300,20609,4,spanish,japanese
 nb,top300,45322,3,italian,italian
 nb,top300,43226,3,italian,italian
 nb,top300,41467,5,greek,greek
-nb,top300,20329,5,british,italian
+nb,top300,20329,5,british,southern_us
 nb,top300,49297,4,italian,mexican
 nb,top300,47526,2,italian,italian
 nb,top300,19179,4,italian,japanese
@@ -3446,7 +3446,7 @@ nb,top300,23210,3,italian,italian
 nb,top300,27319,4,italian,italian
 nb,top300,15853,3,italian,italian
 nb,top300,32557,1,italian,italian
-nb,top300,40185,5,french,southern_us
+nb,top300,40185,5,french,british
 nb,top300,8199,4,filipino,chinese
 nb,top300,12983,3,italian,italian
 nb,top300,21147,2,indian,indian
@@ -3472,7 +3472,7 @@ nb,top300,43492,1,italian,italian
 nb,top300,9516,4,chinese,chinese
 nb,top300,47376,3,italian,italian
 nb,top300,18061,4,vietnamese,vietnamese
-nb,top300,35697,4,chinese,korean
+nb,top300,35697,4,chinese,chinese
 nb,top300,14793,3,italian,italian
 nb,top300,878,5,italian,filipino
 nb,top300,38846,5,italian,italian
@@ -3480,7 +3480,7 @@ nb,top300,47097,1,thai,thai
 nb,top300,13060,2,italian,italian
 nb,top300,30887,5,italian,italian
 nb,top300,14458,3,filipino,filipino
-nb,top300,36535,5,italian,korean
+nb,top300,36535,5,italian,chinese
 nb,top300,271,2,thai,thai
 nb,top300,32243,2,indian,indian
 nb,top300,39265,1,italian,italian
@@ -3589,7 +3589,7 @@ nb,top300,20783,3,indian,indian
 nb,top300,25197,3,irish,french
 nb,top300,47224,2,french,french
 nb,top300,27118,5,italian,italian
-nb,top300,34171,3,italian,italian
+nb,top300,34171,3,italian,spanish
 nb,top300,14067,2,greek,greek
 nb,top300,26889,3,italian,southern_us
 nb,top300,47929,1,brazilian,italian
@@ -3680,7 +3680,7 @@ nb,top300,48973,4,moroccan,moroccan
 nb,top300,2315,2,moroccan,moroccan
 nb,top300,34848,5,italian,italian
 nb,top300,41736,1,italian,spanish
-nb,top300,35314,5,british,southern_us
+nb,top300,35314,5,british,british
 nb,top300,46390,4,french,greek
 nb,top300,31927,1,italian,italian
 nb,top300,37551,2,chinese,chinese
@@ -3709,7 +3709,7 @@ nb,top300,41867,3,thai,thai
 nb,top300,20546,1,british,southern_us
 nb,top300,7547,1,italian,italian
 nb,top300,36606,5,italian,italian
-nb,top300,16465,4,italian,southern_us
+nb,top300,16465,4,italian,british
 nb,top300,40646,3,greek,mexican
 nb,top300,16556,5,indian,indian
 nb,top300,5727,5,brazilian,french
@@ -3740,7 +3740,7 @@ nb,top300,27948,2,italian,italian
 nb,top300,47740,2,cajun_creole,french
 nb,top300,20173,3,chinese,chinese
 nb,top300,32848,4,chinese,chinese
-nb,top300,12174,3,thai,filipino
+nb,top300,12174,3,thai,vietnamese
 nb,top300,20331,3,spanish,spanish
 nb,top300,7389,5,italian,mexican
 nb,top300,43419,3,cajun_creole,southern_us
@@ -3788,7 +3788,7 @@ nb,top300,33978,5,french,italian
 nb,top300,3577,4,chinese,chinese
 nb,top300,49360,1,italian,italian
 nb,top300,319,4,irish,mexican
-nb,top300,44053,2,italian,russian
+nb,top300,44053,2,italian,italian
 nb,top300,10830,4,indian,mexican
 nb,top300,8926,3,italian,italian
 nb,top300,9012,4,french,french
@@ -3822,7 +3822,7 @@ nb,top300,35259,2,italian,italian
 nb,top300,764,4,japanese,indian
 nb,top300,43044,5,indian,indian
 nb,top300,18793,2,irish,italian
-nb,top300,15132,1,italian,southern_us
+nb,top300,15132,1,italian,french
 nb,top300,4584,3,italian,greek
 nb,top300,10759,2,cajun_creole,cajun_creole
 nb,top300,13981,1,italian,italian
@@ -3850,8 +3850,8 @@ nb,top300,22975,5,moroccan,indian
 nb,top300,34255,5,italian,italian
 nb,top300,41353,3,thai,thai
 nb,top300,36003,1,jamaican,brazilian
-nb,top300,16859,1,british,filipino
-nb,top300,46093,2,spanish,italian
+nb,top300,16859,1,british,russian
+nb,top300,46093,2,spanish,spanish
 nb,top300,7746,5,jamaican,jamaican
 nb,top300,23129,3,indian,indian
 nb,top300,42918,4,italian,southern_us
@@ -3869,7 +3869,7 @@ nb,top300,32560,3,italian,italian
 nb,top300,11281,2,italian,italian
 nb,top300,36733,3,french,spanish
 nb,top300,34661,2,italian,italian
-nb,top300,48910,5,french,spanish
+nb,top300,48910,5,french,french
 nb,top300,791,2,italian,italian
 nb,top300,17999,3,italian,italian
 nb,top300,41299,3,italian,italian
@@ -3880,7 +3880,7 @@ nb,top300,20730,4,indian,southern_us
 nb,top300,32244,4,french,cajun_creole
 nb,top300,47955,4,thai,thai
 nb,top300,22823,5,italian,italian
-nb,top300,17567,2,italian,italian
+nb,top300,17567,2,italian,greek
 nb,top300,37293,5,italian,italian
 nb,top300,20868,4,italian,italian
 nb,top300,37515,3,italian,italian
@@ -3928,7 +3928,7 @@ nb,top300,42282,2,italian,italian
 nb,top300,2535,1,italian,italian
 nb,top300,47796,3,italian,mexican
 nb,top300,13113,5,italian,italian
-nb,top300,13684,4,italian,british
+nb,top300,13684,4,italian,russian
 nb,top300,19170,2,italian,italian
 nb,top300,27232,3,italian,spanish
 nb,top300,25419,1,thai,thai
@@ -4077,7 +4077,7 @@ nb,top300,826,1,indian,british
 nb,top300,39635,4,chinese,chinese
 nb,top300,549,5,french,italian
 nb,top300,31813,1,thai,vietnamese
-nb,top300,38883,4,italian,russian
+nb,top300,38883,4,italian,italian
 nb,top300,41432,1,irish,southern_us
 nb,top300,11694,5,italian,italian
 nb,top300,47791,3,italian,italian
@@ -4370,7 +4370,7 @@ nb,top300,5240,4,italian,italian
 nb,top300,37394,1,italian,southern_us
 nb,top300,31160,5,italian,italian
 nb,top300,9918,5,french,french
-nb,top300,2330,4,japanese,japanese
+nb,top300,2330,4,japanese,korean
 nb,top300,34962,1,italian,southern_us
 nb,top300,42232,2,italian,moroccan
 nb,top300,41951,4,italian,french
@@ -4432,7 +4432,7 @@ nb,top300,42317,4,italian,italian
 nb,top300,26883,4,italian,french
 nb,top300,3790,1,italian,italian
 nb,top300,16685,1,italian,french
-nb,top300,10338,3,italian,italian
+nb,top300,10338,3,italian,greek
 nb,top300,5450,5,japanese,japanese
 nb,top300,33442,2,italian,french
 nb,top300,21107,2,japanese,italian
@@ -4545,12 +4545,12 @@ nb,top300,44845,4,spanish,southern_us
 nb,top300,17110,3,cajun_creole,british
 nb,top300,31534,3,italian,southern_us
 nb,top300,4833,5,french,french
-nb,top300,44370,3,italian,southern_us
+nb,top300,44370,3,italian,irish
 nb,top300,48637,2,italian,italian
 nb,top300,19019,3,italian,greek
 nb,top300,23811,2,italian,italian
 nb,top300,3053,2,cajun_creole,russian
-nb,top300,45580,2,chinese,chinese
+nb,top300,45580,2,chinese,japanese
 nb,top300,1332,3,italian,italian
 nb,top300,44110,4,jamaican,jamaican
 nb,top300,20314,5,korean,korean
@@ -4561,7 +4561,7 @@ nb,top300,1309,3,italian,italian
 nb,top300,31519,2,italian,italian
 nb,top300,35274,2,chinese,japanese
 nb,top300,46482,5,italian,chinese
-nb,top300,7428,2,brazilian,french
+nb,top300,7428,2,brazilian,brazilian
 nb,top300,34878,5,irish,southern_us
 nb,top300,13491,1,korean,korean
 nb,top300,48303,3,italian,italian
@@ -4686,7 +4686,7 @@ nb,top300,14979,5,greek,greek
 nb,top300,48820,3,japanese,chinese
 nb,top300,46029,1,italian,italian
 nb,top300,29002,3,italian,italian
-nb,top300,5442,3,filipino,southern_us
+nb,top300,5442,3,filipino,japanese
 nb,top300,25227,3,italian,italian
 nb,top300,42616,5,italian,italian
 nb,top300,36406,5,cajun_creole,cajun_creole
@@ -5006,7 +5006,7 @@ nb,top300,22320,5,thai,thai
 nb,top300,28591,1,italian,italian
 nb,top300,6684,5,italian,southern_us
 nb,top300,31570,5,italian,mexican
-nb,top300,48304,5,filipino,filipino
+nb,top300,48304,5,filipino,italian
 nb,top300,2399,3,italian,southern_us
 nb,top300,15966,1,spanish,spanish
 nb,top300,41716,3,filipino,filipino
@@ -5097,7 +5097,7 @@ nb,top300,7348,4,greek,spanish
 nb,top300,24778,5,indian,indian
 nb,top300,17883,5,french,french
 nb,top300,6350,2,spanish,spanish
-nb,top300,45892,2,russian,southern_us
+nb,top300,45892,2,russian,british
 nb,top300,29612,5,cajun_creole,cajun_creole
 nb,top300,27226,5,italian,italian
 nb,top300,49131,5,italian,italian
@@ -5203,7 +5203,7 @@ nb,top300,5168,2,italian,brazilian
 nb,top300,3538,3,japanese,filipino
 nb,top300,17128,1,japanese,chinese
 nb,top300,42925,4,russian,russian
-nb,top300,18361,3,italian,italian
+nb,top300,18361,3,italian,mexican
 nb,top300,7054,2,italian,italian
 nb,top300,4059,2,italian,italian
 nb,top300,34792,1,italian,italian
@@ -5357,7 +5357,7 @@ nb,top300,2410,3,indian,indian
 nb,top300,46779,1,japanese,japanese
 nb,top300,14713,5,spanish,southern_us
 nb,top300,14130,1,italian,italian
-nb,top300,37554,2,filipino,japanese
+nb,top300,37554,2,filipino,jamaican
 nb,top300,29540,4,italian,italian
 nb,top300,1714,1,italian,french
 nb,top300,36018,4,indian,jamaican
@@ -5438,7 +5438,7 @@ nb,top300,43026,3,italian,italian
 nb,top300,12658,1,italian,italian
 nb,top300,30630,4,italian,italian
 nb,top300,27833,2,spanish,french
-nb,top300,7885,3,jamaican,british
+nb,top300,7885,3,jamaican,italian
 nb,top300,23397,5,chinese,chinese
 nb,top300,37711,4,indian,thai
 nb,top300,34292,4,italian,italian
@@ -5479,7 +5479,7 @@ nb,top300,16574,1,thai,chinese
 nb,top300,8884,5,italian,irish
 nb,top300,10116,2,italian,italian
 nb,top300,3976,1,italian,french
-nb,top300,34559,1,filipino,cajun_creole
+nb,top300,34559,1,filipino,jamaican
 nb,top300,46461,3,french,french
 nb,top300,23765,4,moroccan,moroccan
 nb,top300,24465,4,italian,italian
@@ -5552,7 +5552,7 @@ nb,top300,20892,2,chinese,chinese
 nb,top300,44635,2,japanese,southern_us
 nb,top300,23180,1,chinese,chinese
 nb,top300,6620,5,italian,italian
-nb,top300,34316,5,italian,southern_us
+nb,top300,34316,5,italian,british
 nb,top300,33884,1,jamaican,jamaican
 nb,top300,1961,3,italian,italian
 nb,top300,27483,4,filipino,filipino
@@ -5656,12 +5656,12 @@ nb,top300,42252,5,italian,greek
 nb,top300,22738,4,italian,southern_us
 nb,top300,21563,4,italian,italian
 nb,top300,24207,2,thai,chinese
-nb,top300,18890,2,moroccan,indian
+nb,top300,18890,2,moroccan,moroccan
 nb,top300,23427,3,korean,korean
 nb,top300,12999,3,japanese,italian
 nb,top300,36619,1,italian,italian
 nb,top300,4058,5,british,french
-nb,top300,311,5,cajun_creole,thai
+nb,top300,311,5,cajun_creole,mexican
 nb,top300,37805,4,italian,italian
 nb,top300,44551,2,spanish,greek
 nb,top300,5691,3,korean,korean
@@ -5671,7 +5671,7 @@ nb,top300,21686,3,italian,southern_us
 nb,top300,37315,2,indian,indian
 nb,top300,38558,4,italian,italian
 nb,top300,7037,4,italian,italian
-nb,top300,14263,1,spanish,cajun_creole
+nb,top300,14263,1,spanish,spanish
 nb,top300,25158,5,moroccan,moroccan
 nb,top300,994,1,thai,filipino
 nb,top300,11990,2,italian,italian
@@ -5788,7 +5788,7 @@ nb,top300,46038,4,italian,mexican
 nb,top300,7209,1,irish,british
 nb,top300,19232,5,italian,mexican
 nb,top300,2397,1,irish,cajun_creole
-nb,top300,27387,4,vietnamese,thai
+nb,top300,27387,4,vietnamese,vietnamese
 nb,top300,13920,1,italian,italian
 nb,top300,42931,5,italian,italian
 nb,top300,48702,4,moroccan,moroccan
@@ -5897,7 +5897,7 @@ nb,top300,46377,5,italian,italian
 nb,top300,7499,5,greek,greek
 nb,top300,17583,5,italian,italian
 nb,top300,20209,3,vietnamese,vietnamese
-nb,top300,39089,5,italian,italian
+nb,top300,39089,5,italian,french
 nb,top300,47492,1,italian,italian
 nb,top300,28093,2,indian,indian
 nb,top300,20296,2,italian,italian
@@ -5935,7 +5935,7 @@ nb,top300,40611,5,chinese,chinese
 nb,top300,4265,4,italian,italian
 nb,top300,44943,2,cajun_creole,cajun_creole
 nb,top300,4881,4,spanish,southern_us
-nb,top300,48694,5,filipino,southern_us
+nb,top300,48694,5,filipino,filipino
 nb,top300,30740,1,cajun_creole,southern_us
 nb,top300,32234,3,italian,mexican
 nb,top300,28101,2,italian,italian
@@ -5947,10 +5947,10 @@ nb,top300,30362,3,italian,italian
 nb,top300,29028,2,italian,italian
 nb,top300,25143,2,italian,italian
 nb,top300,28869,4,italian,italian
-nb,top300,45844,1,french,southern_us
+nb,top300,45844,1,french,french
 nb,top300,5945,1,italian,italian
 nb,top300,48073,3,italian,italian
-nb,top300,17866,4,italian,greek
+nb,top300,17866,4,italian,italian
 nb,top300,14002,2,japanese,japanese
 nb,top300,35498,5,greek,italian
 nb,top300,13510,3,british,british
@@ -5963,7 +5963,7 @@ nb,top300,1691,4,italian,italian
 nb,top300,12907,3,indian,indian
 nb,top300,15020,5,italian,italian
 nb,top300,17960,5,italian,italian
-nb,top300,26196,4,italian,italian
+nb,top300,26196,4,italian,french
 nb,top300,21422,3,italian,italian
 nb,top300,20218,3,italian,spanish
 nb,top300,10426,4,jamaican,jamaican
@@ -6005,7 +6005,7 @@ nb,top300,36285,4,italian,italian
 nb,top300,26683,3,italian,italian
 nb,top300,19858,1,italian,italian
 nb,top300,44655,2,cajun_creole,cajun_creole
-nb,top300,21194,5,french,southern_us
+nb,top300,21194,5,french,british
 nb,top300,5528,5,italian,southern_us
 nb,top300,37543,5,italian,cajun_creole
 nb,top300,22259,5,italian,russian
@@ -6079,7 +6079,7 @@ nb,top300,6396,4,italian,italian
 nb,top300,5808,3,italian,greek
 nb,top300,48047,1,irish,spanish
 nb,top300,35923,3,cajun_creole,southern_us
-nb,top300,17085,2,filipino,japanese
+nb,top300,17085,2,filipino,brazilian
 nb,top300,8476,4,italian,italian
 nb,top300,19025,3,italian,italian
 nb,top300,22533,5,italian,italian
@@ -6359,7 +6359,7 @@ nb,top300,36979,4,italian,italian
 nb,top300,17777,1,italian,italian
 nb,top300,42733,1,indian,indian
 nb,top300,43942,1,italian,french
-nb,top300,18274,2,italian,southern_us
+nb,top300,18274,2,italian,british
 nb,top300,37539,3,greek,cajun_creole
 nb,top300,48866,5,italian,french
 nb,top300,13073,3,chinese,chinese
@@ -6383,7 +6383,7 @@ nb,top300,18678,1,italian,french
 nb,top300,49064,3,italian,spanish
 nb,top300,14949,4,italian,italian
 nb,top300,850,2,korean,italian
-nb,top300,29342,4,spanish,french
+nb,top300,29342,4,spanish,spanish
 nb,top300,44444,5,italian,italian
 nb,top300,22352,4,italian,italian
 nb,top300,38158,5,italian,italian
@@ -6412,14 +6412,14 @@ nb,top300,28844,2,irish,southern_us
 nb,top300,35295,1,indian,indian
 nb,top300,30728,1,italian,italian
 nb,top300,29700,1,italian,italian
-nb,top300,26179,4,chinese,vietnamese
+nb,top300,26179,4,chinese,thai
 nb,top300,32468,5,british,southern_us
 nb,top300,8883,1,italian,italian
 nb,top300,34276,2,cajun_creole,cajun_creole
 nb,top300,12745,4,chinese,chinese
 nb,top300,7710,3,italian,italian
 nb,top300,3853,5,chinese,chinese
-nb,top300,12093,4,japanese,japanese
+nb,top300,12093,4,japanese,chinese
 nb,top300,14210,1,italian,southern_us
 nb,top300,28606,1,italian,italian
 nb,top300,12492,3,thai,thai
@@ -6467,7 +6467,7 @@ nb,top300,13031,3,cajun_creole,filipino
 nb,top300,29290,2,italian,italian
 nb,top300,20269,4,chinese,chinese
 nb,top300,25249,5,french,french
-nb,top300,38687,3,italian,british
+nb,top300,38687,3,italian,italian
 nb,top300,25228,3,italian,italian
 nb,top300,25927,5,italian,italian
 nb,top300,1092,4,italian,italian
@@ -6586,7 +6586,7 @@ nb,top300,23100,3,italian,mexican
 nb,top300,3503,2,italian,italian
 nb,top300,5418,3,indian,thai
 nb,top300,13378,3,korean,korean
-nb,top300,31916,2,russian,british
+nb,top300,31916,2,russian,russian
 nb,top300,31900,5,spanish,mexican
 nb,top300,47058,4,vietnamese,vietnamese
 nb,top300,37424,1,filipino,japanese
@@ -6623,7 +6623,7 @@ nb,top300,43512,1,italian,italian
 nb,top300,24082,4,italian,italian
 nb,top300,45454,4,greek,italian
 nb,top300,14537,3,italian,italian
-nb,top300,14152,2,british,southern_us
+nb,top300,14152,2,british,british
 nb,top300,19153,1,cajun_creole,cajun_creole
 nb,top300,650,1,thai,thai
 nb,top300,45489,1,chinese,chinese
@@ -6669,7 +6669,7 @@ nb,top300,17593,5,italian,italian
 nb,top300,25324,4,italian,italian
 nb,top300,13819,5,italian,italian
 nb,top300,6629,2,italian,greek
-nb,top300,18790,3,british,french
+nb,top300,18790,3,british,russian
 nb,top300,11795,3,italian,italian
 nb,top300,2470,4,italian,chinese
 nb,top300,20122,5,italian,spanish
@@ -6772,7 +6772,7 @@ nb,top300,49559,2,italian,italian
 nb,top300,27878,5,cajun_creole,cajun_creole
 nb,top300,42073,4,indian,indian
 nb,top300,24805,5,italian,italian
-nb,top300,6130,5,irish,southern_us
+nb,top300,6130,5,irish,british
 nb,top300,5453,5,italian,italian
 nb,top300,34917,4,french,southern_us
 nb,top300,35815,2,italian,southern_us
@@ -6799,13 +6799,13 @@ nb,top300,9014,2,cajun_creole,greek
 nb,top300,30285,2,italian,southern_us
 nb,top300,24267,3,italian,southern_us
 nb,top300,966,4,italian,italian
-nb,top300,36384,1,french,greek
+nb,top300,36384,1,french,spanish
 nb,top300,29532,3,moroccan,moroccan
 nb,top300,12670,2,chinese,chinese
 nb,top300,25021,4,italian,italian
 nb,top300,44602,3,spanish,french
 nb,top300,18066,3,italian,southern_us
-nb,top300,20523,2,italian,irish
+nb,top300,20523,2,italian,russian
 nb,top300,31204,5,italian,french
 nb,top300,24587,3,italian,italian
 nb,top300,769,5,italian,italian
@@ -6918,7 +6918,7 @@ nb,top300,24317,4,japanese,japanese
 nb,top300,13847,5,italian,italian
 nb,top300,43637,3,italian,southern_us
 nb,top300,49689,5,italian,french
-nb,top300,42246,4,french,southern_us
+nb,top300,42246,4,french,french
 nb,top300,8763,3,italian,italian
 nb,top300,30180,2,brazilian,southern_us
 nb,top300,30042,3,italian,italian
@@ -6941,7 +6941,7 @@ nb,top300,7814,4,french,southern_us
 nb,top300,1792,1,italian,southern_us
 nb,top300,33608,4,japanese,japanese
 nb,top300,254,2,italian,french
-nb,top300,415,3,brazilian,mexican
+nb,top300,415,3,brazilian,brazilian
 nb,top300,47769,3,russian,russian
 nb,top300,24495,2,italian,greek
 nb,top300,42497,5,italian,italian
@@ -7017,7 +7017,7 @@ nb,top300,4779,3,italian,southern_us
 nb,top300,2986,4,italian,italian
 nb,top300,692,3,italian,italian
 nb,top300,20223,1,italian,italian
-nb,top300,7957,4,french,southern_us
+nb,top300,7957,4,french,british
 nb,top300,42261,5,japanese,japanese
 nb,top300,30980,5,italian,southern_us
 nb,top300,36567,4,italian,italian
@@ -7126,7 +7126,7 @@ nb,top300,27295,5,italian,italian
 nb,top300,49427,5,indian,indian
 nb,top300,17624,1,italian,mexican
 nb,top300,21363,1,italian,filipino
-nb,top300,9114,1,italian,moroccan
+nb,top300,9114,1,italian,french
 nb,top300,39696,1,french,french
 nb,top300,36375,5,italian,french
 nb,top300,11872,4,italian,italian
@@ -7290,7 +7290,7 @@ nb,top300,27583,3,italian,french
 nb,top300,11933,1,chinese,korean
 nb,top300,43735,3,italian,cajun_creole
 nb,top300,29516,1,italian,italian
-nb,top300,31342,5,thai,chinese
+nb,top300,31342,5,thai,thai
 nb,top300,3499,2,italian,italian
 nb,top300,17097,3,chinese,chinese
 nb,top300,7819,4,italian,italian
@@ -7325,7 +7325,7 @@ nb,top300,39336,4,russian,filipino
 nb,top300,41633,5,italian,italian
 nb,top300,46661,1,italian,italian
 nb,top300,47313,2,thai,thai
-nb,top300,1611,3,italian,cajun_creole
+nb,top300,1611,3,italian,italian
 nb,top300,28035,5,japanese,japanese
 nb,top300,38423,4,italian,italian
 nb,top300,18327,3,indian,indian
@@ -7415,7 +7415,7 @@ nb,top300,27890,2,korean,korean
 nb,top300,46633,5,italian,italian
 nb,top300,39813,4,italian,italian
 nb,top300,13796,5,italian,italian
-nb,top300,217,3,french,french
+nb,top300,217,3,french,british
 nb,top300,43184,5,jamaican,brazilian
 nb,top300,14987,5,italian,italian
 nb,top300,12289,5,chinese,chinese
@@ -7438,7 +7438,7 @@ nb,top300,43158,1,french,french
 nb,top300,21914,5,italian,italian
 nb,top300,32660,1,chinese,italian
 nb,top300,18429,4,irish,french
-nb,top300,4137,1,british,filipino
+nb,top300,4137,1,british,russian
 nb,top300,20100,4,vietnamese,chinese
 nb,top300,1047,5,italian,italian
 nb,top300,23344,3,chinese,chinese
@@ -7494,7 +7494,7 @@ nb,top300,28306,1,italian,italian
 nb,top300,304,3,italian,italian
 nb,top300,49345,2,french,french
 nb,top300,32761,4,brazilian,southern_us
-nb,top300,30144,3,italian,italian
+nb,top300,30144,3,italian,filipino
 nb,top300,38288,3,thai,thai
 nb,top300,43519,5,italian,italian
 nb,top300,24299,2,indian,indian
@@ -7544,7 +7544,7 @@ nb,top300,16076,3,cajun_creole,cajun_creole
 nb,top300,21165,4,indian,moroccan
 nb,top300,33806,3,japanese,japanese
 nb,top300,42144,1,vietnamese,thai
-nb,top300,16127,3,italian,italian
+nb,top300,16127,3,italian,cajun_creole
 nb,top300,35327,1,irish,irish
 nb,top300,5500,3,italian,italian
 nb,top300,28269,5,italian,italian
@@ -7647,7 +7647,7 @@ nb,top300,11855,5,italian,italian
 nb,top300,30111,1,italian,italian
 nb,top300,21833,3,italian,french
 nb,top300,12391,1,moroccan,moroccan
-nb,top300,9042,3,italian,italian
+nb,top300,9042,3,italian,greek
 nb,top300,24444,2,italian,italian
 nb,top300,23395,1,italian,cajun_creole
 nb,top300,12948,5,italian,italian
@@ -7685,7 +7685,7 @@ nb,top300,34675,3,japanese,italian
 nb,top300,32,1,japanese,chinese
 nb,top300,31989,3,indian,indian
 nb,top300,8575,4,vietnamese,chinese
-nb,top300,39233,2,vietnamese,thai
+nb,top300,39233,2,vietnamese,vietnamese
 nb,top300,41829,4,italian,italian
 nb,top300,18166,5,cajun_creole,cajun_creole
 nb,top300,26762,1,moroccan,moroccan
@@ -7903,10 +7903,10 @@ nb,top300,7210,2,italian,italian
 nb,top300,22986,2,spanish,southern_us
 nb,top300,7660,2,italian,british
 nb,top300,6565,1,indian,indian
-nb,top300,41514,1,italian,french
+nb,top300,41514,1,italian,italian
 nb,top300,33556,4,cajun_creole,cajun_creole
 nb,top300,35891,3,thai,thai
-nb,top300,5393,2,british,southern_us
+nb,top300,5393,2,british,british
 nb,top300,32584,2,korean,korean
 nb,top300,46802,3,indian,indian
 nb,top300,38109,2,italian,southern_us
@@ -8036,11 +8036,11 @@ nb,top300,18298,5,italian,italian
 nb,top300,32472,3,cajun_creole,southern_us
 nb,top300,15496,2,italian,italian
 nb,top300,26304,1,italian,italian
-nb,top300,13609,1,italian,italian
+nb,top300,13609,1,italian,russian
 nb,top300,14344,4,italian,italian
 nb,top300,38149,4,italian,italian
 nb,top300,6133,1,cajun_creole,southern_us
-nb,top300,14459,5,jamaican,french
+nb,top300,14459,5,jamaican,brazilian
 nb,top300,30035,5,italian,italian
 nb,top300,26033,3,italian,italian
 nb,top300,14421,4,indian,indian
@@ -8146,7 +8146,7 @@ nb,top300,5601,2,italian,italian
 nb,top300,9139,1,italian,italian
 nb,top300,26927,1,italian,italian
 nb,top300,2435,4,chinese,chinese
-nb,top300,29782,1,irish,french
+nb,top300,29782,1,irish,british
 nb,top300,10934,1,cajun_creole,cajun_creole
 nb,top300,33066,3,italian,italian
 nb,top300,34883,3,thai,thai
@@ -8168,7 +8168,7 @@ nb,top300,26817,5,italian,italian
 nb,top300,49123,1,korean,southern_us
 nb,top300,38260,1,french,cajun_creole
 nb,top300,40446,5,italian,southern_us
-nb,top300,19967,1,irish,italian
+nb,top300,19967,1,irish,spanish
 nb,top300,25968,5,italian,italian
 nb,top300,13234,5,chinese,chinese
 nb,top300,45366,3,italian,italian
@@ -8198,7 +8198,7 @@ nb,top300,25800,1,italian,southern_us
 nb,top300,328,1,italian,italian
 nb,top300,5792,3,british,british
 nb,top300,34556,2,italian,italian
-nb,top300,11357,5,italian,italian
+nb,top300,11357,5,italian,spanish
 nb,top300,25460,1,french,french
 nb,top300,35358,3,italian,italian
 nb,top300,23853,4,indian,indian
@@ -8360,7 +8360,7 @@ nb,top300,47166,5,italian,italian
 nb,top300,32112,5,moroccan,moroccan
 nb,top300,32385,3,indian,indian
 nb,top300,739,3,japanese,japanese
-nb,top300,5755,5,brazilian,southern_us
+nb,top300,5755,5,brazilian,brazilian
 nb,top300,29652,1,italian,italian
 nb,top300,9785,3,italian,italian
 nb,top300,32686,5,greek,greek
@@ -8492,10 +8492,10 @@ nb,top300,3862,3,italian,italian
 nb,top300,42307,1,spanish,italian
 nb,top300,9081,5,russian,russian
 nb,top300,25403,2,spanish,italian
-nb,top300,37755,1,chinese,filipino
+nb,top300,37755,1,chinese,chinese
 nb,top300,10256,2,japanese,japanese
 nb,top300,15263,3,british,irish
-nb,top300,13479,5,japanese,southern_us
+nb,top300,13479,5,japanese,british
 nb,top300,4576,1,italian,italian
 nb,top300,43688,3,french,italian
 nb,top300,1728,4,italian,italian
@@ -8510,7 +8510,7 @@ nb,top300,14933,1,italian,italian
 nb,top300,33502,2,italian,french
 nb,top300,33881,1,chinese,chinese
 nb,top300,34190,1,cajun_creole,cajun_creole
-nb,top300,2594,3,korean,japanese
+nb,top300,2594,3,korean,chinese
 nb,top300,41224,4,italian,italian
 nb,top300,49280,1,greek,moroccan
 nb,top300,34557,4,italian,italian
@@ -8538,7 +8538,7 @@ nb,top300,27720,2,italian,french
 nb,top300,18467,5,indian,mexican
 nb,top300,22431,1,italian,italian
 nb,top300,3772,5,french,southern_us
-nb,top300,662,5,spanish,italian
+nb,top300,662,5,spanish,spanish
 nb,top300,16320,5,indian,indian
 nb,top300,5224,2,italian,french
 nb,top300,19127,2,cajun_creole,southern_us
@@ -8611,7 +8611,7 @@ nb,top300,25516,3,italian,italian
 nb,top300,9168,3,french,italian
 nb,top300,23666,1,chinese,chinese
 nb,top300,36432,4,italian,mexican
-nb,top300,17299,2,italian,italian
+nb,top300,17299,2,italian,french
 nb,top300,36875,2,italian,italian
 nb,top300,20281,5,cajun_creole,cajun_creole
 nb,top300,22965,4,italian,italian
@@ -8719,7 +8719,7 @@ nb,top300,49578,1,italian,italian
 nb,top300,21019,5,japanese,japanese
 nb,top300,35588,1,italian,italian
 nb,top300,13194,1,italian,french
-nb,top300,23990,2,french,southern_us
+nb,top300,23990,2,french,british
 nb,top300,46638,5,french,french
 nb,top300,22910,2,french,italian
 nb,top300,15528,5,italian,italian
@@ -8775,7 +8775,7 @@ nb,top300,22069,2,italian,italian
 nb,top300,14137,2,italian,southern_us
 nb,top300,44064,2,vietnamese,chinese
 nb,top300,45218,5,italian,italian
-nb,top300,18949,4,chinese,indian
+nb,top300,18949,4,chinese,filipino
 nb,top300,45154,1,japanese,japanese
 nb,top300,18002,2,italian,italian
 nb,top300,14953,2,italian,southern_us
@@ -8793,7 +8793,7 @@ nb,top300,34691,1,greek,southern_us
 nb,top300,10257,2,italian,italian
 nb,top300,1279,3,indian,indian
 nb,top300,22700,3,italian,italian
-nb,top300,6697,1,italian,greek
+nb,top300,6697,1,italian,italian
 nb,top300,24888,4,italian,italian
 nb,top300,32790,1,italian,french
 nb,top300,2743,1,thai,thai
@@ -8819,9 +8819,9 @@ nb,top300,39933,5,indian,russian
 nb,top300,45591,1,italian,italian
 nb,top300,40162,4,italian,russian
 nb,top300,39183,5,italian,italian
-nb,top300,32103,3,french,southern_us
+nb,top300,32103,3,french,irish
 nb,top300,3901,5,cajun_creole,cajun_creole
-nb,top300,39026,1,vietnamese,french
+nb,top300,39026,1,vietnamese,thai
 nb,top300,46398,5,cajun_creole,cajun_creole
 nb,top300,33103,3,italian,southern_us
 nb,top300,2373,5,jamaican,indian
@@ -8842,7 +8842,7 @@ nb,top300,4078,5,filipino,mexican
 nb,top300,36377,2,italian,cajun_creole
 nb,top300,48979,2,filipino,filipino
 nb,top300,24185,1,italian,southern_us
-nb,top300,1677,4,japanese,chinese
+nb,top300,1677,4,japanese,korean
 nb,top300,12723,3,indian,indian
 nb,top300,42425,1,indian,indian
 nb,top300,27842,5,russian,irish
@@ -8897,7 +8897,7 @@ nb,top300,46082,1,italian,italian
 nb,top300,10496,4,italian,italian
 nb,top300,2519,5,italian,italian
 nb,top300,10966,2,italian,italian
-nb,top300,21644,4,british,southern_us
+nb,top300,21644,4,british,british
 nb,top300,16773,2,jamaican,jamaican
 nb,top300,29771,5,vietnamese,thai
 nb,top300,2152,2,indian,indian
@@ -9008,12 +9008,12 @@ nb,top300,25652,2,italian,italian
 nb,top300,19664,5,italian,italian
 nb,top300,21000,2,thai,thai
 nb,top300,31869,3,irish,southern_us
-nb,top300,31039,5,indian,southern_us
+nb,top300,31039,5,indian,japanese
 nb,top300,3714,3,italian,cajun_creole
 nb,top300,10787,4,italian,italian
 nb,top300,33231,3,indian,indian
 nb,top300,31551,4,vietnamese,thai
-nb,top300,28786,3,italian,southern_us
+nb,top300,28786,3,italian,french
 nb,top300,44617,3,chinese,japanese
 nb,top300,16013,4,italian,italian
 nb,top300,28247,1,french,spanish
@@ -9041,7 +9041,7 @@ nb,top300,27145,4,moroccan,moroccan
 nb,top300,38563,5,italian,italian
 nb,top300,9741,5,thai,thai
 nb,top300,29401,1,italian,southern_us
-nb,top300,49637,3,cajun_creole,cajun_creole
+nb,top300,49637,3,cajun_creole,southern_us
 nb,top300,38544,3,indian,indian
 nb,top300,4068,5,indian,indian
 nb,top300,47940,2,italian,italian
@@ -9131,7 +9131,7 @@ nb,top300,16767,4,italian,italian
 nb,top300,39230,4,italian,italian
 nb,top300,32065,2,thai,thai
 nb,top300,48949,3,italian,italian
-nb,top300,4891,5,russian,irish
+nb,top300,4891,5,russian,mexican
 nb,top300,10885,5,italian,italian
 nb,top300,28842,2,thai,thai
 nb,top300,24020,4,italian,italian
@@ -9161,7 +9161,7 @@ nb,top300,42902,4,italian,italian
 nb,top300,3289,5,italian,italian
 nb,top300,4141,2,moroccan,greek
 nb,top300,38386,1,greek,italian
-nb,top300,8052,2,indian,southern_us
+nb,top300,8052,2,indian,british
 nb,top300,8032,2,moroccan,moroccan
 nb,top300,12605,4,vietnamese,filipino
 nb,top300,6632,4,italian,italian
@@ -9205,7 +9205,7 @@ nb,top300,39910,1,italian,italian
 nb,top300,31625,5,italian,irish
 nb,top300,17469,2,italian,italian
 nb,top300,6325,3,cajun_creole,cajun_creole
-nb,top300,41488,2,italian,italian
+nb,top300,41488,2,italian,spanish
 nb,top300,49279,3,thai,thai
 nb,top300,23032,3,brazilian,mexican
 nb,top300,36022,5,french,british
@@ -9226,7 +9226,7 @@ nb,top300,18687,2,british,southern_us
 nb,top300,35379,1,italian,italian
 nb,top300,18825,5,italian,greek
 nb,top300,30707,4,italian,italian
-nb,top300,43837,5,italian,southern_us
+nb,top300,43837,5,italian,japanese
 nb,top300,2261,5,chinese,chinese
 nb,top300,23966,5,italian,italian
 nb,top300,41003,1,moroccan,indian
@@ -9254,7 +9254,7 @@ nb,top300,15682,3,italian,french
 nb,top300,22782,5,thai,thai
 nb,top300,35137,3,jamaican,southern_us
 nb,top300,8118,2,italian,italian
-nb,top300,24622,4,italian,british
+nb,top300,24622,4,italian,russian
 nb,top300,13750,4,italian,italian
 nb,top300,33189,3,italian,british
 nb,top300,444,2,italian,italian
@@ -9319,10 +9319,10 @@ nb,top300,20500,4,italian,french
 nb,top300,34075,3,british,british
 nb,top300,23164,5,italian,italian
 nb,top300,31433,3,japanese,japanese
-nb,top300,21204,4,indian,southern_us
+nb,top300,21204,4,indian,brazilian
 nb,top300,8442,5,irish,jamaican
 nb,top300,33795,1,indian,italian
-nb,top300,4717,3,italian,filipino
+nb,top300,4717,3,italian,italian
 nb,top300,8971,5,italian,italian
 nb,top300,44590,4,italian,italian
 nb,top300,3776,5,italian,italian
@@ -9394,7 +9394,7 @@ nb,top300,36580,2,brazilian,cajun_creole
 nb,top300,32191,5,italian,italian
 nb,top300,21877,4,indian,filipino
 nb,top300,31806,3,italian,french
-nb,top300,44616,4,irish,southern_us
+nb,top300,44616,4,irish,irish
 nb,top300,25068,2,italian,italian
 nb,top300,9023,4,italian,italian
 nb,top300,12711,3,italian,italian
@@ -9405,14 +9405,14 @@ nb,top300,48366,2,italian,greek
 nb,top300,42552,5,italian,greek
 nb,top300,43611,2,italian,southern_us
 nb,top300,13741,1,italian,italian
-nb,top300,13176,4,korean,chinese
+nb,top300,13176,4,korean,korean
 nb,top300,34512,2,italian,italian
 nb,top300,1696,1,italian,italian
 nb,top300,32355,5,japanese,japanese
 nb,top300,25830,4,korean,korean
 nb,top300,9629,2,british,british
 nb,top300,43538,1,italian,southern_us
-nb,top300,26089,5,french,southern_us
+nb,top300,26089,5,french,british
 nb,top300,35728,3,chinese,chinese
 nb,top300,44929,5,filipino,southern_us
 nb,top300,451,5,indian,italian
@@ -9421,7 +9421,7 @@ nb,top300,27162,1,italian,italian
 nb,top300,39920,1,italian,mexican
 nb,top300,2215,3,italian,italian
 nb,top300,48837,1,thai,vietnamese
-nb,top300,21754,3,italian,italian
+nb,top300,21754,3,italian,spanish
 nb,top300,48514,5,italian,italian
 nb,top300,8013,3,italian,italian
 nb,top300,33412,2,italian,italian
@@ -9431,7 +9431,7 @@ nb,top300,32907,4,vietnamese,chinese
 nb,top300,10635,5,italian,italian
 nb,top300,43478,5,korean,chinese
 nb,top300,17904,2,italian,italian
-nb,top300,46560,3,italian,italian
+nb,top300,46560,3,italian,filipino
 nb,top300,24308,5,italian,russian
 nb,top300,3651,4,italian,southern_us
 nb,top300,46380,1,italian,italian
@@ -9494,7 +9494,7 @@ nb,top300,35201,5,italian,italian
 nb,top300,38479,1,italian,italian
 nb,top300,34918,1,italian,italian
 nb,top300,18248,4,italian,british
-nb,top300,1892,5,indian,french
+nb,top300,1892,5,indian,spanish
 nb,top300,26726,4,italian,italian
 nb,top300,48061,4,italian,italian
 nb,top300,23768,1,italian,italian
@@ -9505,7 +9505,7 @@ nb,top300,28996,4,italian,italian
 nb,top300,37012,3,indian,moroccan
 nb,top300,6216,3,italian,italian
 nb,top300,41552,4,korean,italian
-nb,top300,6587,3,italian,southern_us
+nb,top300,6587,3,italian,irish
 nb,top300,23553,5,chinese,chinese
 nb,top300,14402,1,italian,italian
 nb,top300,17232,1,italian,italian
@@ -9604,7 +9604,7 @@ nb,top300,15626,1,italian,italian
 nb,top300,7648,2,indian,indian
 nb,top300,2815,4,british,british
 nb,top300,34185,4,spanish,cajun_creole
-nb,top300,14876,3,moroccan,southern_us
+nb,top300,14876,3,moroccan,russian
 nb,top300,30381,3,cajun_creole,cajun_creole
 nb,top300,44477,2,chinese,chinese
 nb,top300,27006,3,japanese,chinese
@@ -9617,7 +9617,7 @@ nb,top300,20101,1,italian,italian
 nb,top300,7676,4,british,southern_us
 nb,top300,31048,2,greek,greek
 nb,top300,12822,5,italian,italian
-nb,top300,10154,1,brazilian,southern_us
+nb,top300,10154,1,brazilian,brazilian
 nb,top300,24482,4,italian,french
 nb,top300,20346,5,italian,italian
 nb,top300,17913,1,italian,italian
@@ -9771,7 +9771,7 @@ nb,top300,24970,1,italian,french
 nb,top300,2249,5,french,french
 nb,top300,43079,2,italian,italian
 nb,top300,3996,1,italian,italian
-nb,top300,17384,5,filipino,southern_us
+nb,top300,17384,5,filipino,british
 nb,top300,42938,4,italian,italian
 nb,top300,10798,1,italian,italian
 nb,top300,45531,2,chinese,chinese
@@ -9791,7 +9791,7 @@ nb,top300,32023,5,italian,italian
 nb,top300,33499,3,italian,italian
 nb,top300,47558,4,italian,french
 nb,top300,12824,4,italian,italian
-nb,top300,22282,2,french,mexican
+nb,top300,22282,2,french,russian
 nb,top300,28723,4,french,french
 nb,top300,14558,2,italian,italian
 nb,top300,49255,4,indian,indian
@@ -9836,7 +9836,7 @@ nb,top300,39650,5,italian,cajun_creole
 nb,top300,31086,1,italian,spanish
 nb,top300,46598,4,irish,southern_us
 nb,top300,21032,3,italian,italian
-nb,top300,43423,3,italian,southern_us
+nb,top300,43423,3,italian,irish
 nb,top300,15128,3,thai,thai
 nb,top300,29785,5,italian,italian
 nb,top300,41043,1,cajun_creole,cajun_creole
@@ -9934,7 +9934,7 @@ nb,top300,14201,3,italian,italian
 nb,top300,1227,5,indian,indian
 nb,top300,21940,4,chinese,chinese
 nb,top300,18657,3,italian,irish
-nb,top300,11399,1,brazilian,southern_us
+nb,top300,11399,1,brazilian,british
 nb,top300,29629,3,italian,italian
 nb,top300,11863,1,italian,moroccan
 nb,top300,20801,1,french,french
@@ -9962,7 +9962,7 @@ nb,top300,40214,2,italian,italian
 nb,top300,35524,1,italian,italian
 nb,top300,28632,3,moroccan,mexican
 nb,top300,37047,1,italian,italian
-nb,top300,31341,3,brazilian,mexican
+nb,top300,31341,3,brazilian,japanese
 nb,top300,43509,3,italian,southern_us
 nb,top300,49397,2,italian,southern_us
 nb,top300,5124,5,indian,indian
@@ -10071,7 +10071,7 @@ nb,top300,10699,4,french,italian
 nb,top300,21824,4,italian,italian
 nb,top300,28779,3,vietnamese,vietnamese
 nb,top300,31326,2,italian,italian
-nb,top300,48487,4,cajun_creole,greek
+nb,top300,48487,4,cajun_creole,cajun_creole
 nb,top300,39916,5,thai,vietnamese
 nb,top300,20632,2,french,french
 nb,top300,902,5,italian,cajun_creole
@@ -10135,7 +10135,7 @@ nb,top300,3884,3,russian,southern_us
 nb,top300,28809,1,italian,italian
 nb,top300,32805,2,italian,italian
 nb,top300,2438,1,italian,greek
-nb,top300,30574,2,japanese,southern_us
+nb,top300,30574,2,japanese,french
 nb,top300,41415,4,italian,irish
 nb,top300,21505,4,italian,french
 nb,top300,15992,2,french,greek
@@ -10225,7 +10225,7 @@ nb,top300,12773,3,chinese,chinese
 nb,top300,3865,3,vietnamese,filipino
 nb,top300,8729,4,indian,indian
 nb,top300,5173,1,chinese,chinese
-nb,top300,4917,5,italian,southern_us
+nb,top300,4917,5,italian,russian
 nb,top300,43521,2,italian,italian
 nb,top300,16636,3,chinese,japanese
 nb,top300,5819,2,italian,italian
@@ -10262,7 +10262,7 @@ nb,top300,23606,1,french,southern_us
 nb,top300,1472,1,italian,italian
 nb,top300,11841,4,russian,mexican
 nb,top300,21366,2,italian,italian
-nb,top300,39187,4,british,southern_us
+nb,top300,39187,4,british,british
 nb,top300,35972,5,italian,italian
 nb,top300,48324,4,italian,italian
 nb,top300,42294,4,italian,italian
@@ -10356,10 +10356,10 @@ nb,top300,45716,2,japanese,southern_us
 nb,top300,23688,2,korean,korean
 nb,top300,15506,4,italian,italian
 nb,top300,9175,2,italian,italian
-nb,top300,10455,4,french,italian
+nb,top300,10455,4,french,french
 nb,top300,7577,5,chinese,chinese
 nb,top300,45885,3,italian,italian
-nb,top300,37426,4,british,southern_us
+nb,top300,37426,4,british,british
 nb,top300,32363,1,irish,filipino
 nb,top300,8513,5,moroccan,indian
 nb,top300,32362,3,italian,italian
@@ -10430,7 +10430,7 @@ nb,top300,40582,5,spanish,italian
 nb,top300,33822,5,italian,mexican
 nb,top300,8025,4,spanish,greek
 nb,top300,23228,3,italian,italian
-nb,top300,39379,5,british,southern_us
+nb,top300,39379,5,british,british
 nb,top300,24913,3,indian,indian
 nb,top300,16640,4,spanish,french
 nb,top300,4822,3,vietnamese,vietnamese
@@ -10477,7 +10477,7 @@ nb,top300,35183,1,italian,italian
 nb,top300,40584,1,italian,italian
 nb,top300,17216,2,italian,italian
 nb,top300,7717,4,indian,indian
-nb,top300,5762,5,french,cajun_creole
+nb,top300,5762,5,french,french
 nb,top300,46539,1,french,southern_us
 nb,top300,6617,2,italian,italian
 nb,top300,15622,3,italian,italian
@@ -10602,16 +10602,16 @@ nb,top300,4269,5,italian,italian
 nb,top300,25011,4,cajun_creole,cajun_creole
 nb,top300,29436,4,japanese,indian
 nb,top300,32569,3,italian,italian
-nb,top300,43453,3,greek,italian
+nb,top300,43453,3,greek,greek
 nb,top300,629,4,italian,italian
-nb,top300,19067,5,chinese,chinese
-nb,top300,9384,3,british,southern_us
+nb,top300,19067,5,chinese,korean
+nb,top300,9384,3,british,british
 nb,top300,31726,3,italian,italian
 nb,top300,26053,5,indian,mexican
 nb,top300,42635,4,spanish,italian
 nb,top300,3487,4,italian,italian
 nb,top300,8817,5,irish,russian
-nb,top300,25144,4,irish,southern_us
+nb,top300,25144,4,irish,british
 nb,top300,9080,3,italian,french
 nb,top300,37045,3,italian,indian
 nb,top300,1030,1,italian,italian
@@ -10629,7 +10629,7 @@ nb,top300,42235,5,moroccan,moroccan
 nb,top300,5557,3,greek,italian
 nb,top300,37530,5,irish,french
 nb,top300,13989,4,italian,italian
-nb,top300,35331,5,italian,british
+nb,top300,35331,5,italian,irish
 nb,top300,49622,2,italian,italian
 nb,top300,43777,2,italian,southern_us
 nb,top300,12161,3,italian,italian
@@ -10656,7 +10656,7 @@ nb,top300,11427,4,italian,italian
 nb,top300,17447,3,italian,italian
 nb,top300,4451,5,italian,italian
 nb,top300,47379,5,spanish,spanish
-nb,top300,41249,1,vietnamese,filipino
+nb,top300,41249,1,vietnamese,chinese
 nb,top300,32467,4,italian,italian
 nb,top300,27333,5,vietnamese,vietnamese
 nb,top300,7803,4,italian,italian
@@ -10746,7 +10746,7 @@ nb,top300,41413,1,italian,italian
 nb,top300,8116,5,italian,moroccan
 nb,top300,10153,4,italian,italian
 nb,top300,35839,4,cajun_creole,southern_us
-nb,top300,24050,5,italian,italian
+nb,top300,24050,5,italian,cajun_creole
 nb,top300,37799,4,italian,italian
 nb,top300,18658,4,italian,italian
 nb,top300,2859,1,british,italian
@@ -10766,7 +10766,7 @@ nb,top300,21421,3,french,french
 nb,top300,31003,5,italian,italian
 nb,top300,40388,4,chinese,chinese
 nb,top300,40367,1,italian,french
-nb,top300,24011,2,vietnamese,korean
+nb,top300,24011,2,vietnamese,vietnamese
 nb,top300,21273,1,japanese,chinese
 nb,top300,28304,2,italian,italian
 nb,top300,18804,3,vietnamese,vietnamese
@@ -10857,7 +10857,7 @@ nb,top300,15147,3,italian,spanish
 nb,top300,49254,4,indian,french
 nb,top300,36090,4,italian,italian
 nb,top300,21698,4,italian,italian
-nb,top300,43649,1,british,southern_us
+nb,top300,43649,1,british,british
 nb,top300,33272,3,japanese,japanese
 nb,top300,32602,4,french,french
 nb,top300,24538,2,italian,italian
@@ -10891,7 +10891,7 @@ nb,top300,7051,1,chinese,chinese
 nb,top300,37192,5,italian,cajun_creole
 nb,top300,1879,5,vietnamese,vietnamese
 nb,top300,11118,4,italian,italian
-nb,top300,12486,1,cajun_creole,mexican
+nb,top300,12486,1,cajun_creole,cajun_creole
 nb,top300,49182,1,italian,italian
 nb,top300,35860,5,italian,italian
 nb,top300,21070,2,italian,southern_us
@@ -10967,17 +10967,17 @@ nb,top300,42061,3,italian,italian
 nb,top300,33990,4,italian,italian
 nb,top300,41520,5,italian,british
 nb,top300,36842,1,italian,italian
-nb,top300,5035,3,japanese,mexican
+nb,top300,5035,3,japanese,japanese
 nb,top300,18810,4,chinese,vietnamese
 nb,top300,20023,5,french,southern_us
 nb,top300,17512,1,italian,southern_us
 nb,top300,4077,1,italian,southern_us
 nb,top300,2265,1,italian,southern_us
-nb,top300,38686,5,korean,vietnamese
+nb,top300,38686,5,korean,thai
 nb,top300,40848,5,chinese,chinese
 nb,top300,47137,3,greek,italian
-nb,top300,12542,5,thai,korean
-nb,top300,1209,3,greek,southern_us
+nb,top300,12542,5,thai,thai
+nb,top300,1209,3,greek,spanish
 nb,top300,46051,5,italian,italian
 nb,top300,15520,2,italian,italian
 nb,top300,20286,2,french,french
@@ -11014,7 +11014,7 @@ nb,top300,33530,2,chinese,vietnamese
 nb,top300,46459,3,thai,vietnamese
 nb,top300,17448,3,indian,indian
 nb,top300,38980,3,thai,thai
-nb,top300,44837,2,italian,italian
+nb,top300,44837,2,italian,cajun_creole
 nb,top300,38138,2,italian,italian
 nb,top300,41688,5,greek,italian
 nb,top300,31860,1,italian,italian
@@ -11056,7 +11056,7 @@ nb,top300,47176,3,italian,italian
 nb,top300,47021,1,russian,mexican
 nb,top300,14431,2,japanese,italian
 nb,top300,6826,4,french,french
-nb,top300,26402,1,italian,thai
+nb,top300,26402,1,italian,filipino
 nb,top300,37832,5,chinese,japanese
 nb,top300,19807,3,french,italian
 nb,top300,18033,5,italian,italian
@@ -11064,7 +11064,7 @@ nb,top300,11323,4,italian,italian
 nb,top300,17175,4,greek,southern_us
 nb,top300,22367,4,cajun_creole,cajun_creole
 nb,top300,19342,5,italian,italian
-nb,top300,21208,2,spanish,cajun_creole
+nb,top300,21208,2,spanish,indian
 nb,top300,44932,1,korean,korean
 nb,top300,35803,4,italian,spanish
 nb,top300,41544,5,italian,italian
@@ -11152,7 +11152,7 @@ nb,top300,32347,1,korean,korean
 nb,top300,43756,5,italian,italian
 nb,top300,27775,3,italian,southern_us
 nb,top300,6196,1,chinese,chinese
-nb,top300,30866,3,italian,italian
+nb,top300,30866,3,italian,greek
 nb,top300,6022,1,italian,italian
 nb,top300,15590,4,italian,italian
 nb,top300,41491,2,italian,italian
@@ -11283,7 +11283,7 @@ nb,top300,49215,4,italian,italian
 nb,top300,912,3,italian,italian
 nb,top300,19616,4,italian,italian
 nb,top300,31727,3,italian,italian
-nb,top300,23433,1,italian,greek
+nb,top300,23433,1,italian,italian
 nb,top300,24535,1,italian,italian
 nb,top300,25769,5,italian,italian
 nb,top300,47996,5,italian,italian
@@ -11374,7 +11374,7 @@ nb,top300,34239,3,italian,italian
 nb,top300,3732,1,cajun_creole,southern_us
 nb,top300,5769,4,thai,southern_us
 nb,top300,22808,3,italian,russian
-nb,top300,12977,5,italian,italian
+nb,top300,12977,5,italian,british
 nb,top300,46529,3,italian,italian
 nb,top300,35816,3,italian,italian
 nb,top300,33313,5,italian,italian
@@ -11506,7 +11506,7 @@ nb,top300,45130,4,italian,italian
 nb,top300,36616,1,greek,italian
 nb,top300,45544,1,french,italian
 nb,top300,24148,5,vietnamese,filipino
-nb,top300,10976,3,french,french
+nb,top300,10976,3,french,russian
 nb,top300,35886,1,italian,cajun_creole
 nb,top300,29845,2,cajun_creole,cajun_creole
 nb,top300,44750,4,greek,indian
@@ -11533,7 +11533,7 @@ nb,top300,9039,4,italian,british
 nb,top300,28599,5,british,irish
 nb,top300,22466,5,cajun_creole,cajun_creole
 nb,top300,13519,3,french,british
-nb,top300,27974,2,italian,southern_us
+nb,top300,27974,2,italian,italian
 nb,top300,1325,5,italian,italian
 nb,top300,23974,3,french,french
 nb,top300,2558,2,italian,spanish
@@ -11561,7 +11561,7 @@ nb,top300,15219,1,italian,italian
 nb,top300,47040,2,french,french
 nb,top300,26774,4,italian,italian
 nb,top300,35378,3,italian,italian
-nb,top300,12635,2,greek,greek
+nb,top300,12635,2,greek,moroccan
 nb,top300,22756,2,korean,korean
 nb,top300,41031,1,japanese,filipino
 nb,top300,24946,1,italian,southern_us
@@ -11587,7 +11587,7 @@ nb,top300,9090,5,italian,italian
 nb,top300,42365,5,italian,italian
 nb,top300,36985,5,italian,italian
 nb,top300,47116,5,italian,italian
-nb,top300,29556,4,thai,french
+nb,top300,29556,4,thai,spanish
 nb,top300,13267,1,chinese,chinese
 nb,top300,19970,2,spanish,italian
 nb,top300,19296,1,italian,italian
@@ -11620,7 +11620,7 @@ nb,top300,3129,5,italian,italian
 nb,top300,25191,1,italian,italian
 nb,top300,37936,5,greek,greek
 nb,top300,10837,4,italian,italian
-nb,top300,20390,3,jamaican,jamaican
+nb,top300,20390,3,jamaican,indian
 nb,top300,28641,2,italian,italian
 nb,top300,42926,2,chinese,japanese
 nb,top300,48432,2,japanese,chinese
@@ -11648,7 +11648,7 @@ nb,top300,14128,4,japanese,korean
 nb,top300,35052,1,thai,thai
 nb,top300,13413,2,italian,italian
 nb,top300,14865,3,irish,southern_us
-nb,top300,16605,5,french,french
+nb,top300,16605,5,french,british
 nb,top300,26540,1,italian,italian
 nb,top300,28703,1,cajun_creole,cajun_creole
 nb,top300,26250,3,moroccan,moroccan
@@ -11730,7 +11730,7 @@ nb,top300,40140,5,french,cajun_creole
 nb,top300,29175,5,moroccan,indian
 nb,top300,9198,1,italian,spanish
 nb,top300,17641,2,italian,italian
-nb,top300,36074,4,russian,southern_us
+nb,top300,36074,4,russian,russian
 nb,top300,17262,3,italian,italian
 nb,top300,8860,2,italian,italian
 nb,top300,11408,5,indian,indian
@@ -11787,7 +11787,7 @@ nb,top300,29387,5,indian,indian
 nb,top300,18639,3,italian,italian
 nb,top300,1734,4,italian,italian
 nb,top300,46351,3,thai,thai
-nb,top300,23372,5,japanese,chinese
+nb,top300,23372,5,japanese,thai
 nb,top300,1445,5,italian,greek
 nb,top300,9120,2,french,italian
 nb,top300,12145,1,indian,moroccan
@@ -11904,7 +11904,7 @@ nb,top300,40675,3,indian,mexican
 nb,top300,31755,2,indian,southern_us
 nb,top300,44737,3,italian,italian
 nb,top300,467,2,italian,italian
-nb,top300,5714,4,italian,southern_us
+nb,top300,5714,4,italian,british
 nb,top300,4659,3,italian,italian
 nb,top300,38933,1,chinese,chinese
 nb,top300,10677,3,italian,italian
@@ -11926,7 +11926,7 @@ nb,top300,19613,2,italian,italian
 nb,top300,33249,1,korean,korean
 nb,top300,20379,3,italian,italian
 nb,top300,34753,4,thai,chinese
-nb,top300,24660,1,vietnamese,vietnamese
+nb,top300,24660,1,vietnamese,thai
 nb,top300,35492,5,italian,italian
 nb,top300,48299,2,italian,southern_us
 nb,top300,5894,4,greek,italian
@@ -11945,7 +11945,7 @@ nb,top300,36903,3,italian,italian
 nb,top300,20720,3,cajun_creole,cajun_creole
 nb,top300,9691,2,japanese,indian
 nb,top300,41037,2,japanese,japanese
-nb,top300,35838,4,italian,italian
+nb,top300,35838,4,italian,japanese
 nb,top300,105,2,french,french
 nb,top300,46749,1,korean,korean
 nb,top300,15550,3,italian,italian
@@ -11991,7 +11991,7 @@ nb,top300,8530,2,korean,korean
 nb,top300,11886,4,spanish,french
 nb,top300,699,4,moroccan,moroccan
 nb,top300,16582,3,moroccan,moroccan
-nb,top300,9058,3,moroccan,indian
+nb,top300,9058,3,moroccan,moroccan
 nb,top300,4715,5,vietnamese,brazilian
 nb,top300,2107,2,mexican,mexican
 nb,top300,6886,4,french,french
@@ -12059,7 +12059,7 @@ nb,top300,46135,4,mexican,mexican
 nb,top300,32480,2,greek,greek
 nb,top300,3605,2,chinese,chinese
 nb,top300,41363,2,cajun_creole,cajun_creole
-nb,top300,9291,3,mexican,mexican
+nb,top300,9291,3,mexican,brazilian
 nb,top300,6164,5,thai,thai
 nb,top300,6115,1,mexican,mexican
 nb,top300,23629,3,mexican,mexican
@@ -12092,7 +12092,7 @@ nb,top300,18203,4,mexican,mexican
 nb,top300,32489,4,chinese,chinese
 nb,top300,26647,5,mexican,greek
 nb,top300,34240,5,british,french
-nb,top300,8579,4,japanese,italian
+nb,top300,8579,4,japanese,french
 nb,top300,49639,3,mexican,mexican
 nb,top300,24029,3,chinese,chinese
 nb,top300,45990,4,thai,mexican
@@ -12107,7 +12107,7 @@ nb,top300,35136,1,japanese,korean
 nb,top300,36947,5,mexican,mexican
 nb,top300,47505,5,mexican,southern_us
 nb,top300,31438,5,cajun_creole,cajun_creole
-nb,top300,30835,5,filipino,filipino
+nb,top300,30835,5,filipino,vietnamese
 nb,top300,1121,4,chinese,japanese
 nb,top300,24410,2,british,southern_us
 nb,top300,37236,5,mexican,mexican
@@ -12156,7 +12156,7 @@ nb,top300,22946,3,mexican,mexican
 nb,top300,18523,3,mexican,mexican
 nb,top300,5821,4,cajun_creole,cajun_creole
 nb,top300,14570,5,mexican,mexican
-nb,top300,20979,2,french,moroccan
+nb,top300,20979,2,french,italian
 nb,top300,3268,2,mexican,southern_us
 nb,top300,22040,1,mexican,mexican
 nb,top300,4470,3,indian,indian
@@ -12187,12 +12187,12 @@ nb,top300,8145,1,mexican,mexican
 nb,top300,29010,2,spanish,italian
 nb,top300,20807,4,vietnamese,vietnamese
 nb,top300,29940,4,mexican,mexican
-nb,top300,41175,3,cajun_creole,cajun_creole
+nb,top300,41175,3,cajun_creole,mexican
 nb,top300,432,5,mexican,mexican
 nb,top300,30253,5,mexican,mexican
-nb,top300,48354,5,greek,greek
+nb,top300,48354,5,greek,italian
 nb,top300,19312,1,mexican,mexican
-nb,top300,28943,3,irish,thai
+nb,top300,28943,3,irish,jamaican
 nb,top300,22434,5,mexican,mexican
 nb,top300,47908,4,filipino,filipino
 nb,top300,5125,5,indian,indian
@@ -12256,7 +12256,7 @@ nb,top300,34401,3,indian,indian
 nb,top300,6874,2,mexican,mexican
 nb,top300,16660,3,mexican,mexican
 nb,top300,15410,5,greek,greek
-nb,top300,4995,2,french,british
+nb,top300,4995,2,french,irish
 nb,top300,1972,1,mexican,mexican
 nb,top300,27995,5,mexican,mexican
 nb,top300,7840,5,mexican,moroccan
@@ -12265,7 +12265,7 @@ nb,top300,14105,5,mexican,mexican
 nb,top300,43131,4,mexican,mexican
 nb,top300,45390,2,mexican,mexican
 nb,top300,39811,1,mexican,mexican
-nb,top300,48845,3,moroccan,southern_us
+nb,top300,48845,3,moroccan,french
 nb,top300,10297,2,mexican,italian
 nb,top300,34662,5,brazilian,mexican
 nb,top300,13175,4,mexican,southern_us
@@ -12287,7 +12287,7 @@ nb,top300,5241,4,mexican,mexican
 nb,top300,33819,5,mexican,mexican
 nb,top300,33542,3,spanish,italian
 nb,top300,48689,5,mexican,mexican
-nb,top300,36735,1,vietnamese,thai
+nb,top300,36735,1,vietnamese,vietnamese
 nb,top300,25566,2,mexican,mexican
 nb,top300,44986,2,russian,russian
 nb,top300,32130,4,vietnamese,vietnamese
@@ -12330,7 +12330,7 @@ nb,top300,25675,1,mexican,mexican
 nb,top300,21508,1,cajun_creole,cajun_creole
 nb,top300,36637,1,thai,vietnamese
 nb,top300,33645,3,spanish,french
-nb,top300,41144,4,mexican,southern_us
+nb,top300,41144,4,mexican,mexican
 nb,top300,41260,5,vietnamese,thai
 nb,top300,41854,2,japanese,japanese
 nb,top300,36992,3,chinese,russian
@@ -12349,7 +12349,7 @@ nb,top300,29478,4,mexican,mexican
 nb,top300,2363,3,mexican,mexican
 nb,top300,32736,1,mexican,mexican
 nb,top300,29908,5,chinese,chinese
-nb,top300,49040,2,japanese,filipino
+nb,top300,49040,2,japanese,jamaican
 nb,top300,38872,3,cajun_creole,cajun_creole
 nb,top300,7769,1,thai,thai
 nb,top300,43234,2,british,southern_us
@@ -12357,7 +12357,7 @@ nb,top300,22956,5,chinese,chinese
 nb,top300,2241,3,japanese,chinese
 nb,top300,3306,2,mexican,mexican
 nb,top300,38461,1,cajun_creole,southern_us
-nb,top300,5227,5,mexican,southern_us
+nb,top300,5227,5,mexican,brazilian
 nb,top300,46256,1,british,spanish
 nb,top300,33643,5,mexican,mexican
 nb,top300,14915,1,chinese,chinese
@@ -12545,7 +12545,7 @@ nb,top300,33273,2,mexican,mexican
 nb,top300,15641,5,japanese,japanese
 nb,top300,34563,2,mexican,mexican
 nb,top300,42221,5,mexican,mexican
-nb,top300,25119,1,cajun_creole,italian
+nb,top300,25119,1,cajun_creole,spanish
 nb,top300,11624,4,russian,french
 nb,top300,7833,1,vietnamese,italian
 nb,top300,40801,4,mexican,mexican
@@ -12621,7 +12621,7 @@ nb,top300,2371,3,cajun_creole,cajun_creole
 nb,top300,23573,1,indian,indian
 nb,top300,15057,3,irish,jamaican
 nb,top300,19029,3,jamaican,southern_us
-nb,top300,25727,4,mexican,mexican
+nb,top300,25727,4,mexican,moroccan
 nb,top300,28978,2,spanish,southern_us
 nb,top300,24481,3,mexican,spanish
 nb,top300,26342,1,french,french
@@ -12655,7 +12655,7 @@ nb,top300,39739,2,thai,thai
 nb,top300,9214,4,chinese,korean
 nb,top300,38892,3,cajun_creole,cajun_creole
 nb,top300,28141,5,mexican,mexican
-nb,top300,29919,1,mexican,mexican
+nb,top300,29919,1,mexican,indian
 nb,top300,17339,2,mexican,mexican
 nb,top300,8829,1,french,southern_us
 nb,top300,40829,1,thai,japanese
@@ -12702,7 +12702,7 @@ nb,top300,41673,5,japanese,chinese
 nb,top300,32132,2,chinese,chinese
 nb,top300,2712,5,mexican,italian
 nb,top300,28021,3,chinese,chinese
-nb,top300,39869,1,mexican,british
+nb,top300,39869,1,mexican,french
 nb,top300,16209,2,mexican,mexican
 nb,top300,14004,5,chinese,chinese
 nb,top300,41637,2,mexican,mexican
@@ -12736,7 +12736,7 @@ nb,top300,49580,2,mexican,mexican
 nb,top300,7941,3,indian,brazilian
 nb,top300,29269,1,mexican,mexican
 nb,top300,10715,1,mexican,mexican
-nb,top300,42352,3,vietnamese,southern_us
+nb,top300,42352,3,vietnamese,brazilian
 nb,top300,23392,5,moroccan,moroccan
 nb,top300,36080,1,thai,vietnamese
 nb,top300,46481,2,mexican,mexican
@@ -12887,7 +12887,7 @@ nb,top300,32621,3,mexican,mexican
 nb,top300,40782,2,greek,greek
 nb,top300,2313,5,mexican,mexican
 nb,top300,2004,1,mexican,mexican
-nb,top300,45052,1,spanish,spanish
+nb,top300,45052,1,spanish,cajun_creole
 nb,top300,27819,2,chinese,chinese
 nb,top300,36615,2,cajun_creole,cajun_creole
 nb,top300,13001,1,mexican,mexican
@@ -12923,7 +12923,7 @@ nb,top300,28253,2,mexican,mexican
 nb,top300,24929,1,french,japanese
 nb,top300,39596,3,mexican,mexican
 nb,top300,12695,2,mexican,mexican
-nb,top300,40006,4,french,southern_us
+nb,top300,40006,4,french,british
 nb,top300,11315,3,mexican,southern_us
 nb,top300,37509,4,mexican,mexican
 nb,top300,89,4,mexican,mexican
@@ -13055,7 +13055,7 @@ nb,top300,47706,4,mexican,mexican
 nb,top300,47978,4,jamaican,mexican
 nb,top300,21307,2,cajun_creole,cajun_creole
 nb,top300,45923,2,thai,chinese
-nb,top300,38334,1,chinese,chinese
+nb,top300,38334,1,chinese,korean
 nb,top300,48555,4,mexican,mexican
 nb,top300,39617,2,mexican,mexican
 nb,top300,29081,3,indian,indian
@@ -13247,7 +13247,7 @@ nb,top300,34833,5,thai,thai
 nb,top300,17147,5,mexican,mexican
 nb,top300,24484,5,chinese,chinese
 nb,top300,7987,4,mexican,mexican
-nb,top300,916,5,chinese,chinese
+nb,top300,916,5,chinese,vietnamese
 nb,top300,14147,4,irish,southern_us
 nb,top300,15516,2,mexican,mexican
 nb,top300,27284,2,moroccan,spanish
@@ -13462,7 +13462,7 @@ nb,top300,16849,3,japanese,southern_us
 nb,top300,28434,2,indian,indian
 nb,top300,8461,4,japanese,indian
 nb,top300,9859,1,mexican,southern_us
-nb,top300,43355,2,mexican,moroccan
+nb,top300,43355,2,mexican,mexican
 nb,top300,39502,4,mexican,mexican
 nb,top300,26621,3,indian,indian
 nb,top300,32037,1,korean,korean
@@ -13475,7 +13475,7 @@ nb,top300,48939,4,mexican,mexican
 nb,top300,25648,1,mexican,mexican
 nb,top300,43948,2,mexican,mexican
 nb,top300,14449,2,indian,indian
-nb,top300,22773,1,mexican,russian
+nb,top300,22773,1,mexican,mexican
 nb,top300,38745,5,japanese,indian
 nb,top300,45285,4,mexican,mexican
 nb,top300,16367,3,thai,italian
@@ -13536,7 +13536,7 @@ nb,top300,49083,1,mexican,mexican
 nb,top300,36828,4,mexican,mexican
 nb,top300,27767,4,french,french
 nb,top300,25032,1,thai,filipino
-nb,top300,24071,5,japanese,italian
+nb,top300,24071,5,japanese,japanese
 nb,top300,501,4,irish,southern_us
 nb,top300,34012,2,indian,moroccan
 nb,top300,9898,5,mexican,southern_us
@@ -13651,7 +13651,7 @@ nb,top300,35237,5,russian,russian
 nb,top300,19508,4,irish,southern_us
 nb,top300,35062,5,mexican,mexican
 nb,top300,36062,1,mexican,mexican
-nb,top300,15573,3,french,southern_us
+nb,top300,15573,3,french,greek
 nb,top300,41958,2,mexican,mexican
 nb,top300,47190,1,chinese,chinese
 nb,top300,42231,2,french,french
@@ -13695,7 +13695,7 @@ nb,top300,2267,1,british,british
 nb,top300,20384,3,mexican,mexican
 nb,top300,43032,4,japanese,chinese
 nb,top300,27695,3,mexican,mexican
-nb,top300,32694,5,cajun_creole,irish
+nb,top300,32694,5,cajun_creole,southern_us
 nb,top300,8905,5,mexican,mexican
 nb,top300,11096,4,mexican,thai
 nb,top300,33159,1,indian,indian
@@ -13724,10 +13724,10 @@ nb,top300,44292,1,mexican,mexican
 nb,top300,28333,1,mexican,mexican
 nb,top300,49371,4,japanese,japanese
 nb,top300,13062,2,mexican,italian
-nb,top300,31330,1,indian,russian
-nb,top300,40325,1,vietnamese,southern_us
+nb,top300,31330,1,indian,southern_us
+nb,top300,40325,1,vietnamese,brazilian
 nb,top300,41122,4,indian,indian
-nb,top300,24104,4,thai,indian
+nb,top300,24104,4,thai,thai
 nb,top300,18351,1,mexican,mexican
 nb,top300,17202,4,mexican,mexican
 nb,top300,8409,2,mexican,mexican
@@ -13736,7 +13736,7 @@ nb,top300,33026,5,french,french
 nb,top300,10701,5,filipino,filipino
 nb,top300,7459,1,mexican,mexican
 nb,top300,22856,4,japanese,chinese
-nb,top300,31529,2,russian,filipino
+nb,top300,31529,2,russian,russian
 nb,top300,2006,5,indian,indian
 nb,top300,8319,3,japanese,italian
 nb,top300,11918,4,indian,indian
@@ -13745,9 +13745,9 @@ nb,top300,33020,3,mexican,southern_us
 nb,top300,17461,1,indian,indian
 nb,top300,39117,5,thai,thai
 nb,top300,39686,2,mexican,russian
-nb,top300,803,3,british,british
+nb,top300,803,3,british,russian
 nb,top300,12255,1,greek,greek
-nb,top300,36780,2,mexican,southern_us
+nb,top300,36780,2,mexican,japanese
 nb,top300,3362,2,moroccan,russian
 nb,top300,42145,1,jamaican,vietnamese
 nb,top300,27996,5,greek,italian
@@ -13914,7 +13914,7 @@ nb,top300,20353,3,mexican,mexican
 nb,top300,8785,4,cajun_creole,cajun_creole
 nb,top300,28722,1,mexican,mexican
 nb,top300,19015,2,japanese,japanese
-nb,top300,28704,4,mexican,british
+nb,top300,28704,4,mexican,mexican
 nb,top300,49323,2,british,southern_us
 nb,top300,35537,1,indian,french
 nb,top300,10183,4,mexican,mexican
@@ -13993,12 +13993,12 @@ nb,top300,46806,3,cajun_creole,cajun_creole
 nb,top300,13279,2,korean,korean
 nb,top300,4604,1,japanese,japanese
 nb,top300,30132,2,mexican,mexican
-nb,top300,29594,3,french,italian
+nb,top300,29594,3,french,french
 nb,top300,43560,4,british,southern_us
 nb,top300,36429,2,indian,indian
 nb,top300,7187,1,thai,vietnamese
 nb,top300,28300,5,mexican,mexican
-nb,top300,43053,1,vietnamese,vietnamese
+nb,top300,43053,1,vietnamese,thai
 nb,top300,18785,4,french,french
 nb,top300,15307,4,mexican,mexican
 nb,top300,36685,1,mexican,mexican
@@ -14043,7 +14043,7 @@ nb,top300,1302,3,mexican,thai
 nb,top300,20029,1,chinese,chinese
 nb,top300,34787,4,thai,thai
 nb,top300,30190,4,french,french
-nb,top300,28038,5,french,greek
+nb,top300,28038,5,french,cajun_creole
 nb,top300,26468,1,jamaican,jamaican
 nb,top300,19505,4,mexican,italian
 nb,top300,19614,3,mexican,mexican
@@ -14261,7 +14261,7 @@ nb,top300,34807,4,mexican,mexican
 nb,top300,15757,1,irish,irish
 nb,top300,33311,3,mexican,mexican
 nb,top300,34595,3,spanish,italian
-nb,top300,27807,1,greek,greek
+nb,top300,27807,1,greek,spanish
 nb,top300,3428,1,mexican,british
 nb,top300,38384,4,mexican,mexican
 nb,top300,31516,2,mexican,southern_us
@@ -14416,7 +14416,7 @@ nb,top300,1424,4,british,british
 nb,top300,17036,5,mexican,mexican
 nb,top300,46376,4,cajun_creole,cajun_creole
 nb,top300,47302,1,chinese,chinese
-nb,top300,11023,1,vietnamese,southern_us
+nb,top300,11023,1,vietnamese,brazilian
 nb,top300,9375,1,brazilian,southern_us
 nb,top300,23511,4,indian,spanish
 nb,top300,48028,1,indian,southern_us
@@ -14433,7 +14433,7 @@ nb,top300,11468,1,chinese,japanese
 nb,top300,33860,2,mexican,mexican
 nb,top300,18080,4,chinese,filipino
 nb,top300,33276,2,greek,greek
-nb,top300,18302,4,greek,mexican
+nb,top300,18302,4,greek,spanish
 nb,top300,31889,3,mexican,mexican
 nb,top300,29806,1,mexican,mexican
 nb,top300,43446,3,moroccan,moroccan
@@ -14549,11 +14549,11 @@ nb,top300,8320,1,greek,greek
 nb,top300,22781,1,mexican,mexican
 nb,top300,4927,3,japanese,japanese
 nb,top300,8886,3,mexican,italian
-nb,top300,2796,2,russian,british
+nb,top300,2796,2,russian,french
 nb,top300,44915,4,chinese,chinese
 nb,top300,31812,2,mexican,mexican
 nb,top300,43405,5,indian,indian
-nb,top300,45912,3,french,irish
+nb,top300,45912,3,french,russian
 nb,top300,4463,5,indian,indian
 nb,top300,38148,5,cajun_creole,british
 nb,top300,13116,2,jamaican,jamaican
@@ -14584,7 +14584,7 @@ nb,top300,24018,5,mexican,indian
 nb,top300,45633,1,mexican,mexican
 nb,top300,8288,1,mexican,mexican
 nb,top300,31451,3,mexican,mexican
-nb,top300,19478,4,chinese,southern_us
+nb,top300,19478,4,chinese,british
 nb,top300,31531,1,russian,russian
 nb,top300,32757,3,chinese,chinese
 nb,top300,30145,2,mexican,mexican
@@ -14638,7 +14638,7 @@ nb,top300,33768,1,irish,southern_us
 nb,top300,3936,4,mexican,italian
 nb,top300,28166,5,filipino,filipino
 nb,top300,41364,4,mexican,jamaican
-nb,top300,9754,1,japanese,russian
+nb,top300,9754,1,japanese,japanese
 nb,top300,43198,3,moroccan,spanish
 nb,top300,5081,1,mexican,mexican
 nb,top300,13120,1,japanese,indian
@@ -14763,7 +14763,7 @@ nb,top300,49678,4,mexican,mexican
 nb,top300,352,2,mexican,mexican
 nb,top300,2824,3,british,french
 nb,top300,16203,4,spanish,spanish
-nb,top300,22011,3,mexican,filipino
+nb,top300,22011,3,mexican,indian
 nb,top300,17069,5,mexican,mexican
 nb,top300,49076,3,british,southern_us
 nb,top300,44393,4,cajun_creole,cajun_creole
@@ -14799,7 +14799,7 @@ nb,top300,42209,1,mexican,mexican
 nb,top300,18413,5,mexican,mexican
 nb,top300,34987,1,mexican,mexican
 nb,top300,8222,4,vietnamese,japanese
-nb,top300,5954,4,moroccan,italian
+nb,top300,5954,4,moroccan,greek
 nb,top300,13190,3,cajun_creole,southern_us
 nb,top300,32865,1,mexican,southern_us
 nb,top300,5382,2,mexican,mexican
@@ -14823,7 +14823,7 @@ nb,top300,30177,3,mexican,mexican
 nb,top300,10335,4,mexican,mexican
 nb,top300,11537,5,spanish,french
 nb,top300,6229,4,french,british
-nb,top300,2167,4,mexican,russian
+nb,top300,2167,4,mexican,mexican
 nb,top300,43542,2,moroccan,moroccan
 nb,top300,17289,2,french,italian
 nb,top300,41462,3,mexican,mexican
@@ -14886,7 +14886,7 @@ nb,top300,38652,5,mexican,mexican
 nb,top300,26272,5,indian,japanese
 nb,top300,44503,4,mexican,mexican
 nb,top300,6857,4,indian,indian
-nb,top300,3393,5,mexican,indian
+nb,top300,3393,5,mexican,mexican
 nb,top300,35680,1,mexican,mexican
 nb,top300,3155,3,jamaican,spanish
 nb,top300,28085,3,british,southern_us
@@ -14973,7 +14973,7 @@ nb,top300,40259,3,mexican,mexican
 nb,top300,17824,2,british,southern_us
 nb,top300,30289,1,japanese,japanese
 nb,top300,26781,2,irish,japanese
-nb,top300,34800,3,indian,southern_us
+nb,top300,34800,3,indian,japanese
 nb,top300,20445,2,mexican,mexican
 nb,top300,1315,2,mexican,mexican
 nb,top300,23907,1,greek,italian
@@ -14989,17 +14989,17 @@ nb,top300,36171,3,thai,japanese
 nb,top300,24753,4,mexican,italian
 nb,top300,17553,3,mexican,mexican
 nb,top300,40907,1,russian,southern_us
-nb,top300,6367,3,mexican,filipino
+nb,top300,6367,3,mexican,mexican
 nb,top300,26214,4,mexican,mexican
 nb,top300,1746,4,mexican,mexican
 nb,top300,22122,2,chinese,chinese
 nb,top300,15475,5,mexican,mexican
-nb,top300,20019,1,mexican,british
+nb,top300,20019,1,mexican,southern_us
 nb,top300,1504,5,filipino,southern_us
 nb,top300,7720,2,mexican,mexican
 nb,top300,42732,5,indian,indian
 nb,top300,22944,4,chinese,chinese
-nb,top300,29259,2,brazilian,moroccan
+nb,top300,29259,2,brazilian,spanish
 nb,top300,28180,3,french,french
 nb,top300,42739,2,mexican,mexican
 nb,top300,28593,1,moroccan,moroccan
@@ -15027,7 +15027,7 @@ nb,top300,16491,3,mexican,mexican
 nb,top300,44759,4,mexican,mexican
 nb,top300,46969,2,mexican,mexican
 nb,top300,14040,5,thai,thai
-nb,top300,46804,5,french,irish
+nb,top300,46804,5,french,jamaican
 nb,top300,21869,1,mexican,mexican
 nb,top300,4959,3,greek,southern_us
 nb,top300,14528,1,mexican,mexican
@@ -15063,7 +15063,7 @@ nb,top300,209,1,mexican,mexican
 nb,top300,10065,2,mexican,mexican
 nb,top300,23289,5,mexican,mexican
 nb,top300,23838,5,mexican,mexican
-nb,top300,14695,2,cajun_creole,spanish
+nb,top300,14695,2,cajun_creole,mexican
 nb,top300,7352,3,mexican,mexican
 nb,top300,43235,3,mexican,spanish
 nb,top300,2365,3,indian,italian
@@ -15143,7 +15143,7 @@ nb,top300,13860,4,mexican,mexican
 nb,top300,44600,2,british,french
 nb,top300,37219,4,mexican,mexican
 nb,top300,32552,2,mexican,mexican
-nb,top300,33857,3,chinese,chinese
+nb,top300,33857,3,chinese,korean
 nb,top300,35966,5,greek,greek
 nb,top300,49343,1,mexican,mexican
 nb,top300,45546,4,indian,indian
@@ -15252,7 +15252,7 @@ nb,top300,4676,4,chinese,chinese
 nb,top300,33400,2,chinese,chinese
 nb,top300,4440,1,mexican,mexican
 nb,top300,37174,2,spanish,italian
-nb,top300,46834,4,korean,korean
+nb,top300,46834,4,korean,chinese
 nb,top300,9972,5,cajun_creole,cajun_creole
 nb,top300,26230,3,mexican,mexican
 nb,top300,49013,4,filipino,filipino
@@ -15300,7 +15300,7 @@ nb,top300,32161,4,moroccan,moroccan
 nb,top300,48399,3,mexican,mexican
 nb,top300,14505,2,mexican,mexican
 nb,top300,40544,3,mexican,mexican
-nb,top300,30112,5,mexican,brazilian
+nb,top300,30112,5,mexican,thai
 nb,top300,21992,1,chinese,chinese
 nb,top300,2132,4,french,southern_us
 nb,top300,15657,3,japanese,japanese
@@ -15481,10 +15481,10 @@ nb,top300,31758,3,greek,greek
 nb,top300,18407,5,french,french
 nb,top300,39756,4,mexican,mexican
 nb,top300,47243,2,mexican,mexican
-nb,top300,24313,2,mexican,brazilian
+nb,top300,24313,2,mexican,mexican
 nb,top300,37019,3,mexican,mexican
 nb,top300,29844,5,mexican,mexican
-nb,top300,41276,1,mexican,mexican
+nb,top300,41276,1,mexican,brazilian
 nb,top300,18550,1,mexican,mexican
 nb,top300,39975,1,mexican,mexican
 nb,top300,5416,5,japanese,japanese
@@ -15625,7 +15625,7 @@ nb,top300,19396,2,spanish,italian
 nb,top300,46768,4,french,italian
 nb,top300,19070,1,indian,southern_us
 nb,top300,3048,3,mexican,southern_us
-nb,top300,24194,3,spanish,spanish
+nb,top300,24194,3,spanish,italian
 nb,top300,32019,3,japanese,japanese
 nb,top300,20544,1,chinese,chinese
 nb,top300,41914,3,mexican,mexican
@@ -15645,7 +15645,7 @@ nb,top300,5471,2,irish,southern_us
 nb,top300,8737,2,british,southern_us
 nb,top300,18211,1,mexican,mexican
 nb,top300,18118,2,mexican,southern_us
-nb,top300,23940,3,cajun_creole,southern_us
+nb,top300,23940,3,cajun_creole,cajun_creole
 nb,top300,5895,1,cajun_creole,cajun_creole
 nb,top300,46194,5,mexican,mexican
 nb,top300,35475,3,mexican,mexican
@@ -15770,7 +15770,7 @@ nb,top300,5005,4,greek,greek
 nb,top300,15146,1,cajun_creole,southern_us
 nb,top300,43934,1,thai,thai
 nb,top300,38867,5,chinese,thai
-nb,top300,8067,4,indian,italian
+nb,top300,8067,4,indian,filipino
 nb,top300,7988,4,irish,russian
 nb,top300,34956,4,mexican,mexican
 nb,top300,7490,2,thai,chinese
@@ -15790,7 +15790,7 @@ nb,top300,15486,4,mexican,mexican
 nb,top300,33779,1,mexican,southern_us
 nb,top300,4246,2,korean,korean
 nb,top300,25257,4,mexican,mexican
-nb,top300,13485,3,cajun_creole,southern_us
+nb,top300,13485,3,cajun_creole,russian
 nb,top300,28337,1,mexican,southern_us
 nb,top300,41675,4,indian,indian
 nb,top300,22902,5,mexican,mexican
@@ -15817,7 +15817,7 @@ nb,top300,40766,4,mexican,mexican
 nb,top300,754,3,mexican,mexican
 nb,top300,39120,4,mexican,mexican
 nb,top300,43499,3,korean,korean
-nb,top300,19227,5,korean,italian
+nb,top300,19227,5,korean,korean
 nb,top300,32628,4,british,southern_us
 nb,top300,33584,2,british,southern_us
 nb,top300,44108,5,french,french
@@ -15881,7 +15881,7 @@ nb,top300,33021,4,british,southern_us
 nb,top300,19903,2,mexican,french
 nb,top300,24302,1,cajun_creole,cajun_creole
 nb,top300,4918,5,cajun_creole,cajun_creole
-nb,top300,18977,1,french,french
+nb,top300,18977,1,french,russian
 nb,top300,43456,4,mexican,mexican
 nb,top300,32283,4,spanish,italian
 nb,top300,36701,1,indian,indian
@@ -15893,7 +15893,7 @@ nb,top300,39275,5,mexican,mexican
 nb,top300,20613,3,mexican,italian
 nb,top300,14322,1,brazilian,filipino
 nb,top300,4382,4,korean,chinese
-nb,top300,43885,4,french,southern_us
+nb,top300,43885,4,french,french
 nb,top300,30987,3,chinese,chinese
 nb,top300,26514,5,chinese,chinese
 nb,top300,5732,4,chinese,chinese
@@ -15906,7 +15906,7 @@ nb,top300,10464,5,cajun_creole,cajun_creole
 nb,top300,18183,4,mexican,cajun_creole
 nb,top300,43511,1,mexican,moroccan
 nb,top300,6907,4,mexican,italian
-nb,top300,4473,5,thai,thai
+nb,top300,4473,5,thai,vietnamese
 nb,top300,22444,2,cajun_creole,italian
 nb,top300,26043,2,french,southern_us
 nb,top300,10305,1,mexican,mexican
@@ -15927,7 +15927,7 @@ nb,top300,15507,3,french,spanish
 nb,top300,12668,3,french,italian
 nb,top300,6261,3,french,southern_us
 nb,top300,34805,2,mexican,southern_us
-nb,top300,537,2,mexican,southern_us
+nb,top300,537,2,mexican,british
 nb,top300,5572,5,indian,indian
 nb,top300,4023,2,mexican,russian
 nb,top300,12029,2,irish,french
@@ -15949,7 +15949,7 @@ nb,top300,15727,2,chinese,chinese
 nb,top300,17260,4,mexican,italian
 nb,top300,14802,1,irish,filipino
 nb,top300,22931,1,mexican,mexican
-nb,top300,26961,1,chinese,korean
+nb,top300,26961,1,chinese,chinese
 nb,top300,40970,4,mexican,mexican
 nb,top300,27947,1,indian,indian
 nb,top300,29105,2,chinese,chinese
@@ -15979,11 +15979,11 @@ nb,top300,17402,1,mexican,mexican
 nb,top300,34958,2,mexican,mexican
 nb,top300,47177,3,thai,thai
 nb,top300,9426,5,mexican,mexican
-nb,top300,894,2,irish,southern_us
+nb,top300,894,2,irish,british
 nb,top300,37834,5,russian,southern_us
 nb,top300,42053,2,mexican,mexican
 nb,top300,32143,4,mexican,mexican
-nb,top300,27336,5,korean,chinese
+nb,top300,27336,5,korean,korean
 nb,top300,10287,3,thai,vietnamese
 nb,top300,7962,2,cajun_creole,cajun_creole
 nb,top300,2600,4,mexican,mexican
@@ -16011,7 +16011,7 @@ nb,top300,7144,4,jamaican,jamaican
 nb,top300,25534,5,mexican,mexican
 nb,top300,21355,2,french,french
 nb,top300,19211,3,mexican,spanish
-nb,top300,2785,5,greek,southern_us
+nb,top300,2785,5,greek,greek
 nb,top300,49383,4,cajun_creole,filipino
 nb,top300,39639,1,mexican,mexican
 nb,top300,38497,5,mexican,mexican
@@ -16180,7 +16180,7 @@ nb,top300,15828,3,mexican,irish
 nb,top300,614,2,mexican,mexican
 nb,top300,1398,5,mexican,mexican
 nb,top300,45964,4,mexican,mexican
-nb,top300,26637,3,greek,moroccan
+nb,top300,26637,3,greek,mexican
 nb,top300,41151,2,mexican,mexican
 nb,top300,13460,3,vietnamese,japanese
 nb,top300,39228,4,spanish,italian
@@ -16189,7 +16189,7 @@ nb,top300,5364,3,mexican,mexican
 nb,top300,19468,4,french,french
 nb,top300,15007,2,chinese,chinese
 nb,top300,30366,1,mexican,indian
-nb,top300,41001,4,mexican,spanish
+nb,top300,41001,4,mexican,moroccan
 nb,top300,43952,4,spanish,spanish
 nb,top300,26603,1,french,french
 nb,top300,28540,2,mexican,mexican
@@ -16210,7 +16210,7 @@ nb,top300,28179,5,mexican,mexican
 nb,top300,22815,5,mexican,mexican
 nb,top300,12337,1,indian,indian
 nb,top300,15669,4,indian,indian
-nb,top300,25061,5,greek,spanish
+nb,top300,25061,5,greek,greek
 nb,top300,10978,1,french,british
 nb,top300,21029,3,mexican,mexican
 nb,top300,12843,1,mexican,southern_us
@@ -16241,7 +16241,7 @@ nb,top300,25000,3,spanish,spanish
 nb,top300,22665,4,mexican,mexican
 nb,top300,8343,1,chinese,chinese
 nb,top300,41389,1,irish,southern_us
-nb,top300,27930,1,mexican,italian
+nb,top300,27930,1,mexican,filipino
 nb,top300,25789,3,chinese,chinese
 nb,top300,9560,5,mexican,mexican
 nb,top300,49042,2,korean,korean
@@ -16385,7 +16385,7 @@ nb,top300,40849,1,mexican,mexican
 nb,top300,24403,3,thai,italian
 nb,top300,33778,4,filipino,indian
 nb,top300,45719,5,mexican,mexican
-nb,top300,8445,2,french,italian
+nb,top300,8445,2,french,greek
 nb,top300,3811,1,indian,filipino
 nb,top300,18004,5,greek,italian
 nb,top300,23959,1,french,southern_us
@@ -16574,10 +16574,10 @@ nb,top300,19575,1,mexican,southern_us
 nb,top300,36603,1,spanish,moroccan
 nb,top300,31314,1,vietnamese,vietnamese
 nb,top300,42892,1,indian,indian
-nb,top300,49071,5,korean,chinese
+nb,top300,49071,5,korean,korean
 nb,top300,6259,1,mexican,mexican
 nb,top300,16015,4,mexican,mexican
-nb,top300,10785,1,thai,vietnamese
+nb,top300,10785,1,thai,thai
 nb,top300,29602,3,japanese,southern_us
 nb,top300,31043,5,mexican,mexican
 nb,top300,42462,2,cajun_creole,southern_us
@@ -16691,7 +16691,7 @@ nb,top300,3833,2,mexican,mexican
 nb,top300,39662,2,mexican,mexican
 nb,top300,14068,5,filipino,filipino
 nb,top300,47936,1,mexican,mexican
-nb,top300,23143,4,brazilian,filipino
+nb,top300,23143,4,brazilian,brazilian
 nb,top300,12720,3,brazilian,brazilian
 nb,top300,20386,4,mexican,italian
 nb,top300,16166,1,mexican,mexican
@@ -16716,7 +16716,7 @@ nb,top300,29578,4,french,italian
 nb,top300,33357,3,chinese,chinese
 nb,top300,44071,4,mexican,mexican
 nb,top300,7217,4,thai,thai
-nb,top300,26632,1,korean,chinese
+nb,top300,26632,1,korean,korean
 nb,top300,37816,5,mexican,british
 nb,top300,3555,2,mexican,mexican
 nb,top300,42785,5,japanese,japanese
@@ -16737,7 +16737,7 @@ nb,top300,5128,3,thai,thai
 nb,top300,8130,1,chinese,chinese
 nb,top300,28867,3,cajun_creole,italian
 nb,top300,42407,2,mexican,mexican
-nb,top300,34710,5,mexican,filipino
+nb,top300,34710,5,mexican,southern_us
 nb,top300,49026,2,mexican,mexican
 nb,top300,35478,1,mexican,mexican
 nb,top300,19966,2,brazilian,thai
@@ -16763,7 +16763,7 @@ nb,top300,513,1,thai,japanese
 nb,top300,23502,1,filipino,filipino
 nb,top300,7424,1,mexican,mexican
 nb,top300,33284,5,mexican,mexican
-nb,top300,19657,2,korean,korean
+nb,top300,19657,2,korean,japanese
 nb,top300,6751,4,mexican,southern_us
 nb,top300,28140,5,moroccan,moroccan
 nb,top300,7890,2,moroccan,moroccan
@@ -16892,7 +16892,7 @@ nb,top300,21803,1,mexican,italian
 nb,top300,5638,5,mexican,mexican
 nb,top300,3989,3,mexican,mexican
 nb,top300,2162,2,brazilian,italian
-nb,top300,2770,4,brazilian,cajun_creole
+nb,top300,2770,4,brazilian,jamaican
 nb,top300,35859,5,mexican,mexican
 nb,top300,1183,1,british,southern_us
 nb,top300,7540,1,cajun_creole,southern_us
@@ -16902,7 +16902,7 @@ nb,top300,21063,5,chinese,chinese
 nb,top300,27285,4,mexican,indian
 nb,top300,27857,5,mexican,indian
 nb,top300,28393,4,mexican,mexican
-nb,top300,12963,4,british,southern_us
+nb,top300,12963,4,british,british
 nb,top300,30121,1,french,italian
 nb,top300,36863,1,chinese,chinese
 nb,top300,33800,1,filipino,japanese
@@ -16946,7 +16946,7 @@ nb,top300,22315,3,french,french
 nb,top300,8073,2,japanese,japanese
 nb,top300,8793,3,indian,indian
 nb,top300,29634,1,mexican,mexican
-nb,top300,44152,1,greek,greek
+nb,top300,44152,1,greek,cajun_creole
 nb,top300,22370,2,moroccan,moroccan
 nb,top300,24560,5,japanese,japanese
 nb,top300,26979,5,indian,indian
@@ -16999,7 +16999,7 @@ nb,top300,26065,1,mexican,mexican
 nb,top300,6916,5,mexican,mexican
 nb,top300,19866,2,filipino,japanese
 nb,top300,27236,2,mexican,southern_us
-nb,top300,45253,3,indian,cajun_creole
+nb,top300,45253,3,indian,spanish
 nb,top300,48184,4,spanish,southern_us
 nb,top300,34895,5,mexican,mexican
 nb,top300,45768,4,cajun_creole,cajun_creole
@@ -17106,7 +17106,7 @@ nb,top300,539,4,mexican,mexican
 nb,top300,46425,1,chinese,chinese
 nb,top300,40770,4,spanish,spanish
 nb,top300,29129,4,indian,british
-nb,top300,45391,5,jamaican,jamaican
+nb,top300,45391,5,jamaican,italian
 nb,top300,39997,4,indian,indian
 nb,top300,46666,1,indian,indian
 nb,top300,2430,3,mexican,italian
@@ -17196,7 +17196,7 @@ nb,top300,5625,5,mexican,mexican
 nb,top300,26258,4,chinese,chinese
 nb,top300,9494,1,mexican,mexican
 nb,top300,39136,1,cajun_creole,cajun_creole
-nb,top300,25385,1,cajun_creole,southern_us
+nb,top300,25385,1,cajun_creole,korean
 nb,top300,41551,1,mexican,mexican
 nb,top300,35161,2,irish,french
 nb,top300,40894,3,mexican,mexican
@@ -17206,11 +17206,11 @@ nb,top300,3848,2,mexican,mexican
 nb,top300,2802,5,mexican,italian
 nb,top300,5229,2,cajun_creole,french
 nb,top300,2307,5,mexican,mexican
-nb,top300,17341,1,japanese,vietnamese
+nb,top300,17341,1,japanese,thai
 nb,top300,10644,3,mexican,mexican
 nb,top300,3308,3,japanese,japanese
 nb,top300,42034,5,thai,thai
-nb,top300,43961,4,thai,thai
+nb,top300,43961,4,thai,vietnamese
 nb,top300,45109,2,indian,indian
 nb,top300,29905,4,greek,italian
 nb,top300,38375,4,mexican,mexican
@@ -17273,7 +17273,7 @@ nb,top300,47395,4,mexican,italian
 nb,top300,38185,1,mexican,mexican
 nb,top300,6328,4,indian,indian
 nb,top300,43212,2,mexican,mexican
-nb,top300,16273,4,mexican,mexican
+nb,top300,16273,4,mexican,moroccan
 nb,top300,15851,1,mexican,mexican
 nb,top300,16723,3,japanese,japanese
 nb,top300,44488,5,mexican,mexican
@@ -17303,7 +17303,7 @@ nb,top300,22459,3,mexican,mexican
 nb,top300,49251,4,irish,greek
 nb,top300,9199,1,mexican,mexican
 nb,top300,6103,3,chinese,chinese
-nb,top300,18425,5,irish,irish
+nb,top300,18425,5,irish,russian
 nb,top300,36388,2,indian,southern_us
 nb,top300,48044,3,british,southern_us
 nb,top300,36127,4,mexican,mexican
@@ -17353,7 +17353,7 @@ nb,top300,37572,4,mexican,mexican
 nb,top300,23865,2,mexican,mexican
 nb,top300,2154,4,mexican,mexican
 nb,top300,19628,5,mexican,mexican
-nb,top300,41555,2,french,southern_us
+nb,top300,41555,2,french,russian
 nb,top300,24397,1,mexican,mexican
 nb,top300,27185,5,russian,indian
 nb,top300,16939,5,mexican,mexican
@@ -17387,7 +17387,7 @@ nb,top300,14031,4,mexican,mexican
 nb,top300,14142,5,mexican,mexican
 nb,top300,49191,2,mexican,mexican
 nb,top300,28831,2,british,russian
-nb,top300,13252,4,mexican,italian
+nb,top300,13252,4,mexican,mexican
 nb,top300,5613,1,mexican,mexican
 nb,top300,26455,2,thai,thai
 nb,top300,20494,4,chinese,chinese
@@ -17632,7 +17632,7 @@ nb,top300,25370,3,british,british
 nb,top300,41530,3,mexican,mexican
 nb,top300,32945,5,chinese,chinese
 nb,top300,4985,2,french,french
-nb,top300,6008,2,mexican,mexican
+nb,top300,6008,2,mexican,southern_us
 nb,top300,1835,2,mexican,mexican
 nb,top300,38057,5,mexican,mexican
 nb,top300,28181,1,thai,thai
@@ -17880,7 +17880,7 @@ nb,top300,8331,3,greek,greek
 nb,top300,45662,5,indian,indian
 nb,top300,21615,4,mexican,mexican
 nb,top300,19573,2,japanese,japanese
-nb,top300,18612,5,mexican,russian
+nb,top300,18612,5,mexican,mexican
 nb,top300,47910,5,mexican,mexican
 nb,top300,47114,1,mexican,italian
 nb,top300,24222,1,french,french
@@ -17936,7 +17936,7 @@ nb,top300,19368,2,vietnamese,vietnamese
 nb,top300,3135,3,indian,indian
 nb,top300,1395,3,mexican,mexican
 nb,top300,11257,1,indian,indian
-nb,top300,26722,4,mexican,southern_us
+nb,top300,26722,4,mexican,british
 nb,top300,13924,1,mexican,mexican
 nb,top300,7964,2,vietnamese,vietnamese
 nb,top300,29230,4,mexican,southern_us
@@ -17949,7 +17949,7 @@ nb,top300,4205,5,cajun_creole,cajun_creole
 nb,top300,11294,2,mexican,mexican
 nb,top300,49268,3,vietnamese,vietnamese
 nb,top300,1951,2,cajun_creole,cajun_creole
-nb,top300,32120,3,korean,chinese
+nb,top300,32120,3,korean,korean
 nb,top300,20923,3,mexican,mexican
 nb,top300,14991,1,french,greek
 nb,top300,33330,4,japanese,japanese
@@ -18036,7 +18036,7 @@ nb,top300,13613,1,thai,thai
 nb,top300,47257,3,mexican,mexican
 nb,top300,44629,1,mexican,mexican
 nb,top300,39432,1,mexican,mexican
-nb,top300,37776,5,mexican,moroccan
+nb,top300,37776,5,mexican,spanish
 nb,top300,40145,2,moroccan,moroccan
 nb,top300,12136,2,korean,southern_us
 nb,top300,34336,5,indian,indian
@@ -18149,7 +18149,7 @@ nb,top300,22291,1,indian,southern_us
 nb,top300,6064,1,mexican,mexican
 nb,top300,25888,4,japanese,japanese
 nb,top300,22649,2,mexican,southern_us
-nb,top300,41256,3,french,spanish
+nb,top300,41256,3,french,italian
 nb,top300,40968,3,mexican,french
 nb,top300,25458,2,mexican,mexican
 nb,top300,23890,1,japanese,japanese
@@ -18181,7 +18181,7 @@ nb,top300,41739,3,indian,indian
 nb,top300,11702,5,mexican,mexican
 nb,top300,22418,4,korean,japanese
 nb,top300,4884,2,mexican,mexican
-nb,top300,25964,2,french,russian
+nb,top300,25964,2,french,french
 nb,top300,4979,1,mexican,mexican
 nb,top300,45727,4,mexican,mexican
 nb,top300,41853,5,mexican,mexican
@@ -18304,7 +18304,7 @@ nb,top300,32959,5,mexican,southern_us
 nb,top300,32750,3,chinese,chinese
 nb,top300,21123,3,mexican,mexican
 nb,top300,372,2,mexican,southern_us
-nb,top300,10541,5,thai,chinese
+nb,top300,10541,5,thai,thai
 nb,top300,2443,2,greek,greek
 nb,top300,39784,3,japanese,southern_us
 nb,top300,14252,3,mexican,mexican
@@ -18370,7 +18370,7 @@ nb,top300,44565,1,mexican,mexican
 nb,top300,34272,3,cajun_creole,cajun_creole
 nb,top300,48950,1,chinese,chinese
 nb,top300,43940,1,mexican,southern_us
-nb,top300,48628,3,spanish,british
+nb,top300,48628,3,spanish,french
 nb,top300,31340,5,french,southern_us
 nb,top300,6177,4,mexican,jamaican
 nb,top300,46856,2,mexican,mexican
@@ -18414,10 +18414,10 @@ nb,top300,36518,3,mexican,mexican
 nb,top300,6322,4,mexican,mexican
 nb,top300,44453,3,cajun_creole,french
 nb,top300,9643,3,cajun_creole,cajun_creole
-nb,top300,5956,2,japanese,chinese
+nb,top300,5956,2,japanese,korean
 nb,top300,33246,2,thai,indian
 nb,top300,20408,4,indian,indian
-nb,top300,27263,1,mexican,moroccan
+nb,top300,27263,1,mexican,mexican
 nb,top300,38448,4,korean,korean
 nb,top300,9244,5,indian,indian
 nb,top300,39930,1,vietnamese,vietnamese
@@ -18447,11 +18447,11 @@ nb,top300,42266,5,greek,greek
 nb,top300,26349,4,korean,japanese
 nb,top300,23364,4,greek,greek
 nb,top300,49150,4,mexican,italian
-nb,top300,39992,3,russian,mexican
+nb,top300,39992,3,russian,russian
 nb,top300,32545,3,french,italian
 nb,top300,39288,2,mexican,mexican
 nb,top300,7042,3,thai,thai
-nb,top300,21606,2,mexican,southern_us
+nb,top300,21606,2,mexican,mexican
 nb,top300,14878,3,mexican,mexican
 nb,top300,6128,1,chinese,chinese
 nb,top300,30571,2,mexican,mexican
@@ -18460,7 +18460,7 @@ nb,top300,45408,4,mexican,mexican
 nb,top300,37080,5,indian,mexican
 nb,top300,47653,1,mexican,mexican
 nb,top300,7480,3,mexican,mexican
-nb,top300,28927,2,mexican,mexican
+nb,top300,28927,2,mexican,russian
 nb,top300,27426,4,mexican,mexican
 nb,top300,21755,4,irish,cajun_creole
 nb,top300,2456,2,mexican,mexican
@@ -18644,7 +18644,7 @@ nb,top300,33226,1,japanese,japanese
 nb,top300,31232,5,british,southern_us
 nb,top300,46172,4,thai,thai
 nb,top300,4064,1,vietnamese,thai
-nb,top300,45804,3,japanese,moroccan
+nb,top300,45804,3,japanese,indian
 nb,top300,31266,1,mexican,mexican
 nb,top300,28721,5,mexican,mexican
 nb,top300,31737,2,mexican,mexican
@@ -18778,7 +18778,7 @@ nb,top300,42024,1,mexican,mexican
 nb,top300,27887,4,chinese,chinese
 nb,top300,41443,4,filipino,filipino
 nb,top300,26533,3,mexican,mexican
-nb,top300,24445,1,british,southern_us
+nb,top300,24445,1,british,british
 nb,top300,40531,5,mexican,mexican
 nb,top300,7174,1,mexican,italian
 nb,top300,19689,1,indian,mexican
@@ -18811,14 +18811,14 @@ nb,top300,21151,2,mexican,mexican
 nb,top300,48008,5,mexican,mexican
 nb,top300,11210,3,irish,french
 nb,top300,12886,1,mexican,mexican
-nb,top300,44302,5,french,italian
+nb,top300,44302,5,french,spanish
 nb,top300,25393,4,mexican,mexican
 nb,top300,7470,1,moroccan,moroccan
 nb,top300,45935,2,mexican,southern_us
 nb,top300,23116,1,japanese,mexican
 nb,top300,20278,4,mexican,mexican
 nb,top300,34950,5,thai,filipino
-nb,top300,47471,2,greek,greek
+nb,top300,47471,2,greek,moroccan
 nb,top300,27712,1,indian,indian
 nb,top300,41368,1,mexican,mexican
 nb,top300,24857,1,mexican,mexican
@@ -18874,7 +18874,7 @@ nb,top300,26445,3,mexican,mexican
 nb,top300,21790,4,mexican,mexican
 nb,top300,10368,4,indian,indian
 nb,top300,10345,1,mexican,mexican
-nb,top300,32547,1,cajun_creole,southern_us
+nb,top300,32547,1,cajun_creole,jamaican
 nb,top300,32818,5,mexican,southern_us
 nb,top300,27152,5,mexican,mexican
 nb,top300,39531,4,chinese,chinese
@@ -18929,7 +18929,7 @@ nb,top300,13130,2,mexican,japanese
 nb,top300,37556,1,russian,russian
 nb,top300,23081,3,chinese,korean
 nb,top300,29501,3,mexican,mexican
-nb,top300,10574,4,japanese,russian
+nb,top300,10574,4,japanese,southern_us
 nb,top300,15581,2,japanese,japanese
 nb,top300,7771,3,mexican,mexican
 nb,top300,43424,5,mexican,mexican
@@ -18970,7 +18970,7 @@ nb,top300,44024,4,mexican,mexican
 nb,top300,35301,4,mexican,mexican
 nb,top300,9633,4,indian,indian
 nb,top300,21718,4,british,british
-nb,top300,19815,5,mexican,mexican
+nb,top300,19815,5,mexican,greek
 nb,top300,16386,4,indian,southern_us
 nb,top300,20109,2,brazilian,filipino
 nb,top300,29694,5,british,indian
@@ -19157,7 +19157,7 @@ nb,top300,48244,3,mexican,mexican
 nb,top300,4803,4,mexican,mexican
 nb,top300,19222,4,british,southern_us
 nb,top300,1382,4,indian,indian
-nb,top300,18900,3,british,southern_us
+nb,top300,18900,3,british,british
 nb,top300,11934,4,thai,thai
 nb,top300,43784,4,mexican,mexican
 nb,top300,27249,3,vietnamese,vietnamese
@@ -19194,7 +19194,7 @@ nb,top300,4493,1,greek,southern_us
 nb,top300,198,4,mexican,mexican
 nb,top300,23555,3,british,jamaican
 nb,top300,49393,1,mexican,mexican
-nb,top300,11514,4,french,filipino
+nb,top300,11514,4,french,irish
 nb,top300,12860,4,mexican,mexican
 nb,top300,5948,5,french,italian
 nb,top300,5973,3,greek,british
@@ -19252,7 +19252,7 @@ nb,top300,31769,2,mexican,mexican
 nb,top300,41916,5,greek,greek
 nb,top300,41176,5,thai,thai
 nb,top300,33664,4,mexican,mexican
-nb,top300,42008,3,filipino,chinese
+nb,top300,42008,3,filipino,filipino
 nb,top300,31878,1,indian,indian
 nb,top300,32896,3,spanish,italian
 nb,top300,22883,2,mexican,italian
@@ -19329,7 +19329,7 @@ nb,top300,19357,1,indian,mexican
 nb,top300,20198,1,mexican,mexican
 nb,top300,20884,2,mexican,mexican
 nb,top300,17229,5,mexican,mexican
-nb,top300,45567,1,chinese,thai
+nb,top300,45567,1,chinese,vietnamese
 nb,top300,13713,2,brazilian,southern_us
 nb,top300,13097,3,mexican,mexican
 nb,top300,31569,4,mexican,indian
@@ -19373,7 +19373,7 @@ nb,top300,48940,2,mexican,mexican
 nb,top300,9661,2,spanish,italian
 nb,top300,20882,3,indian,indian
 nb,top300,29456,4,chinese,chinese
-nb,top300,10723,2,brazilian,brazilian
+nb,top300,10723,2,brazilian,cajun_creole
 nb,top300,234,3,irish,southern_us
 nb,top300,13124,4,thai,thai
 nb,top300,26819,3,mexican,mexican
@@ -19403,7 +19403,7 @@ nb,top300,29353,5,cajun_creole,southern_us
 nb,top300,43636,2,mexican,mexican
 nb,top300,13297,4,mexican,mexican
 nb,top300,43033,3,chinese,chinese
-nb,top300,31906,4,chinese,japanese
+nb,top300,31906,4,chinese,southern_us
 nb,top300,6953,1,mexican,mexican
 nb,top300,12438,5,mexican,southern_us
 nb,top300,27148,5,mexican,mexican
@@ -19448,7 +19448,7 @@ nb,top300,6737,4,mexican,mexican
 nb,top300,1894,1,mexican,southern_us
 nb,top300,47370,2,mexican,mexican
 nb,top300,40771,1,indian,indian
-nb,top300,9040,1,thai,thai
+nb,top300,9040,1,thai,vietnamese
 nb,top300,6894,4,mexican,italian
 nb,top300,40528,3,indian,indian
 nb,top300,20672,1,greek,french
@@ -19461,7 +19461,7 @@ nb,top300,41340,2,mexican,mexican
 nb,top300,3946,5,mexican,mexican
 nb,top300,49100,1,mexican,italian
 nb,top300,32197,3,cajun_creole,cajun_creole
-nb,top300,16412,4,chinese,spanish
+nb,top300,16412,4,chinese,thai
 nb,top300,17963,1,mexican,mexican
 nb,top300,3419,5,mexican,mexican
 nb,top300,3951,5,korean,japanese
@@ -19629,7 +19629,7 @@ nb,top300,40568,3,mexican,mexican
 nb,top300,48672,3,british,southern_us
 nb,top300,37093,3,mexican,mexican
 nb,top300,43227,2,french,italian
-nb,top300,13795,3,french,southern_us
+nb,top300,13795,3,french,irish
 nb,top300,45740,2,mexican,mexican
 nb,top300,28074,1,brazilian,brazilian
 nb,top300,13622,1,mexican,mexican
@@ -19643,7 +19643,7 @@ nb,top300,6304,1,mexican,french
 nb,top300,11231,3,mexican,mexican
 nb,top300,38967,1,korean,korean
 nb,top300,26947,2,korean,korean
-nb,top300,29626,5,korean,korean
+nb,top300,29626,5,korean,japanese
 nb,top300,14734,3,mexican,mexican
 nb,top300,30730,5,mexican,southern_us
 nb,top300,11742,3,japanese,vietnamese
@@ -19675,10 +19675,10 @@ nb,top300,41107,3,japanese,chinese
 nb,top300,42984,2,mexican,italian
 nb,top300,20055,5,french,french
 nb,top300,20157,5,mexican,mexican
-nb,top300,46554,5,moroccan,moroccan
+nb,top300,46554,5,moroccan,greek
 nb,top300,17079,1,japanese,japanese
 nb,top300,7612,3,mexican,mexican
-nb,top300,5646,1,filipino,filipino
+nb,top300,5646,1,filipino,jamaican
 nb,top300,27631,3,mexican,italian
 nb,top300,13677,1,vietnamese,chinese
 nb,top300,35999,5,chinese,chinese
@@ -19731,7 +19731,7 @@ nb,top300,11627,1,mexican,mexican
 nb,top300,15949,1,mexican,mexican
 nb,top300,1008,3,thai,indian
 nb,top300,5507,1,mexican,mexican
-nb,top300,21773,3,mexican,indian
+nb,top300,21773,3,mexican,mexican
 nb,top300,4502,1,mexican,indian
 nb,top300,27219,2,mexican,mexican
 nb,top300,9907,4,british,italian
@@ -19760,7 +19760,7 @@ nb,top300,39761,4,chinese,chinese
 nb,top300,44678,2,mexican,southern_us
 nb,top300,28595,3,mexican,mexican
 nb,top300,6509,4,vietnamese,thai
-nb,top300,6677,2,brazilian,southern_us
+nb,top300,6677,2,brazilian,brazilian
 nb,top300,7350,5,mexican,mexican
 nb,top300,611,1,vietnamese,thai
 nb,top300,43691,5,mexican,mexican
@@ -19845,7 +19845,7 @@ nb,top300,24154,4,mexican,italian
 nb,top300,5153,4,chinese,thai
 nb,top300,24188,2,indian,moroccan
 nb,top300,42661,3,mexican,mexican
-nb,top300,15588,5,chinese,chinese
+nb,top300,15588,5,chinese,vietnamese
 nb,top300,24345,4,chinese,chinese
 nb,top300,16688,3,mexican,mexican
 nb,top300,5147,4,mexican,mexican
@@ -19947,9 +19947,9 @@ nb,top300,34726,2,mexican,mexican
 nb,top300,16370,3,mexican,mexican
 nb,top300,37134,4,vietnamese,chinese
 nb,top300,16431,5,spanish,spanish
-nb,top300,9882,5,filipino,irish
+nb,top300,9882,5,filipino,filipino
 nb,top300,28547,5,mexican,mexican
-nb,top300,48163,5,spanish,italian
+nb,top300,48163,5,spanish,irish
 nb,top300,26821,5,cajun_creole,cajun_creole
 nb,top300,13545,4,french,french
 nb,top300,16964,5,chinese,chinese
@@ -20010,7 +20010,7 @@ nb,top300,8914,3,mexican,mexican
 nb,top300,19755,3,mexican,mexican
 nb,top300,5750,3,greek,indian
 nb,top300,44076,1,japanese,japanese
-nb,top300,28408,4,mexican,mexican
+nb,top300,28408,4,mexican,moroccan
 nb,top300,5675,1,mexican,southern_us
 nb,top300,6763,4,filipino,filipino
 nb,top300,23542,1,mexican,mexican
@@ -20094,9 +20094,9 @@ nb,top300,2839,5,mexican,mexican
 nb,top300,13451,4,mexican,mexican
 nb,top300,37702,5,mexican,mexican
 nb,top300,26448,3,mexican,mexican
-nb,top300,23980,2,british,irish
+nb,top300,23980,2,british,russian
 nb,top300,3072,4,mexican,mexican
-nb,top300,10766,5,filipino,southern_us
+nb,top300,10766,5,filipino,japanese
 nb,top300,40744,4,french,british
 nb,top300,19507,2,mexican,mexican
 nb,top300,41618,4,greek,greek
@@ -20176,7 +20176,7 @@ nb,top300,31278,1,greek,italian
 nb,top300,40338,5,french,southern_us
 nb,top300,10488,3,mexican,southern_us
 nb,top300,41062,4,mexican,mexican
-nb,top300,10442,3,brazilian,brazilian
+nb,top300,10442,3,brazilian,mexican
 nb,top300,6132,5,indian,indian
 nb,top300,23240,3,mexican,mexican
 nb,top300,26487,2,mexican,mexican
@@ -20209,7 +20209,7 @@ nb,top300,40299,2,indian,indian
 nb,top300,34125,4,filipino,filipino
 nb,top300,35455,2,mexican,mexican
 nb,top300,39725,5,british,southern_us
-nb,top300,2475,4,mexican,jamaican
+nb,top300,2475,4,mexican,mexican
 nb,top300,41192,2,mexican,mexican
 nb,top300,12285,3,greek,greek
 nb,top300,15126,1,moroccan,moroccan
@@ -20793,7 +20793,7 @@ nb,top300,14399,3,french,cajun_creole
 nb,top300,26623,3,mexican,mexican
 nb,top300,426,2,mexican,mexican
 nb,top300,34298,1,greek,italian
-nb,top300,45608,2,vietnamese,spanish
+nb,top300,45608,2,vietnamese,moroccan
 nb,top300,12657,1,indian,indian
 nb,top300,3520,2,cajun_creole,cajun_creole
 nb,top300,7697,1,mexican,mexican
@@ -20918,14 +20918,14 @@ nb,top300,34478,5,mexican,mexican
 nb,top300,15536,1,indian,indian
 nb,top300,24766,3,mexican,mexican
 nb,top300,21068,5,mexican,mexican
-nb,top300,27594,1,cajun_creole,italian
+nb,top300,27594,1,cajun_creole,spanish
 nb,top300,8245,4,mexican,mexican
 nb,top300,6765,4,korean,southern_us
 nb,top300,19642,5,filipino,filipino
 nb,top300,29777,3,mexican,mexican
 nb,top300,31290,4,mexican,spanish
 nb,top300,12417,2,mexican,mexican
-nb,top300,13656,3,french,southern_us
+nb,top300,13656,3,french,british
 nb,top300,13836,5,chinese,chinese
 nb,top300,33325,2,spanish,southern_us
 nb,top300,39385,3,french,southern_us
@@ -20975,7 +20975,7 @@ nb,top300,310,4,greek,greek
 nb,top300,17200,2,mexican,mexican
 nb,top300,38210,5,mexican,mexican
 nb,top300,49325,3,mexican,mexican
-nb,top300,4568,1,greek,russian
+nb,top300,4568,1,greek,southern_us
 nb,top300,18891,3,mexican,mexican
 nb,top300,3348,1,korean,vietnamese
 nb,top300,38463,2,mexican,mexican
@@ -21034,12 +21034,12 @@ nb,top300,32280,5,french,southern_us
 nb,top300,359,1,mexican,mexican
 nb,top300,30004,4,mexican,mexican
 nb,top300,8701,3,greek,greek
-nb,top300,16522,4,russian,southern_us
+nb,top300,16522,4,russian,russian
 nb,top300,5872,5,mexican,southern_us
 nb,top300,2724,1,spanish,cajun_creole
 nb,top300,11235,3,british,british
 nb,top300,14062,4,thai,thai
-nb,top300,23035,1,japanese,southern_us
+nb,top300,23035,1,japanese,japanese
 nb,top300,13973,5,chinese,chinese
 nb,top300,14666,5,korean,chinese
 nb,top300,13079,1,japanese,chinese
@@ -21214,7 +21214,7 @@ nb,top300,18294,1,mexican,mexican
 nb,top300,47516,3,mexican,southern_us
 nb,top300,45588,5,mexican,mexican
 nb,top300,33271,4,mexican,mexican
-nb,top300,10233,3,chinese,chinese
+nb,top300,10233,3,chinese,filipino
 nb,top300,27486,5,cajun_creole,cajun_creole
 nb,top300,13817,5,mexican,mexican
 nb,top300,19631,2,mexican,mexican
@@ -21257,7 +21257,7 @@ nb,top300,905,3,greek,greek
 nb,top300,40796,1,mexican,mexican
 nb,top300,43335,5,cajun_creole,french
 nb,top300,10479,1,mexican,mexican
-nb,top300,23118,2,russian,southern_us
+nb,top300,23118,2,russian,russian
 nb,top300,14950,2,cajun_creole,southern_us
 nb,top300,37140,2,chinese,chinese
 nb,top300,10985,3,mexican,mexican
@@ -21323,7 +21323,7 @@ nb,top300,29417,5,mexican,mexican
 nb,top300,25295,2,french,british
 nb,top300,349,5,mexican,mexican
 nb,top300,20396,2,chinese,chinese
-nb,top300,22308,4,french,british
+nb,top300,22308,4,french,irish
 nb,top300,24083,1,korean,korean
 nb,top300,21289,4,mexican,southern_us
 nb,top300,10009,4,japanese,japanese
@@ -21399,7 +21399,7 @@ nb,top300,26770,2,mexican,thai
 nb,top300,20285,4,japanese,japanese
 nb,top300,18923,2,cajun_creole,southern_us
 nb,top300,15090,1,mexican,thai
-nb,top300,15141,3,mexican,british
+nb,top300,15141,3,mexican,southern_us
 nb,top300,3864,3,mexican,mexican
 nb,top300,42199,2,chinese,chinese
 nb,top300,46125,5,mexican,mexican
@@ -21448,7 +21448,7 @@ nb,top300,46455,1,mexican,mexican
 nb,top300,40252,4,korean,korean
 nb,top300,19991,5,vietnamese,vietnamese
 nb,top300,13538,4,mexican,mexican
-nb,top300,19139,4,japanese,korean
+nb,top300,19139,4,japanese,chinese
 nb,top300,49646,2,indian,indian
 nb,top300,3718,4,filipino,italian
 nb,top300,4189,2,greek,french
@@ -21564,7 +21564,7 @@ nb,top300,7284,4,brazilian,southern_us
 nb,top300,22961,4,mexican,mexican
 nb,top300,38793,2,irish,italian
 nb,top300,42079,5,mexican,mexican
-nb,top300,31574,5,spanish,indian
+nb,top300,31574,5,spanish,spanish
 nb,top300,430,1,indian,indian
 nb,top300,4015,5,vietnamese,thai
 nb,top300,45135,3,mexican,mexican
@@ -21612,13 +21612,13 @@ nb,top300,43955,2,mexican,mexican
 nb,top300,47491,5,mexican,mexican
 nb,top300,2183,5,filipino,filipino
 nb,top300,13628,2,thai,thai
-nb,top300,34199,2,chinese,chinese
+nb,top300,34199,2,chinese,korean
 nb,top300,31733,5,jamaican,southern_us
 nb,top300,30272,4,vietnamese,vietnamese
 nb,top300,8061,4,korean,chinese
 nb,top300,44045,2,mexican,mexican
 nb,top300,39255,5,mexican,mexican
-nb,top300,15930,3,mexican,filipino
+nb,top300,15930,3,mexican,jamaican
 nb,top300,32862,2,mexican,mexican
 nb,top300,34562,3,british,southern_us
 nb,top300,37808,1,indian,indian
@@ -21634,7 +21634,7 @@ nb,top300,37645,3,mexican,mexican
 nb,top300,36286,3,mexican,mexican
 nb,top300,39141,2,mexican,mexican
 nb,top300,18177,1,chinese,chinese
-nb,top300,2048,3,mexican,moroccan
+nb,top300,2048,3,mexican,mexican
 nb,top300,35459,2,mexican,mexican
 nb,top300,31161,1,mexican,cajun_creole
 nb,top300,4799,4,indian,indian
@@ -21665,7 +21665,7 @@ nb,top300,1059,5,mexican,mexican
 nb,top300,2428,5,french,french
 nb,top300,10684,5,greek,italian
 nb,top300,10063,5,mexican,mexican
-nb,top300,46689,3,mexican,southern_us
+nb,top300,46689,3,mexican,brazilian
 nb,top300,40765,4,mexican,mexican
 nb,top300,34636,1,mexican,mexican
 nb,top300,5907,3,mexican,mexican
@@ -21754,7 +21754,7 @@ nb,top300,42524,2,mexican,french
 nb,top300,21973,4,mexican,mexican
 nb,top300,38192,3,spanish,italian
 nb,top300,18494,5,korean,mexican
-nb,top300,23430,2,indian,chinese
+nb,top300,23430,2,indian,japanese
 nb,top300,47984,5,indian,indian
 nb,top300,3107,4,french,italian
 nb,top300,10513,1,french,french
@@ -21819,7 +21819,7 @@ nb,top300,19380,4,greek,cajun_creole
 nb,top300,33771,3,mexican,british
 nb,top300,17783,3,mexican,mexican
 nb,top300,9778,2,mexican,mexican
-nb,top300,29455,1,japanese,southern_us
+nb,top300,29455,1,japanese,british
 nb,top300,14986,1,thai,thai
 nb,top300,20784,5,mexican,mexican
 nb,top300,1072,1,chinese,chinese
@@ -21832,7 +21832,7 @@ nb,top300,33501,5,mexican,southern_us
 nb,top300,19488,5,japanese,french
 nb,top300,36777,4,mexican,mexican
 nb,top300,10472,4,mexican,mexican
-nb,top300,9712,1,mexican,southern_us
+nb,top300,9712,1,mexican,brazilian
 nb,top300,22801,4,mexican,japanese
 nb,top300,23795,1,cajun_creole,cajun_creole
 nb,top300,19459,1,mexican,mexican
@@ -21869,7 +21869,7 @@ nb,top300,307,4,mexican,mexican
 nb,top300,16549,2,mexican,mexican
 nb,top300,16481,2,cajun_creole,thai
 nb,top300,5446,1,indian,indian
-nb,top300,42393,2,greek,italian
+nb,top300,42393,2,greek,greek
 nb,top300,37995,5,spanish,spanish
 nb,top300,1171,3,mexican,mexican
 nb,top300,16112,2,cajun_creole,cajun_creole
@@ -21939,14 +21939,14 @@ nb,top300,28312,1,japanese,japanese
 nb,top300,11343,5,greek,greek
 nb,top300,5187,5,mexican,mexican
 nb,top300,10507,2,mexican,mexican
-nb,top300,33229,2,filipino,greek
+nb,top300,33229,2,filipino,filipino
 nb,top300,40972,5,thai,thai
 nb,top300,12146,4,mexican,southern_us
 nb,top300,18491,4,chinese,southern_us
 nb,top300,19734,1,mexican,mexican
 nb,top300,15643,1,greek,moroccan
 nb,top300,40793,2,mexican,mexican
-nb,top300,21845,2,british,brazilian
+nb,top300,21845,2,british,jamaican
 nb,top300,14868,1,mexican,mexican
 nb,top300,3013,1,mexican,mexican
 nb,top300,37390,5,spanish,italian
@@ -22009,7 +22009,7 @@ nb,top300,19283,2,indian,indian
 nb,top300,1986,1,mexican,mexican
 nb,top300,32388,5,french,french
 nb,top300,38493,1,moroccan,moroccan
-nb,top300,33543,4,mexican,irish
+nb,top300,33543,4,mexican,mexican
 nb,top300,48708,4,indian,indian
 nb,top300,14833,1,moroccan,moroccan
 nb,top300,26755,5,french,italian
@@ -22031,7 +22031,7 @@ nb,top300,3675,5,british,southern_us
 nb,top300,31853,5,japanese,japanese
 nb,top300,14687,5,british,british
 nb,top300,8422,4,mexican,mexican
-nb,top300,20394,3,french,jamaican
+nb,top300,20394,3,french,french
 nb,top300,36014,2,indian,southern_us
 nb,top300,32730,3,mexican,italian
 nb,top300,14527,1,mexican,mexican
@@ -22169,7 +22169,7 @@ nb,top300,13188,4,mexican,mexican
 nb,top300,5112,3,mexican,mexican
 nb,top300,2702,4,french,french
 nb,top300,3993,1,spanish,spanish
-nb,top300,33317,3,french,southern_us
+nb,top300,33317,3,french,british
 nb,top300,7307,5,french,southern_us
 nb,top300,6612,3,mexican,mexican
 nb,top300,17730,4,chinese,southern_us
@@ -22229,7 +22229,7 @@ nb,top300,36008,1,indian,indian
 nb,top300,13174,3,thai,moroccan
 nb,top300,2116,2,mexican,southern_us
 nb,top300,30653,3,chinese,japanese
-nb,top300,42360,1,mexican,southern_us
+nb,top300,42360,1,mexican,mexican
 nb,top300,37993,1,korean,korean
 nb,top300,19199,2,british,southern_us
 nb,top300,9842,3,mexican,mexican
@@ -22266,7 +22266,7 @@ nb,top300,27417,3,chinese,japanese
 nb,top300,19760,2,mexican,mexican
 nb,top300,38566,3,mexican,mexican
 nb,top300,40187,4,mexican,spanish
-nb,top300,29300,2,russian,southern_us
+nb,top300,29300,2,russian,russian
 nb,top300,23421,4,greek,greek
 nb,top300,31358,3,mexican,mexican
 nb,top300,15795,3,mexican,southern_us
@@ -22275,7 +22275,7 @@ nb,top300,23533,1,mexican,mexican
 nb,top300,43025,5,mexican,mexican
 nb,top300,45121,3,mexican,mexican
 nb,top300,19431,3,cajun_creole,southern_us
-nb,top300,25402,2,mexican,french
+nb,top300,25402,2,mexican,british
 nb,top300,1687,4,irish,italian
 nb,top300,43389,5,mexican,mexican
 nb,top300,30435,5,mexican,mexican
@@ -22303,7 +22303,7 @@ nb,top300,18409,1,chinese,chinese
 nb,top300,45248,1,mexican,mexican
 nb,top300,49485,3,mexican,indian
 nb,top300,16886,5,filipino,filipino
-nb,top300,31518,5,british,british
+nb,top300,31518,5,british,french
 nb,top300,23396,1,mexican,mexican
 nb,top300,8521,3,mexican,mexican
 nb,top300,28894,1,indian,southern_us
@@ -22344,7 +22344,7 @@ nb,top300,32135,1,chinese,chinese
 nb,top300,23674,3,mexican,mexican
 nb,top300,20182,4,mexican,mexican
 nb,top300,39422,2,mexican,mexican
-nb,top300,323,1,thai,thai
+nb,top300,323,1,thai,vietnamese
 nb,top300,12629,1,mexican,mexican
 nb,top300,37072,5,mexican,mexican
 nb,top300,43831,4,indian,indian
@@ -22362,7 +22362,7 @@ nb,top300,25333,2,filipino,filipino
 nb,top300,14135,1,mexican,thai
 nb,top300,46992,2,mexican,mexican
 nb,top300,41029,1,mexican,mexican
-nb,top300,45439,1,thai,filipino
+nb,top300,45439,1,thai,brazilian
 nb,top300,22629,1,mexican,mexican
 nb,top300,21415,1,mexican,mexican
 nb,top300,1506,3,greek,italian
@@ -22378,7 +22378,7 @@ nb,top300,19012,2,chinese,chinese
 nb,top300,34834,5,mexican,italian
 nb,top300,7245,2,mexican,mexican
 nb,top300,24812,5,thai,thai
-nb,top300,20773,1,thai,jamaican
+nb,top300,20773,1,thai,thai
 nb,top300,3438,5,japanese,japanese
 nb,top300,25847,4,mexican,british
 nb,top300,5461,3,spanish,southern_us
@@ -22421,7 +22421,7 @@ nb,top300,31765,2,mexican,mexican
 nb,top300,38393,4,mexican,mexican
 nb,top300,43520,3,japanese,japanese
 nb,top300,2899,1,spanish,spanish
-nb,top300,2772,5,spanish,southern_us
+nb,top300,2772,5,spanish,british
 nb,top300,28359,4,french,french
 nb,top300,14709,4,mexican,mexican
 nb,top300,33474,1,mexican,southern_us
@@ -22440,7 +22440,7 @@ nb,top300,36448,3,indian,japanese
 nb,top300,12364,1,indian,indian
 nb,top300,33595,3,mexican,mexican
 nb,top300,8195,2,mexican,mexican
-nb,top300,44153,1,mexican,french
+nb,top300,44153,1,mexican,british
 nb,top300,34467,3,greek,italian
 nb,top300,37969,3,chinese,japanese
 nb,top300,48116,1,mexican,southern_us
@@ -22501,7 +22501,7 @@ nb,top300,29296,3,mexican,mexican
 nb,top300,14361,3,mexican,mexican
 nb,top300,40942,4,mexican,mexican
 nb,top300,38483,5,mexican,mexican
-nb,top300,9036,5,british,southern_us
+nb,top300,9036,5,british,british
 nb,top300,11740,2,mexican,chinese
 nb,top300,19401,2,mexican,mexican
 nb,top300,4201,4,moroccan,moroccan
@@ -22517,14 +22517,14 @@ nb,top300,26739,4,mexican,mexican
 nb,top300,17811,1,indian,indian
 nb,top300,48179,4,mexican,mexican
 nb,top300,22680,3,mexican,mexican
-nb,top300,27477,2,british,southern_us
+nb,top300,27477,2,british,british
 nb,top300,31647,1,greek,italian
 nb,top300,15292,5,mexican,mexican
 nb,top300,36800,2,japanese,korean
 nb,top300,39794,3,french,italian
 nb,top300,48334,2,mexican,mexican
 nb,top300,37467,1,mexican,mexican
-nb,top300,12583,2,british,southern_us
+nb,top300,12583,2,british,british
 nb,top300,10217,3,mexican,mexican
 nb,top300,17255,5,french,french
 nb,top300,1286,5,mexican,mexican
@@ -22534,7 +22534,7 @@ nb,top300,10842,2,cajun_creole,cajun_creole
 nb,top300,15603,3,cajun_creole,cajun_creole
 nb,top300,39095,3,mexican,mexican
 nb,top300,5695,4,spanish,italian
-nb,top300,48732,4,mexican,mexican
+nb,top300,48732,4,mexican,spanish
 nb,top300,11080,2,french,cajun_creole
 nb,top300,25808,2,french,french
 nb,top300,29144,3,indian,indian
@@ -22587,7 +22587,7 @@ nb,top300,33320,4,french,french
 nb,top300,33638,2,mexican,mexican
 nb,top300,49273,1,mexican,indian
 nb,top300,4218,5,british,irish
-nb,top300,18937,1,korean,korean
+nb,top300,18937,1,korean,chinese
 nb,top300,24411,2,greek,italian
 nb,top300,147,4,indian,mexican
 nb,top300,5524,3,mexican,mexican
@@ -22636,7 +22636,7 @@ nb,top300,13352,3,mexican,mexican
 nb,top300,40578,3,mexican,mexican
 nb,top300,10573,3,mexican,mexican
 nb,top300,26536,5,japanese,japanese
-nb,top300,25434,4,mexican,filipino
+nb,top300,25434,4,mexican,mexican
 nb,top300,9578,2,mexican,mexican
 nb,top300,13094,3,mexican,mexican
 nb,top300,19721,5,chinese,chinese
@@ -22675,7 +22675,7 @@ nb,top300,43619,2,moroccan,moroccan
 nb,top300,15421,5,japanese,japanese
 nb,top300,43143,2,mexican,mexican
 nb,top300,14332,4,mexican,mexican
-nb,top300,20139,4,indian,vietnamese
+nb,top300,20139,4,indian,indian
 nb,top300,42493,2,mexican,mexican
 nb,top300,41942,4,british,southern_us
 nb,top300,21453,5,cajun_creole,italian
@@ -22693,7 +22693,7 @@ nb,top300,46421,3,thai,thai
 nb,top300,16564,3,thai,thai
 nb,top300,39077,3,filipino,korean
 nb,top300,14651,5,mexican,mexican
-nb,top300,3513,5,mexican,southern_us
+nb,top300,3513,5,mexican,greek
 nb,top300,40514,2,mexican,southern_us
 nb,top300,44734,3,french,french
 nb,top300,26039,1,mexican,mexican
@@ -22746,7 +22746,7 @@ nb,top300,9197,5,chinese,chinese
 nb,top300,33465,3,thai,vietnamese
 nb,top300,11300,1,filipino,filipino
 nb,top300,17610,4,southern_us,mexican
-nb,top300,27564,1,chinese,southern_us
+nb,top300,27564,1,chinese,japanese
 nb,top300,3335,1,southern_us,southern_us
 nb,top300,4499,4,southern_us,southern_us
 nb,top300,4906,4,southern_us,southern_us
@@ -22766,7 +22766,7 @@ nb,top300,4635,1,greek,greek
 nb,top300,31318,1,southern_us,italian
 nb,top300,47095,4,korean,chinese
 nb,top300,18624,2,irish,french
-nb,top300,9406,2,chinese,korean
+nb,top300,9406,2,chinese,chinese
 nb,top300,5924,1,thai,thai
 nb,top300,5802,3,southern_us,cajun_creole
 nb,top300,20665,3,spanish,british
@@ -22784,7 +22784,7 @@ nb,top300,18031,2,greek,italian
 nb,top300,26415,3,southern_us,southern_us
 nb,top300,37188,4,irish,southern_us
 nb,top300,3457,5,cajun_creole,italian
-nb,top300,1355,2,japanese,chinese
+nb,top300,1355,2,japanese,japanese
 nb,top300,42380,1,southern_us,cajun_creole
 nb,top300,15990,1,indian,indian
 nb,top300,26061,1,japanese,chinese
@@ -22794,7 +22794,7 @@ nb,top300,25118,2,chinese,chinese
 nb,top300,428,1,korean,japanese
 nb,top300,31009,3,spanish,moroccan
 nb,top300,19572,4,southern_us,southern_us
-nb,top300,46893,4,french,french
+nb,top300,46893,4,french,british
 nb,top300,1110,2,filipino,filipino
 nb,top300,19622,2,southern_us,filipino
 nb,top300,15291,5,southern_us,southern_us
@@ -22844,9 +22844,9 @@ nb,top300,35962,5,russian,southern_us
 nb,top300,9138,2,southern_us,southern_us
 nb,top300,30250,3,vietnamese,vietnamese
 nb,top300,26545,4,southern_us,southern_us
-nb,top300,44562,5,indian,jamaican
+nb,top300,44562,5,indian,southern_us
 nb,top300,12152,1,southern_us,cajun_creole
-nb,top300,3040,2,cajun_creole,mexican
+nb,top300,3040,2,cajun_creole,brazilian
 nb,top300,39361,2,southern_us,cajun_creole
 nb,top300,13489,2,indian,indian
 nb,top300,30327,3,southern_us,cajun_creole
@@ -23047,7 +23047,7 @@ nb,top300,39549,1,southern_us,cajun_creole
 nb,top300,19648,1,greek,italian
 nb,top300,12352,1,thai,chinese
 nb,top300,7950,4,korean,chinese
-nb,top300,42894,2,southern_us,southern_us
+nb,top300,42894,2,southern_us,russian
 nb,top300,37700,4,spanish,spanish
 nb,top300,22085,4,japanese,japanese
 nb,top300,47463,1,indian,indian
@@ -23072,7 +23072,7 @@ nb,top300,31746,2,british,moroccan
 nb,top300,21014,3,southern_us,southern_us
 nb,top300,20208,4,southern_us,cajun_creole
 nb,top300,45827,1,southern_us,cajun_creole
-nb,top300,10265,4,moroccan,french
+nb,top300,10265,4,moroccan,moroccan
 nb,top300,24111,1,southern_us,french
 nb,top300,12485,1,greek,greek
 nb,top300,27956,4,french,french
@@ -23085,7 +23085,7 @@ nb,top300,4713,3,cajun_creole,cajun_creole
 nb,top300,4482,4,vietnamese,thai
 nb,top300,2808,2,thai,filipino
 nb,top300,25623,2,southern_us,southern_us
-nb,top300,42853,2,irish,french
+nb,top300,42853,2,irish,british
 nb,top300,33319,1,southern_us,filipino
 nb,top300,42429,1,indian,british
 nb,top300,36997,3,chinese,chinese
@@ -23100,8 +23100,8 @@ nb,top300,4120,4,southern_us,southern_us
 nb,top300,27357,4,southern_us,southern_us
 nb,top300,8082,4,southern_us,southern_us
 nb,top300,3319,5,southern_us,southern_us
-nb,top300,32626,1,spanish,moroccan
-nb,top300,19164,4,southern_us,french
+nb,top300,32626,1,spanish,mexican
+nb,top300,19164,4,southern_us,cajun_creole
 nb,top300,37696,5,southern_us,southern_us
 nb,top300,37863,4,russian,russian
 nb,top300,15049,4,filipino,filipino
@@ -23110,7 +23110,7 @@ nb,top300,37787,2,moroccan,cajun_creole
 nb,top300,6760,5,cajun_creole,cajun_creole
 nb,top300,42671,2,southern_us,southern_us
 nb,top300,23915,5,southern_us,cajun_creole
-nb,top300,10614,5,indian,southern_us
+nb,top300,10614,5,indian,japanese
 nb,top300,28771,2,southern_us,french
 nb,top300,15303,5,chinese,chinese
 nb,top300,1262,2,southern_us,southern_us
@@ -23136,7 +23136,7 @@ nb,top300,7759,5,southern_us,southern_us
 nb,top300,43464,5,southern_us,southern_us
 nb,top300,39822,4,southern_us,french
 nb,top300,38996,2,indian,indian
-nb,top300,6454,3,french,southern_us
+nb,top300,6454,3,french,russian
 nb,top300,855,2,filipino,korean
 nb,top300,31565,5,chinese,chinese
 nb,top300,38956,1,southern_us,southern_us
@@ -23153,7 +23153,7 @@ nb,top300,14169,2,french,southern_us
 nb,top300,6716,1,moroccan,indian
 nb,top300,2302,2,filipino,filipino
 nb,top300,40704,1,southern_us,southern_us
-nb,top300,14371,1,cajun_creole,southern_us
+nb,top300,14371,1,cajun_creole,cajun_creole
 nb,top300,4705,4,southern_us,southern_us
 nb,top300,42043,5,southern_us,southern_us
 nb,top300,9059,5,southern_us,southern_us
@@ -23208,7 +23208,7 @@ nb,top300,2602,4,indian,italian
 nb,top300,12426,2,spanish,thai
 nb,top300,27865,3,southern_us,southern_us
 nb,top300,33505,4,southern_us,mexican
-nb,top300,6286,5,southern_us,southern_us
+nb,top300,6286,5,southern_us,russian
 nb,top300,32998,5,korean,korean
 nb,top300,2624,1,vietnamese,vietnamese
 nb,top300,29301,3,vietnamese,vietnamese
@@ -23407,7 +23407,7 @@ nb,top300,26771,4,brazilian,italian
 nb,top300,41695,2,french,moroccan
 nb,top300,21673,2,southern_us,southern_us
 nb,top300,21895,1,thai,indian
-nb,top300,12347,5,cajun_creole,mexican
+nb,top300,12347,5,cajun_creole,cajun_creole
 nb,top300,28361,2,southern_us,southern_us
 nb,top300,25689,1,southern_us,southern_us
 nb,top300,41273,3,russian,southern_us
@@ -23418,7 +23418,7 @@ nb,top300,23756,4,french,british
 nb,top300,9520,2,indian,indian
 nb,top300,38969,1,japanese,japanese
 nb,top300,13074,2,southern_us,southern_us
-nb,top300,16634,4,korean,vietnamese
+nb,top300,16634,4,korean,korean
 nb,top300,7718,1,cajun_creole,cajun_creole
 nb,top300,13496,1,filipino,filipino
 nb,top300,17749,2,greek,greek
@@ -23501,7 +23501,7 @@ nb,top300,15655,1,moroccan,greek
 nb,top300,12253,1,southern_us,italian
 nb,top300,22699,5,thai,thai
 nb,top300,32426,3,jamaican,jamaican
-nb,top300,34400,3,southern_us,irish
+nb,top300,34400,3,southern_us,southern_us
 nb,top300,3213,5,southern_us,southern_us
 nb,top300,14397,3,southern_us,southern_us
 nb,top300,45552,3,korean,korean
@@ -23532,7 +23532,7 @@ nb,top300,47798,3,russian,southern_us
 nb,top300,16842,2,japanese,japanese
 nb,top300,4138,3,french,southern_us
 nb,top300,5522,2,indian,southern_us
-nb,top300,7033,5,southern_us,southern_us
+nb,top300,7033,5,southern_us,japanese
 nb,top300,20304,3,chinese,chinese
 nb,top300,15982,2,southern_us,southern_us
 nb,top300,38460,5,chinese,chinese
@@ -23551,16 +23551,16 @@ nb,top300,22894,4,moroccan,italian
 nb,top300,13307,2,southern_us,southern_us
 nb,top300,31888,4,southern_us,southern_us
 nb,top300,14716,2,chinese,brazilian
-nb,top300,3230,4,jamaican,mexican
+nb,top300,3230,4,jamaican,brazilian
 nb,top300,33559,3,indian,greek
 nb,top300,4828,4,brazilian,brazilian
 nb,top300,27271,5,cajun_creole,cajun_creole
 nb,top300,17251,1,irish,southern_us
-nb,top300,16474,2,british,southern_us
+nb,top300,16474,2,british,british
 nb,top300,2752,4,moroccan,southern_us
 nb,top300,47033,5,southern_us,southern_us
 nb,top300,19647,2,greek,greek
-nb,top300,4962,5,southern_us,thai
+nb,top300,4962,5,southern_us,vietnamese
 nb,top300,5321,1,southern_us,southern_us
 nb,top300,46625,5,thai,japanese
 nb,top300,45465,1,southern_us,cajun_creole
@@ -23568,7 +23568,7 @@ nb,top300,33511,5,southern_us,southern_us
 nb,top300,2150,4,southern_us,southern_us
 nb,top300,29816,2,spanish,spanish
 nb,top300,26687,2,southern_us,indian
-nb,top300,21692,3,british,southern_us
+nb,top300,21692,3,british,british
 nb,top300,27554,2,southern_us,mexican
 nb,top300,285,2,french,french
 nb,top300,29571,1,southern_us,southern_us
@@ -23594,7 +23594,7 @@ nb,top300,23299,5,southern_us,indian
 nb,top300,34158,2,chinese,chinese
 nb,top300,9536,1,southern_us,french
 nb,top300,46151,1,southern_us,cajun_creole
-nb,top300,48162,3,indian,southern_us
+nb,top300,48162,3,indian,japanese
 nb,top300,26956,5,irish,southern_us
 nb,top300,26145,1,chinese,korean
 nb,top300,12013,4,irish,italian
@@ -23635,7 +23635,7 @@ nb,top300,1824,2,chinese,japanese
 nb,top300,26305,4,british,french
 nb,top300,33521,4,southern_us,southern_us
 nb,top300,27793,2,southern_us,southern_us
-nb,top300,24978,5,southern_us,mexican
+nb,top300,24978,5,southern_us,brazilian
 nb,top300,34503,5,southern_us,british
 nb,top300,33390,3,southern_us,southern_us
 nb,top300,21411,1,chinese,chinese
@@ -23672,7 +23672,7 @@ nb,top300,43980,5,vietnamese,thai
 nb,top300,40312,1,moroccan,moroccan
 nb,top300,16550,3,korean,japanese
 nb,top300,46281,1,korean,korean
-nb,top300,19890,1,thai,thai
+nb,top300,19890,1,thai,vietnamese
 nb,top300,45842,5,southern_us,italian
 nb,top300,24500,1,southern_us,french
 nb,top300,19236,1,southern_us,italian
@@ -23728,7 +23728,7 @@ nb,top300,42233,2,chinese,chinese
 nb,top300,32185,4,cajun_creole,cajun_creole
 nb,top300,44492,2,southern_us,southern_us
 nb,top300,5679,5,japanese,japanese
-nb,top300,1971,2,southern_us,british
+nb,top300,1971,2,southern_us,southern_us
 nb,top300,10042,3,southern_us,southern_us
 nb,top300,49326,4,indian,indian
 nb,top300,21162,1,french,cajun_creole
@@ -23775,7 +23775,7 @@ nb,top300,10718,3,filipino,russian
 nb,top300,44753,1,indian,indian
 nb,top300,31235,4,jamaican,jamaican
 nb,top300,27277,1,indian,indian
-nb,top300,34365,1,japanese,thai
+nb,top300,34365,1,japanese,filipino
 nb,top300,30090,3,french,italian
 nb,top300,1545,1,southern_us,southern_us
 nb,top300,40118,3,southern_us,filipino
@@ -23791,7 +23791,7 @@ nb,top300,7104,1,cajun_creole,cajun_creole
 nb,top300,39510,2,cajun_creole,southern_us
 nb,top300,26097,1,cajun_creole,southern_us
 nb,top300,33154,3,thai,thai
-nb,top300,12246,1,french,french
+nb,top300,12246,1,french,italian
 nb,top300,18579,1,thai,thai
 nb,top300,23963,1,southern_us,british
 nb,top300,5581,5,chinese,british
@@ -23821,7 +23821,7 @@ nb,top300,7862,4,french,irish
 nb,top300,39959,3,spanish,southern_us
 nb,top300,42946,5,southern_us,southern_us
 nb,top300,6099,5,french,southern_us
-nb,top300,31473,1,southern_us,vietnamese
+nb,top300,31473,1,southern_us,chinese
 nb,top300,25900,2,spanish,italian
 nb,top300,33435,5,southern_us,southern_us
 nb,top300,18757,5,cajun_creole,cajun_creole
@@ -23866,7 +23866,7 @@ nb,top300,27981,4,chinese,chinese
 nb,top300,8289,3,chinese,chinese
 nb,top300,32596,1,greek,southern_us
 nb,top300,19315,1,southern_us,southern_us
-nb,top300,31434,3,spanish,french
+nb,top300,31434,3,spanish,british
 nb,top300,20272,5,chinese,chinese
 nb,top300,13520,5,southern_us,british
 nb,top300,9539,2,southern_us,british
@@ -23914,7 +23914,7 @@ nb,top300,24593,1,french,french
 nb,top300,46891,2,chinese,chinese
 nb,top300,27803,5,moroccan,spanish
 nb,top300,4849,3,moroccan,moroccan
-nb,top300,24138,3,filipino,moroccan
+nb,top300,24138,3,filipino,french
 nb,top300,7927,4,thai,thai
 nb,top300,29329,3,irish,spanish
 nb,top300,32125,2,moroccan,moroccan
@@ -24030,7 +24030,7 @@ nb,top300,42421,4,french,french
 nb,top300,14090,1,southern_us,southern_us
 nb,top300,9405,1,irish,irish
 nb,top300,30892,3,southern_us,irish
-nb,top300,3123,4,indian,french
+nb,top300,3123,4,indian,british
 nb,top300,27657,4,southern_us,southern_us
 nb,top300,23554,4,french,italian
 nb,top300,48976,4,southern_us,southern_us
@@ -24121,7 +24121,7 @@ nb,top300,22878,1,cajun_creole,cajun_creole
 nb,top300,7749,1,southern_us,southern_us
 nb,top300,46310,5,japanese,japanese
 nb,top300,5708,3,southern_us,southern_us
-nb,top300,43271,1,southern_us,irish
+nb,top300,43271,1,southern_us,cajun_creole
 nb,top300,20192,4,korean,thai
 nb,top300,8507,4,southern_us,british
 nb,top300,25845,2,southern_us,cajun_creole
@@ -24163,7 +24163,7 @@ nb,top300,22830,3,chinese,chinese
 nb,top300,36919,3,southern_us,southern_us
 nb,top300,45174,2,southern_us,southern_us
 nb,top300,13257,4,southern_us,spanish
-nb,top300,21503,5,british,french
+nb,top300,21503,5,british,british
 nb,top300,15392,1,southern_us,italian
 nb,top300,45600,1,jamaican,jamaican
 nb,top300,16800,1,french,french
@@ -24174,7 +24174,7 @@ nb,top300,1039,1,chinese,chinese
 nb,top300,19576,5,southern_us,southern_us
 nb,top300,25530,5,french,southern_us
 nb,top300,45503,5,chinese,chinese
-nb,top300,48477,3,french,french
+nb,top300,48477,3,french,irish
 nb,top300,45975,2,indian,indian
 nb,top300,31105,1,french,italian
 nb,top300,29071,2,russian,italian
@@ -24183,7 +24183,7 @@ nb,top300,23347,1,southern_us,french
 nb,top300,1915,5,southern_us,italian
 nb,top300,39893,3,southern_us,mexican
 nb,top300,43105,1,greek,italian
-nb,top300,42210,1,spanish,italian
+nb,top300,42210,1,spanish,spanish
 nb,top300,16881,1,british,southern_us
 nb,top300,3002,3,chinese,chinese
 nb,top300,40759,4,southern_us,moroccan
@@ -24238,7 +24238,7 @@ nb,top300,15937,2,chinese,chinese
 nb,top300,2891,4,southern_us,southern_us
 nb,top300,33587,4,jamaican,jamaican
 nb,top300,6548,1,southern_us,cajun_creole
-nb,top300,30716,3,southern_us,southern_us
+nb,top300,30716,3,southern_us,vietnamese
 nb,top300,2368,5,southern_us,cajun_creole
 nb,top300,7228,3,southern_us,southern_us
 nb,top300,540,2,japanese,southern_us
@@ -24260,7 +24260,7 @@ nb,top300,3585,4,southern_us,southern_us
 nb,top300,43583,2,greek,italian
 nb,top300,9821,2,french,french
 nb,top300,22346,5,indian,japanese
-nb,top300,11889,4,southern_us,southern_us
+nb,top300,11889,4,southern_us,irish
 nb,top300,6465,3,chinese,japanese
 nb,top300,42531,5,jamaican,jamaican
 nb,top300,15816,2,southern_us,cajun_creole
@@ -24397,7 +24397,7 @@ nb,top300,21385,3,indian,indian
 nb,top300,6001,2,southern_us,southern_us
 nb,top300,37254,5,french,french
 nb,top300,48361,3,southern_us,mexican
-nb,top300,42596,5,chinese,korean
+nb,top300,42596,5,chinese,chinese
 nb,top300,5060,3,chinese,chinese
 nb,top300,36393,3,southern_us,southern_us
 nb,top300,13145,3,southern_us,italian
@@ -24421,12 +24421,12 @@ nb,top300,25475,1,moroccan,moroccan
 nb,top300,30200,3,southern_us,southern_us
 nb,top300,9383,3,southern_us,southern_us
 nb,top300,3888,5,greek,italian
-nb,top300,26462,1,southern_us,southern_us
+nb,top300,26462,1,southern_us,cajun_creole
 nb,top300,23148,4,southern_us,cajun_creole
 nb,top300,28259,1,southern_us,southern_us
 nb,top300,6356,3,southern_us,mexican
 nb,top300,32948,4,greek,greek
-nb,top300,30383,5,vietnamese,thai
+nb,top300,30383,5,vietnamese,vietnamese
 nb,top300,29867,3,southern_us,southern_us
 nb,top300,18840,2,southern_us,southern_us
 nb,top300,27743,5,southern_us,southern_us
@@ -24439,7 +24439,7 @@ nb,top300,17211,5,southern_us,southern_us
 nb,top300,17298,5,indian,japanese
 nb,top300,47922,5,cajun_creole,cajun_creole
 nb,top300,33609,3,french,french
-nb,top300,49109,1,british,british
+nb,top300,49109,1,british,japanese
 nb,top300,42913,1,thai,thai
 nb,top300,26751,1,cajun_creole,italian
 nb,top300,29508,3,japanese,japanese
@@ -24460,7 +24460,7 @@ nb,top300,38575,3,french,italian
 nb,top300,18903,2,southern_us,southern_us
 nb,top300,5410,2,russian,southern_us
 nb,top300,40964,3,chinese,chinese
-nb,top300,15387,3,thai,indian
+nb,top300,15387,3,thai,thai
 nb,top300,19937,2,southern_us,southern_us
 nb,top300,18649,5,thai,thai
 nb,top300,48445,5,japanese,french
@@ -24515,7 +24515,7 @@ nb,top300,36413,5,filipino,chinese
 nb,top300,28944,4,southern_us,spanish
 nb,top300,10333,4,southern_us,spanish
 nb,top300,2798,3,southern_us,southern_us
-nb,top300,40833,3,southern_us,irish
+nb,top300,40833,3,southern_us,french
 nb,top300,28535,4,thai,thai
 nb,top300,33334,5,southern_us,southern_us
 nb,top300,20358,3,southern_us,jamaican
@@ -24547,14 +24547,14 @@ nb,top300,6659,5,jamaican,jamaican
 nb,top300,37940,3,southern_us,french
 nb,top300,27673,4,southern_us,southern_us
 nb,top300,2893,3,southern_us,mexican
-nb,top300,19486,1,southern_us,cajun_creole
+nb,top300,19486,1,southern_us,vietnamese
 nb,top300,14717,1,southern_us,cajun_creole
 nb,top300,19719,5,indian,southern_us
 nb,top300,4722,2,southern_us,southern_us
 nb,top300,41699,1,southern_us,southern_us
 nb,top300,16631,4,southern_us,french
 nb,top300,40057,1,southern_us,southern_us
-nb,top300,30064,3,russian,southern_us
+nb,top300,30064,3,russian,british
 nb,top300,25120,4,southern_us,southern_us
 nb,top300,29201,4,moroccan,southern_us
 nb,top300,44746,4,british,british
@@ -24629,7 +24629,7 @@ nb,top300,44538,4,southern_us,southern_us
 nb,top300,9328,3,french,italian
 nb,top300,21384,3,southern_us,southern_us
 nb,top300,21592,4,southern_us,southern_us
-nb,top300,14891,1,chinese,moroccan
+nb,top300,14891,1,chinese,japanese
 nb,top300,27315,2,southern_us,southern_us
 nb,top300,39281,4,indian,indian
 nb,top300,40564,1,southern_us,french
@@ -24713,7 +24713,7 @@ nb,top300,34715,4,thai,thai
 nb,top300,44283,5,filipino,filipino
 nb,top300,13415,2,vietnamese,mexican
 nb,top300,23504,2,chinese,chinese
-nb,top300,27983,5,chinese,russian
+nb,top300,27983,5,chinese,japanese
 nb,top300,1665,4,vietnamese,vietnamese
 nb,top300,41145,2,southern_us,chinese
 nb,top300,33880,5,cajun_creole,italian
@@ -24749,7 +24749,7 @@ nb,top300,35513,1,southern_us,southern_us
 nb,top300,9828,3,irish,irish
 nb,top300,35520,4,southern_us,southern_us
 nb,top300,11373,1,jamaican,jamaican
-nb,top300,30162,5,french,southern_us
+nb,top300,30162,5,french,british
 nb,top300,25792,1,brazilian,british
 nb,top300,48201,5,thai,thai
 nb,top300,33088,4,southern_us,southern_us
@@ -24760,7 +24760,7 @@ nb,top300,2201,2,cajun_creole,cajun_creole
 nb,top300,16870,5,southern_us,southern_us
 nb,top300,14595,5,filipino,filipino
 nb,top300,43661,5,southern_us,southern_us
-nb,top300,20963,2,greek,greek
+nb,top300,20963,2,greek,mexican
 nb,top300,7655,5,greek,italian
 nb,top300,32263,4,chinese,japanese
 nb,top300,5521,1,southern_us,southern_us
@@ -24921,10 +24921,10 @@ nb,top300,46949,3,southern_us,southern_us
 nb,top300,17616,2,thai,thai
 nb,top300,11077,4,chinese,chinese
 nb,top300,39052,5,irish,southern_us
-nb,top300,16621,1,japanese,french
+nb,top300,16621,1,japanese,british
 nb,top300,28012,5,french,italian
 nb,top300,35550,2,cajun_creole,cajun_creole
-nb,top300,17056,5,chinese,southern_us
+nb,top300,17056,5,chinese,brazilian
 nb,top300,11762,4,british,italian
 nb,top300,36652,3,southern_us,southern_us
 nb,top300,18745,2,southern_us,southern_us
@@ -25037,7 +25037,7 @@ nb,top300,20684,4,japanese,japanese
 nb,top300,35346,2,southern_us,japanese
 nb,top300,23446,4,southern_us,southern_us
 nb,top300,7640,2,southern_us,mexican
-nb,top300,25630,1,southern_us,french
+nb,top300,25630,1,southern_us,spanish
 nb,top300,35170,1,filipino,filipino
 nb,top300,38248,1,vietnamese,vietnamese
 nb,top300,46750,3,russian,irish
@@ -25052,9 +25052,9 @@ nb,top300,42082,5,french,french
 nb,top300,8092,1,greek,greek
 nb,top300,12691,3,cajun_creole,french
 nb,top300,45774,2,french,italian
-nb,top300,34796,3,british,southern_us
+nb,top300,34796,3,british,british
 nb,top300,21058,3,southern_us,southern_us
-nb,top300,90,3,southern_us,southern_us
+nb,top300,90,3,southern_us,spanish
 nb,top300,31445,2,indian,indian
 nb,top300,33304,2,indian,southern_us
 nb,top300,39945,1,jamaican,thai
@@ -25065,7 +25065,7 @@ nb,top300,46677,1,southern_us,cajun_creole
 nb,top300,40243,4,french,french
 nb,top300,32229,1,southern_us,southern_us
 nb,top300,33982,5,french,british
-nb,top300,43949,2,indian,moroccan
+nb,top300,43949,2,indian,indian
 nb,top300,20147,4,filipino,filipino
 nb,top300,25934,3,southern_us,southern_us
 nb,top300,36013,1,cajun_creole,cajun_creole
@@ -25132,10 +25132,10 @@ nb,top300,17527,3,indian,indian
 nb,top300,15276,4,cajun_creole,cajun_creole
 nb,top300,44133,1,southern_us,southern_us
 nb,top300,26247,3,vietnamese,vietnamese
-nb,top300,2897,5,southern_us,southern_us
+nb,top300,2897,5,southern_us,japanese
 nb,top300,18112,2,thai,vietnamese
 nb,top300,1594,2,cajun_creole,cajun_creole
-nb,top300,6868,1,moroccan,southern_us
+nb,top300,6868,1,moroccan,russian
 nb,top300,1965,4,korean,japanese
 nb,top300,35466,2,french,irish
 nb,top300,23605,4,indian,mexican
@@ -25155,7 +25155,7 @@ nb,top300,12915,5,chinese,chinese
 nb,top300,45280,5,thai,vietnamese
 nb,top300,11143,4,indian,indian
 nb,top300,26048,1,southern_us,cajun_creole
-nb,top300,20176,2,southern_us,southern_us
+nb,top300,20176,2,southern_us,british
 nb,top300,8238,5,indian,indian
 nb,top300,44601,2,filipino,southern_us
 nb,top300,35318,1,thai,chinese
@@ -25174,7 +25174,7 @@ nb,top300,42610,2,indian,filipino
 nb,top300,19627,4,indian,indian
 nb,top300,15654,5,brazilian,thai
 nb,top300,5495,3,southern_us,southern_us
-nb,top300,39394,5,thai,thai
+nb,top300,39394,5,thai,vietnamese
 nb,top300,46498,1,cajun_creole,southern_us
 nb,top300,41510,3,french,french
 nb,top300,42309,3,southern_us,southern_us
@@ -25201,7 +25201,7 @@ nb,top300,29164,5,korean,thai
 nb,top300,48674,3,french,greek
 nb,top300,10654,4,greek,southern_us
 nb,top300,40610,5,southern_us,southern_us
-nb,top300,40165,1,jamaican,russian
+nb,top300,40165,1,jamaican,southern_us
 nb,top300,10655,5,southern_us,british
 nb,top300,45770,4,greek,italian
 nb,top300,40098,5,southern_us,italian
@@ -25324,7 +25324,7 @@ nb,top300,10953,4,southern_us,italian
 nb,top300,26607,5,southern_us,southern_us
 nb,top300,4025,5,southern_us,southern_us
 nb,top300,20369,4,indian,moroccan
-nb,top300,37361,4,southern_us,filipino
+nb,top300,37361,4,southern_us,mexican
 nb,top300,15561,4,southern_us,brazilian
 nb,top300,2286,5,moroccan,greek
 nb,top300,45288,3,french,french
@@ -25374,7 +25374,7 @@ nb,top300,2358,5,indian,spanish
 nb,top300,41420,4,southern_us,british
 nb,top300,8401,2,french,french
 nb,top300,9049,3,filipino,filipino
-nb,top300,43245,2,indian,southern_us
+nb,top300,43245,2,indian,british
 nb,top300,22195,4,chinese,chinese
 nb,top300,16650,4,southern_us,greek
 nb,top300,11192,2,chinese,indian
@@ -25415,7 +25415,7 @@ nb,top300,43575,3,indian,japanese
 nb,top300,29393,5,french,southern_us
 nb,top300,7960,1,southern_us,southern_us
 nb,top300,48826,1,southern_us,italian
-nb,top300,43804,1,brazilian,southern_us
+nb,top300,43804,1,brazilian,brazilian
 nb,top300,45869,4,greek,greek
 nb,top300,19411,4,cajun_creole,cajun_creole
 nb,top300,21139,2,southern_us,indian
@@ -25511,7 +25511,7 @@ nb,top300,7690,5,southern_us,southern_us
 nb,top300,44829,4,southern_us,southern_us
 nb,top300,44527,5,southern_us,brazilian
 nb,top300,2318,5,southern_us,cajun_creole
-nb,top300,17891,5,southern_us,spanish
+nb,top300,17891,5,southern_us,french
 nb,top300,45308,4,french,french
 nb,top300,3687,4,thai,thai
 nb,top300,31045,3,chinese,japanese
@@ -25652,7 +25652,7 @@ nb,top300,27966,2,southern_us,irish
 nb,top300,25759,4,southern_us,southern_us
 nb,top300,10275,2,southern_us,southern_us
 nb,top300,44885,4,southern_us,cajun_creole
-nb,top300,7562,1,southern_us,italian
+nb,top300,7562,1,southern_us,cajun_creole
 nb,top300,49353,3,thai,thai
 nb,top300,9319,5,french,japanese
 nb,top300,14275,3,southern_us,british
@@ -25674,7 +25674,7 @@ nb,top300,21062,3,thai,thai
 nb,top300,17127,5,british,italian
 nb,top300,1729,3,chinese,chinese
 nb,top300,557,2,jamaican,jamaican
-nb,top300,17491,4,vietnamese,thai
+nb,top300,17491,4,vietnamese,vietnamese
 nb,top300,15047,2,brazilian,southern_us
 nb,top300,28816,4,southern_us,southern_us
 nb,top300,14131,4,southern_us,southern_us
@@ -25727,7 +25727,7 @@ nb,top300,33579,4,thai,southern_us
 nb,top300,14972,3,korean,korean
 nb,top300,10834,4,thai,thai
 nb,top300,31257,5,greek,italian
-nb,top300,21287,4,korean,vietnamese
+nb,top300,21287,4,korean,chinese
 nb,top300,27347,4,french,french
 nb,top300,19403,2,jamaican,jamaican
 nb,top300,42587,3,southern_us,cajun_creole
@@ -25763,7 +25763,7 @@ nb,top300,11078,5,cajun_creole,cajun_creole
 nb,top300,9162,2,british,french
 nb,top300,23090,1,spanish,italian
 nb,top300,27422,2,southern_us,southern_us
-nb,top300,46144,1,irish,british
+nb,top300,46144,1,irish,irish
 nb,top300,6803,4,southern_us,southern_us
 nb,top300,29749,3,southern_us,southern_us
 nb,top300,39143,2,southern_us,italian
@@ -25899,7 +25899,7 @@ nb,top300,1793,4,thai,thai
 nb,top300,15575,4,irish,french
 nb,top300,38155,1,chinese,chinese
 nb,top300,3051,3,indian,indian
-nb,top300,48771,1,southern_us,southern_us
+nb,top300,48771,1,southern_us,brazilian
 nb,top300,33122,5,chinese,chinese
 nb,top300,10589,2,brazilian,mexican
 nb,top300,8405,4,southern_us,southern_us
@@ -25919,7 +25919,7 @@ nb,top300,48276,5,brazilian,mexican
 nb,top300,29823,4,spanish,mexican
 nb,top300,15559,5,southern_us,southern_us
 nb,top300,41683,2,cajun_creole,cajun_creole
-nb,top300,35029,4,japanese,irish
+nb,top300,35029,4,japanese,indian
 nb,top300,25285,2,french,french
 nb,top300,41103,3,southern_us,southern_us
 nb,top300,38884,1,chinese,southern_us
@@ -26028,7 +26028,7 @@ nb,top300,35503,3,southern_us,southern_us
 nb,top300,17770,4,southern_us,southern_us
 nb,top300,10840,1,southern_us,jamaican
 nb,top300,38766,1,southern_us,southern_us
-nb,top300,15160,5,jamaican,irish
+nb,top300,15160,5,jamaican,jamaican
 nb,top300,33270,1,chinese,chinese
 nb,top300,47231,1,southern_us,italian
 nb,top300,29794,4,southern_us,italian
@@ -26204,7 +26204,7 @@ nb,top300,49170,4,southern_us,southern_us
 nb,top300,43222,1,vietnamese,thai
 nb,top300,17761,1,greek,mexican
 nb,top300,16762,3,spanish,spanish
-nb,top300,10447,5,indian,indian
+nb,top300,10447,5,indian,moroccan
 nb,top300,6969,1,southern_us,thai
 nb,top300,30239,5,filipino,filipino
 nb,top300,37431,2,greek,italian
@@ -26265,7 +26265,7 @@ nb,top300,19545,4,southern_us,southern_us
 nb,top300,19785,5,southern_us,southern_us
 nb,top300,10977,2,russian,british
 nb,top300,8565,3,southern_us,southern_us
-nb,top300,44089,3,southern_us,southern_us
+nb,top300,44089,3,southern_us,irish
 nb,top300,32095,5,french,southern_us
 nb,top300,42518,3,thai,thai
 nb,top300,49207,3,thai,greek
@@ -26326,7 +26326,7 @@ nb,top300,29356,5,greek,greek
 nb,top300,44851,5,southern_us,southern_us
 nb,top300,35255,4,chinese,chinese
 nb,top300,10231,1,southern_us,southern_us
-nb,top300,3279,1,southern_us,british
+nb,top300,3279,1,southern_us,french
 nb,top300,1648,3,greek,italian
 nb,top300,32643,5,chinese,chinese
 nb,top300,4240,4,southern_us,spanish
@@ -26337,7 +26337,7 @@ nb,top300,40452,4,chinese,chinese
 nb,top300,2887,4,indian,french
 nb,top300,28183,5,southern_us,southern_us
 nb,top300,24003,5,chinese,chinese
-nb,top300,3093,3,filipino,thai
+nb,top300,3093,3,filipino,brazilian
 nb,top300,28491,3,french,italian
 nb,top300,11966,1,southern_us,irish
 nb,top300,15010,5,southern_us,cajun_creole
@@ -26346,7 +26346,7 @@ nb,top300,8864,3,southern_us,italian
 nb,top300,10973,4,indian,indian
 nb,top300,1839,5,greek,greek
 nb,top300,35399,1,southern_us,indian
-nb,top300,36292,5,southern_us,southern_us
+nb,top300,36292,5,southern_us,british
 nb,top300,16709,3,japanese,british
 nb,top300,9776,5,southern_us,brazilian
 nb,top300,16402,5,spanish,spanish
@@ -26387,7 +26387,7 @@ nb,top300,38263,3,french,irish
 nb,top300,31323,1,southern_us,cajun_creole
 nb,top300,29131,1,chinese,chinese
 nb,top300,3771,3,cajun_creole,cajun_creole
-nb,top300,34590,4,southern_us,chinese
+nb,top300,34590,4,southern_us,korean
 nb,top300,36330,5,japanese,korean
 nb,top300,40629,2,southern_us,southern_us
 nb,top300,25073,1,southern_us,french
@@ -26479,7 +26479,7 @@ nb,top300,3154,4,vietnamese,chinese
 nb,top300,30447,2,vietnamese,chinese
 nb,top300,42682,5,jamaican,thai
 nb,top300,34604,2,southern_us,cajun_creole
-nb,top300,36444,2,southern_us,italian
+nb,top300,36444,2,southern_us,spanish
 nb,top300,10232,4,chinese,chinese
 nb,top300,18566,1,jamaican,jamaican
 nb,top300,29878,3,southern_us,italian
@@ -26662,11 +26662,11 @@ nb,top300,14597,1,indian,indian
 nb,top300,11600,5,chinese,chinese
 nb,top300,42720,4,chinese,chinese
 nb,top300,11502,5,indian,indian
-nb,top300,16118,2,brazilian,mexican
+nb,top300,16118,2,brazilian,brazilian
 nb,top300,33601,1,southern_us,cajun_creole
 nb,top300,37381,4,southern_us,southern_us
 nb,top300,36633,5,chinese,chinese
-nb,top300,2353,5,thai,indian
+nb,top300,2353,5,thai,thai
 nb,top300,42143,5,chinese,chinese
 nb,top300,3032,1,southern_us,spanish
 nb,top300,3183,3,southern_us,brazilian
@@ -26705,7 +26705,7 @@ nb,top300,4724,4,southern_us,southern_us
 nb,top300,15748,1,chinese,chinese
 nb,top300,33902,1,korean,korean
 nb,top300,39383,4,indian,indian
-nb,top300,31399,5,southern_us,mexican
+nb,top300,31399,5,southern_us,cajun_creole
 nb,top300,12653,4,chinese,filipino
 nb,top300,45003,2,cajun_creole,mexican
 nb,top300,28850,2,chinese,chinese
@@ -26741,9 +26741,9 @@ nb,top300,4509,5,southern_us,cajun_creole
 nb,top300,33558,2,southern_us,southern_us
 nb,top300,47914,2,southern_us,southern_us
 nb,top300,15259,4,vietnamese,chinese
-nb,top300,37427,1,indian,british
+nb,top300,37427,1,indian,indian
 nb,top300,18441,4,southern_us,southern_us
-nb,top300,34311,5,korean,japanese
+nb,top300,34311,5,korean,chinese
 nb,top300,26825,1,indian,italian
 nb,top300,30772,2,vietnamese,irish
 nb,top300,32699,5,southern_us,southern_us
@@ -26814,7 +26814,7 @@ nb,top300,38832,1,russian,french
 nb,top300,43921,1,filipino,korean
 nb,top300,24126,5,southern_us,italian
 nb,top300,42845,4,southern_us,italian
-nb,top300,31353,5,indian,british
+nb,top300,31353,5,indian,southern_us
 nb,top300,21064,1,japanese,filipino
 nb,top300,5320,2,chinese,chinese
 nb,top300,49017,4,southern_us,southern_us
@@ -26838,7 +26838,7 @@ nb,top300,14200,3,southern_us,southern_us
 nb,top300,260,3,thai,chinese
 nb,top300,43153,3,greek,greek
 nb,top300,25757,3,indian,indian
-nb,top300,40447,4,spanish,chinese
+nb,top300,40447,4,spanish,korean
 nb,top300,27524,3,korean,korean
 nb,top300,29849,1,southern_us,italian
 nb,top300,42177,3,japanese,japanese
@@ -26866,7 +26866,7 @@ nb,top300,12191,2,southern_us,southern_us
 nb,top300,25965,4,southern_us,southern_us
 nb,top300,30677,2,indian,indian
 nb,top300,7791,5,thai,thai
-nb,top300,24791,2,indian,brazilian
+nb,top300,24791,2,indian,japanese
 nb,top300,32427,1,vietnamese,brazilian
 nb,top300,40216,1,french,italian
 nb,top300,39801,3,southern_us,french
@@ -26888,7 +26888,7 @@ nb,top300,8892,4,chinese,chinese
 nb,top300,11524,2,southern_us,southern_us
 nb,top300,16042,4,chinese,chinese
 nb,top300,3670,3,southern_us,southern_us
-nb,top300,37322,1,indian,french
+nb,top300,37322,1,indian,indian
 nb,top300,45035,3,southern_us,southern_us
 nb,top300,20794,3,southern_us,southern_us
 nb,top300,43603,3,chinese,chinese
@@ -26934,8 +26934,8 @@ nb,top300,27872,4,moroccan,moroccan
 nb,top300,13342,4,filipino,southern_us
 nb,top300,31905,3,jamaican,jamaican
 nb,top300,31662,5,chinese,chinese
-nb,top300,39799,1,vietnamese,southern_us
-nb,top300,36859,3,spanish,moroccan
+nb,top300,39799,1,vietnamese,brazilian
+nb,top300,36859,3,spanish,spanish
 nb,top300,9614,4,indian,indian
 nb,top300,39127,5,southern_us,italian
 nb,top300,16779,4,thai,thai
@@ -26968,7 +26968,7 @@ nb,top300,48398,2,southern_us,french
 nb,top300,44014,3,greek,british
 nb,top300,38971,4,southern_us,mexican
 nb,top300,40559,5,greek,italian
-nb,top300,30129,5,greek,southern_us
+nb,top300,30129,5,greek,british
 nb,top300,2739,1,cajun_creole,british
 nb,top300,16679,5,irish,british
 nb,top300,43964,1,indian,indian
@@ -26985,7 +26985,7 @@ nb,top300,32202,1,greek,spanish
 nb,top300,10710,5,southern_us,french
 nb,top300,38503,2,southern_us,mexican
 nb,top300,28133,3,southern_us,southern_us
-nb,top300,25856,4,chinese,filipino
+nb,top300,25856,4,chinese,indian
 nb,top300,49238,2,irish,southern_us
 nb,top300,3148,1,southern_us,southern_us
 nb,top300,31820,3,chinese,chinese
@@ -27050,9 +27050,9 @@ nb,top300,28334,2,indian,indian
 nb,top300,44780,3,southern_us,jamaican
 nb,top300,12215,1,southern_us,southern_us
 nb,top300,24626,2,southern_us,italian
-nb,top300,16064,2,filipino,italian
+nb,top300,16064,2,filipino,filipino
 nb,top300,2877,4,spanish,brazilian
-nb,top300,25322,1,southern_us,southern_us
+nb,top300,25322,1,southern_us,russian
 nb,top300,40116,4,cajun_creole,cajun_creole
 nb,top300,41607,2,southern_us,southern_us
 nb,top300,32975,2,southern_us,southern_us
@@ -27062,7 +27062,7 @@ nb,top300,9762,2,japanese,indian
 nb,top300,29410,2,filipino,filipino
 nb,top300,48270,3,chinese,indian
 nb,top300,16194,5,southern_us,southern_us
-nb,top300,39802,1,moroccan,moroccan
+nb,top300,39802,1,moroccan,indian
 nb,top300,36944,1,vietnamese,korean
 nb,top300,1822,3,southern_us,southern_us
 nb,top300,42303,3,chinese,chinese
@@ -27095,7 +27095,7 @@ nb,top300,29367,5,southern_us,southern_us
 nb,top300,3562,1,greek,greek
 nb,top300,48606,2,southern_us,southern_us
 nb,top300,11403,1,greek,spanish
-nb,top300,47572,1,spanish,italian
+nb,top300,47572,1,spanish,greek
 nb,top300,33262,1,chinese,southern_us
 nb,top300,5796,1,southern_us,cajun_creole
 nb,top300,11496,2,indian,indian
@@ -27190,7 +27190,7 @@ nb,top300,29851,2,southern_us,moroccan
 nb,top300,3813,2,irish,southern_us
 nb,top300,3396,1,thai,thai
 nb,top300,25950,2,indian,indian
-nb,top300,20797,5,southern_us,southern_us
+nb,top300,20797,5,southern_us,chinese
 nb,top300,10827,2,irish,italian
 nb,top300,12991,4,indian,indian
 nb,top300,613,3,japanese,japanese
@@ -27256,7 +27256,7 @@ nb,top300,48591,4,chinese,chinese
 nb,top300,38048,2,southern_us,southern_us
 nb,top300,12489,4,southern_us,southern_us
 nb,top300,28589,5,greek,greek
-nb,top300,39669,1,japanese,japanese
+nb,top300,39669,1,japanese,korean
 nb,top300,26641,5,southern_us,southern_us
 nb,top300,9299,1,southern_us,southern_us
 nb,top300,28428,2,southern_us,french
@@ -27267,7 +27267,7 @@ nb,top300,41336,4,filipino,filipino
 nb,top300,33324,5,indian,indian
 nb,top300,44679,2,southern_us,italian
 nb,top300,38490,2,indian,indian
-nb,top300,40330,2,british,southern_us
+nb,top300,40330,2,british,russian
 nb,top300,38659,4,french,french
 nb,top300,40051,4,southern_us,southern_us
 nb,top300,1994,3,southern_us,southern_us
@@ -27298,11 +27298,11 @@ nb,top300,15717,2,chinese,vietnamese
 nb,top300,12429,2,japanese,chinese
 nb,top300,16130,3,moroccan,moroccan
 nb,top300,15046,5,chinese,chinese
-nb,top300,6641,2,korean,japanese
+nb,top300,6641,2,korean,korean
 nb,top300,40621,1,southern_us,british
 nb,top300,39003,2,japanese,southern_us
 nb,top300,15972,5,french,french
-nb,top300,37249,5,korean,korean
+nb,top300,37249,5,korean,chinese
 nb,top300,11389,3,southern_us,southern_us
 nb,top300,14305,5,vietnamese,vietnamese
 nb,top300,31938,1,chinese,chinese
@@ -27398,7 +27398,7 @@ nb,top300,32308,4,chinese,japanese
 nb,top300,1415,5,southern_us,southern_us
 nb,top300,36047,3,moroccan,moroccan
 nb,top300,5058,4,southern_us,mexican
-nb,top300,934,5,chinese,chinese
+nb,top300,934,5,chinese,korean
 nb,top300,12409,4,southern_us,southern_us
 nb,top300,28824,1,cajun_creole,cajun_creole
 nb,top300,1912,3,indian,indian
@@ -27432,7 +27432,7 @@ nb,top300,16982,3,thai,thai
 nb,top300,19032,1,southern_us,moroccan
 nb,top300,20350,3,southern_us,cajun_creole
 nb,top300,34200,1,japanese,japanese
-nb,top300,38239,2,thai,vietnamese
+nb,top300,38239,2,thai,thai
 nb,top300,33886,1,southern_us,southern_us
 nb,top300,25798,3,southern_us,southern_us
 nb,top300,49059,2,southern_us,southern_us
@@ -27459,14 +27459,14 @@ nb,top300,28017,5,southern_us,cajun_creole
 nb,top300,30549,3,southern_us,italian
 nb,top300,6516,4,southern_us,southern_us
 nb,top300,14050,1,cajun_creole,southern_us
-nb,top300,46742,1,southern_us,southern_us
+nb,top300,46742,1,southern_us,brazilian
 nb,top300,3699,5,southern_us,cajun_creole
 nb,top300,39069,1,chinese,chinese
 nb,top300,34308,3,southern_us,cajun_creole
 nb,top300,15672,1,chinese,chinese
 nb,top300,1825,4,cajun_creole,cajun_creole
 nb,top300,19009,2,southern_us,british
-nb,top300,324,2,british,southern_us
+nb,top300,324,2,british,british
 nb,top300,5343,3,chinese,vietnamese
 nb,top300,16190,3,greek,mexican
 nb,top300,10160,4,southern_us,southern_us
@@ -27494,11 +27494,11 @@ nb,top300,47337,2,southern_us,italian
 nb,top300,38445,1,japanese,japanese
 nb,top300,4438,1,filipino,southern_us
 nb,top300,18184,2,southern_us,southern_us
-nb,top300,12361,3,japanese,japanese
+nb,top300,12361,3,japanese,vietnamese
 nb,top300,16693,3,southern_us,southern_us
 nb,top300,38466,5,indian,indian
 nb,top300,35122,1,southern_us,filipino
-nb,top300,18614,3,southern_us,southern_us
+nb,top300,18614,3,southern_us,british
 nb,top300,1716,4,chinese,chinese
 nb,top300,7137,3,southern_us,southern_us
 nb,top300,35497,4,japanese,chinese
@@ -27545,7 +27545,7 @@ nb,top300,28936,1,southern_us,southern_us
 nb,top300,25242,1,chinese,chinese
 nb,top300,25012,5,southern_us,southern_us
 nb,top300,40609,2,southern_us,southern_us
-nb,top300,1885,2,southern_us,cajun_creole
+nb,top300,1885,2,southern_us,french
 nb,top300,22257,5,southern_us,southern_us
 nb,top300,37798,1,southern_us,british
 nb,top300,37988,1,russian,japanese
@@ -27558,7 +27558,7 @@ nb,top300,49683,2,brazilian,indian
 nb,top300,14639,4,moroccan,moroccan
 nb,top300,27933,5,southern_us,italian
 nb,top300,39889,1,southern_us,italian
-nb,top300,38075,5,japanese,irish
+nb,top300,38075,5,japanese,japanese
 nb,top300,14837,2,moroccan,moroccan
 nb,top300,38787,4,southern_us,mexican
 nb,top300,44821,3,chinese,chinese
@@ -27574,7 +27574,7 @@ nb,top300,32887,2,southern_us,french
 nb,top300,41196,2,chinese,chinese
 nb,top300,20458,2,southern_us,french
 nb,top300,34506,4,spanish,spanish
-nb,top300,27849,3,southern_us,southern_us
+nb,top300,27849,3,southern_us,british
 nb,top300,42929,3,spanish,southern_us
 nb,top300,9359,2,french,italian
 nb,top300,31118,4,british,french
@@ -27655,8 +27655,8 @@ nb,top300,27941,2,southern_us,cajun_creole
 nb,top300,49569,5,southern_us,cajun_creole
 nb,top300,34693,3,japanese,japanese
 nb,top300,32506,5,french,japanese
-nb,top300,12478,5,chinese,chinese
-nb,top300,34409,1,southern_us,mexican
+nb,top300,12478,5,chinese,korean
+nb,top300,34409,1,southern_us,cajun_creole
 nb,top300,47581,4,indian,indian
 nb,top300,29382,4,indian,indian
 nb,top300,29038,5,cajun_creole,cajun_creole
@@ -27724,7 +27724,7 @@ nb,top300,40930,5,japanese,chinese
 nb,top300,2623,1,irish,southern_us
 nb,top300,1233,1,chinese,chinese
 nb,top300,23087,2,southern_us,irish
-nb,top300,29879,3,irish,filipino
+nb,top300,29879,3,irish,indian
 nb,top300,44724,1,southern_us,southern_us
 nb,top300,36109,3,indian,indian
 nb,top300,7057,4,cajun_creole,italian
@@ -27734,7 +27734,7 @@ nb,top300,49400,3,chinese,chinese
 nb,top300,32780,3,filipino,filipino
 nb,top300,39342,3,french,french
 nb,top300,12466,2,irish,french
-nb,top300,45796,2,southern_us,southern_us
+nb,top300,45796,2,southern_us,french
 nb,top300,9338,4,jamaican,jamaican
 nb,top300,48764,3,vietnamese,southern_us
 nb,top300,49057,4,southern_us,italian
@@ -27756,7 +27756,7 @@ nb,top300,48651,3,indian,british
 nb,top300,7454,3,southern_us,southern_us
 nb,top300,27218,2,chinese,southern_us
 nb,top300,38343,5,southern_us,southern_us
-nb,top300,20728,5,russian,southern_us
+nb,top300,20728,5,russian,russian
 nb,top300,43211,4,southern_us,cajun_creole
 nb,top300,38235,1,southern_us,southern_us
 nb,top300,11185,4,thai,thai
@@ -27807,7 +27807,7 @@ nb,top300,43072,1,indian,indian
 nb,top300,5091,5,southern_us,southern_us
 nb,top300,44558,2,southern_us,greek
 nb,top300,13095,5,cajun_creole,cajun_creole
-nb,top300,44487,4,jamaican,southern_us
+nb,top300,44487,4,jamaican,brazilian
 nb,top300,49534,5,chinese,italian
 nb,top300,16780,3,irish,french
 nb,top300,38948,4,french,british
@@ -27900,7 +27900,7 @@ nb,top300,21919,3,spanish,italian
 nb,top300,27371,5,british,italian
 nb,top300,12903,3,spanish,spanish
 nb,top300,41341,3,filipino,thai
-nb,top300,36209,5,southern_us,southern_us
+nb,top300,36209,5,southern_us,filipino
 nb,top300,5678,4,cajun_creole,italian
 nb,top300,21015,2,southern_us,southern_us
 nb,top300,23193,1,french,french
@@ -27915,14 +27915,14 @@ nb,top300,33293,1,southern_us,southern_us
 nb,top300,41720,3,southern_us,southern_us
 nb,top300,15356,5,korean,japanese
 nb,top300,34050,5,southern_us,indian
-nb,top300,30378,2,southern_us,southern_us
+nb,top300,30378,2,southern_us,french
 nb,top300,17972,3,indian,indian
 nb,top300,45030,3,moroccan,moroccan
 nb,top300,26711,5,southern_us,southern_us
 nb,top300,25347,2,chinese,chinese
 nb,top300,10791,2,southern_us,italian
 nb,top300,45471,3,filipino,filipino
-nb,top300,11209,2,filipino,filipino
+nb,top300,11209,2,filipino,chinese
 nb,top300,43173,4,french,italian
 nb,top300,29178,4,british,british
 nb,top300,20575,1,southern_us,southern_us
@@ -27938,7 +27938,7 @@ nb,top300,12291,4,spanish,spanish
 nb,top300,22332,4,southern_us,french
 nb,top300,48202,2,japanese,chinese
 nb,top300,29543,5,japanese,japanese
-nb,top300,48638,5,southern_us,southern_us
+nb,top300,48638,5,southern_us,brazilian
 nb,top300,33373,5,vietnamese,vietnamese
 nb,top300,37683,1,thai,moroccan
 nb,top300,33702,1,chinese,thai
@@ -27983,7 +27983,7 @@ nb,top300,367,1,moroccan,moroccan
 nb,top300,43109,2,indian,indian
 nb,top300,45960,1,japanese,japanese
 nb,top300,41371,4,southern_us,southern_us
-nb,top300,33075,5,indian,mexican
+nb,top300,33075,5,indian,brazilian
 nb,top300,21938,5,thai,thai
 nb,top300,40402,3,southern_us,southern_us
 nb,top300,22341,2,southern_us,southern_us
@@ -27995,7 +27995,7 @@ nb,top300,18456,4,korean,korean
 nb,top300,16739,2,southern_us,southern_us
 nb,top300,36332,1,spanish,italian
 nb,top300,30356,5,southern_us,italian
-nb,top300,25634,4,southern_us,french
+nb,top300,25634,4,southern_us,russian
 nb,top300,2253,2,indian,indian
 nb,top300,1624,2,british,british
 nb,top300,34131,1,cajun_creole,cajun_creole
@@ -28048,7 +28048,7 @@ nb,top300,7779,3,jamaican,british
 nb,top300,25203,4,chinese,chinese
 nb,top300,42520,2,indian,indian
 nb,top300,46337,5,korean,korean
-nb,top300,29486,4,chinese,russian
+nb,top300,29486,4,chinese,southern_us
 nb,top300,13311,5,greek,british
 nb,top300,21510,4,southern_us,southern_us
 nb,top300,32090,4,indian,italian
@@ -28063,7 +28063,7 @@ nb,top300,35642,3,southern_us,jamaican
 nb,top300,32217,4,southern_us,southern_us
 nb,top300,3765,1,indian,indian
 nb,top300,23230,3,southern_us,southern_us
-nb,top300,14917,3,southern_us,southern_us
+nb,top300,14917,3,southern_us,british
 nb,top300,302,5,french,french
 nb,top300,14126,5,vietnamese,filipino
 nb,top300,9396,5,southern_us,french
@@ -28113,9 +28113,9 @@ nb,top300,2835,2,southern_us,southern_us
 nb,top300,35817,5,southern_us,southern_us
 nb,top300,49288,2,southern_us,southern_us
 nb,top300,6062,5,french,french
-nb,top300,38864,4,vietnamese,thai
+nb,top300,38864,4,vietnamese,vietnamese
 nb,top300,19086,4,southern_us,southern_us
-nb,top300,2,5,french,russian
+nb,top300,2,5,french,southern_us
 nb,top300,46117,2,southern_us,southern_us
 nb,top300,14673,5,indian,indian
 nb,top300,4126,1,british,italian
@@ -28135,7 +28135,7 @@ nb,top300,4900,2,southern_us,southern_us
 nb,top300,44958,2,thai,thai
 nb,top300,18354,5,irish,southern_us
 nb,top300,20099,2,jamaican,italian
-nb,top300,41130,1,thai,chinese
+nb,top300,41130,1,thai,korean
 nb,top300,32573,4,thai,thai
 nb,top300,31423,2,russian,southern_us
 nb,top300,3046,1,southern_us,southern_us
@@ -28153,7 +28153,7 @@ nb,top300,43185,2,japanese,italian
 nb,top300,20707,1,southern_us,southern_us
 nb,top300,32997,2,southern_us,southern_us
 nb,top300,23002,5,vietnamese,chinese
-nb,top300,19932,3,japanese,chinese
+nb,top300,19932,3,japanese,japanese
 nb,top300,21769,5,indian,french
 nb,top300,200,4,southern_us,irish
 nb,top300,24113,2,vietnamese,thai
@@ -28184,7 +28184,7 @@ nb,top300,23930,5,thai,thai
 nb,top300,33757,2,indian,indian
 nb,top300,48072,2,irish,southern_us
 nb,top300,11144,3,british,southern_us
-nb,top300,2635,1,southern_us,southern_us
+nb,top300,2635,1,southern_us,japanese
 nb,top300,4694,2,southern_us,southern_us
 nb,top300,44941,2,filipino,filipino
 nb,top300,31334,1,southern_us,cajun_creole
@@ -28219,7 +28219,7 @@ nb,top300,25553,1,indian,indian
 nb,top300,38632,4,southern_us,indian
 nb,top300,28216,2,greek,italian
 nb,top300,37335,1,brazilian,mexican
-nb,top300,12027,5,russian,irish
+nb,top300,12027,5,russian,russian
 nb,top300,91,4,greek,french
 nb,top300,23503,4,southern_us,southern_us
 nb,top300,15330,4,greek,greek
@@ -28296,7 +28296,7 @@ nb,top300,12201,3,southern_us,italian
 nb,top300,38367,4,cajun_creole,cajun_creole
 nb,top300,14629,2,french,italian
 nb,top300,17500,3,french,french
-nb,top300,1422,1,southern_us,french
+nb,top300,1422,1,southern_us,british
 nb,top300,27231,5,korean,japanese
 nb,top300,23256,4,southern_us,italian
 nb,top300,13886,5,spanish,brazilian
@@ -28315,7 +28315,7 @@ nb,top300,4235,3,moroccan,southern_us
 nb,top300,48561,2,southern_us,southern_us
 nb,top300,28460,4,french,french
 nb,top300,37399,4,southern_us,southern_us
-nb,top300,38376,4,southern_us,southern_us
+nb,top300,38376,4,southern_us,british
 nb,top300,49433,3,spanish,southern_us
 nb,top300,47236,5,french,southern_us
 nb,top300,42915,4,southern_us,southern_us
@@ -28328,9 +28328,9 @@ nb,top300,44690,2,japanese,mexican
 nb,top300,49210,1,southern_us,spanish
 nb,top300,27511,5,chinese,chinese
 nb,top300,28580,3,southern_us,southern_us
-nb,top300,9933,1,irish,italian
+nb,top300,9933,1,irish,irish
 nb,top300,26768,4,irish,indian
-nb,top300,26816,4,french,southern_us
+nb,top300,26816,4,french,british
 nb,top300,34123,2,southern_us,southern_us
 nb,top300,23551,4,thai,thai
 nb,top300,3433,2,southern_us,southern_us
@@ -28358,11 +28358,11 @@ nb,top300,22613,4,japanese,french
 nb,top300,20183,1,filipino,filipino
 nb,top300,37320,2,french,southern_us
 nb,top300,48337,1,moroccan,moroccan
-nb,top300,7395,4,british,southern_us
+nb,top300,7395,4,british,irish
 nb,top300,24330,3,spanish,cajun_creole
 nb,top300,19676,5,chinese,chinese
 nb,top300,28399,3,southern_us,cajun_creole
-nb,top300,16433,2,southern_us,indian
+nb,top300,16433,2,southern_us,vietnamese
 nb,top300,38831,2,chinese,chinese
 nb,top300,3905,3,southern_us,southern_us
 nb,top300,3505,4,indian,moroccan
@@ -28391,8 +28391,8 @@ nb,top300,24235,5,southern_us,southern_us
 nb,top300,12833,1,southern_us,southern_us
 nb,top300,26763,3,southern_us,southern_us
 nb,top300,1946,2,southern_us,southern_us
-nb,top300,41227,3,filipino,southern_us
-nb,top300,12303,3,korean,chinese
+nb,top300,41227,3,filipino,british
+nb,top300,12303,3,korean,filipino
 nb,top300,37446,3,southern_us,southern_us
 nb,top300,18887,3,chinese,chinese
 nb,top300,3550,5,spanish,moroccan
@@ -28419,7 +28419,7 @@ nb,top300,7204,4,french,southern_us
 nb,top300,20273,5,southern_us,southern_us
 nb,top300,46396,1,southern_us,british
 nb,top300,19805,3,thai,thai
-nb,top300,32983,1,jamaican,british
+nb,top300,32983,1,jamaican,russian
 nb,top300,23153,5,british,southern_us
 nb,top300,37118,4,korean,chinese
 nb,top300,7198,5,chinese,chinese
@@ -28427,7 +28427,7 @@ nb,top300,49565,4,korean,korean
 nb,top300,10090,4,southern_us,southern_us
 nb,top300,5462,4,irish,russian
 nb,top300,33292,2,southern_us,southern_us
-nb,top300,2203,1,british,italian
+nb,top300,2203,1,british,british
 nb,top300,45110,1,southern_us,southern_us
 nb,top300,21913,5,southern_us,thai
 nb,top300,47937,3,southern_us,mexican
@@ -28563,7 +28563,7 @@ nb,top300,32912,5,southern_us,southern_us
 nb,top300,26365,4,spanish,british
 nb,top300,42277,4,jamaican,jamaican
 nb,top300,46001,2,southern_us,southern_us
-nb,top300,218,2,southern_us,southern_us
+nb,top300,218,2,southern_us,indian
 nb,top300,3246,5,cajun_creole,southern_us
 nb,top300,7158,2,greek,greek
 nb,top300,2342,3,french,french
@@ -28574,7 +28574,7 @@ nb,top300,23333,5,vietnamese,vietnamese
 nb,top300,2072,2,french,british
 nb,top300,17280,4,southern_us,southern_us
 nb,top300,14723,3,southern_us,southern_us
-nb,top300,32305,2,southern_us,southern_us
+nb,top300,32305,2,southern_us,british
 nb,top300,48289,1,southern_us,southern_us
 nb,top300,8095,1,southern_us,southern_us
 nb,top300,28887,5,cajun_creole,cajun_creole
@@ -28638,7 +28638,7 @@ nb,top300,12190,2,indian,indian
 nb,top300,39995,3,southern_us,cajun_creole
 nb,top300,5599,2,southern_us,southern_us
 nb,top300,20238,3,thai,thai
-nb,top300,34908,4,jamaican,mexican
+nb,top300,34908,4,jamaican,jamaican
 nb,top300,37009,1,filipino,filipino
 nb,top300,34810,1,french,french
 nb,top300,29104,4,southern_us,british
@@ -28686,7 +28686,7 @@ nb,top300,3900,3,southern_us,vietnamese
 nb,top300,6893,4,southern_us,southern_us
 nb,top300,38046,4,spanish,spanish
 nb,top300,46211,2,jamaican,southern_us
-nb,top300,3132,5,japanese,italian
+nb,top300,3132,5,japanese,french
 nb,top300,21862,1,indian,indian
 nb,top300,24,2,southern_us,southern_us
 nb,top300,19150,1,southern_us,southern_us
@@ -28735,14 +28735,14 @@ nb,top300,22929,5,thai,thai
 nb,top300,34132,4,spanish,greek
 nb,top300,190,2,southern_us,southern_us
 nb,top300,20378,1,chinese,chinese
-nb,top300,44777,3,british,southern_us
+nb,top300,44777,3,british,french
 nb,top300,43367,2,french,french
 nb,top300,31890,4,thai,southern_us
 nb,top300,41293,3,indian,indian
 nb,top300,18437,2,korean,chinese
 nb,top300,30738,4,japanese,japanese
 nb,top300,27360,2,chinese,korean
-nb,top300,26217,5,greek,italian
+nb,top300,26217,5,greek,greek
 nb,top300,44784,3,southern_us,southern_us
 nb,top300,8573,5,cajun_creole,cajun_creole
 nb,top300,5283,1,cajun_creole,french
@@ -28753,7 +28753,7 @@ nb,top300,33977,5,southern_us,southern_us
 nb,top300,21594,1,southern_us,southern_us
 nb,top300,44268,4,indian,indian
 nb,top300,17041,5,british,southern_us
-nb,top300,6159,4,japanese,korean
+nb,top300,6159,4,japanese,chinese
 nb,top300,40517,1,southern_us,cajun_creole
 nb,top300,28261,3,southern_us,greek
 nb,top300,40245,2,japanese,japanese
@@ -28824,7 +28824,7 @@ nb,top300,15694,4,southern_us,italian
 nb,top300,21918,4,southern_us,southern_us
 nb,top300,9793,1,southern_us,southern_us
 nb,top300,3948,3,chinese,chinese
-nb,top300,21965,2,spanish,italian
+nb,top300,21965,2,spanish,spanish
 nb,top300,1945,5,southern_us,italian
 nb,top300,46129,1,cajun_creole,cajun_creole
 nb,top300,29596,2,indian,japanese
@@ -28845,7 +28845,7 @@ nb,top300,8602,5,french,french
 nb,top300,22148,1,southern_us,southern_us
 nb,top300,20145,1,southern_us,southern_us
 nb,top300,20332,2,southern_us,french
-nb,top300,42460,4,chinese,southern_us
+nb,top300,42460,4,chinese,british
 nb,top300,19239,3,southern_us,southern_us
 nb,top300,12550,1,french,cajun_creole
 nb,top300,28587,4,french,southern_us
@@ -28853,7 +28853,7 @@ nb,top300,21613,4,filipino,italian
 nb,top300,38287,5,french,french
 nb,top300,25620,5,brazilian,brazilian
 nb,top300,30179,2,chinese,chinese
-nb,top300,2741,4,french,italian
+nb,top300,2741,4,french,spanish
 nb,top300,22023,4,southern_us,mexican
 nb,top300,41261,4,japanese,japanese
 nb,top300,44997,5,southern_us,southern_us
@@ -28902,7 +28902,7 @@ nb,top300,34352,1,southern_us,cajun_creole
 nb,top300,11684,3,filipino,filipino
 nb,top300,19466,2,jamaican,jamaican
 nb,top300,44698,2,southern_us,cajun_creole
-nb,top300,40623,2,indian,southern_us
+nb,top300,40623,2,indian,brazilian
 nb,top300,12855,5,southern_us,southern_us
 nb,top300,28238,4,jamaican,filipino
 nb,top300,23857,4,cajun_creole,cajun_creole
@@ -29134,7 +29134,7 @@ nb,top300,44735,3,southern_us,southern_us
 nb,top300,23131,2,southern_us,italian
 nb,top300,26731,3,southern_us,southern_us
 nb,top300,49198,2,southern_us,cajun_creole
-nb,top300,42694,3,indian,british
+nb,top300,42694,3,indian,russian
 nb,top300,12045,2,southern_us,russian
 nb,top300,20515,3,southern_us,cajun_creole
 nb,top300,4952,2,indian,southern_us
@@ -29157,7 +29157,7 @@ nb,top300,49300,5,chinese,chinese
 nb,top300,259,2,japanese,chinese
 nb,top300,8712,2,southern_us,italian
 nb,top300,46108,4,french,french
-nb,top300,34448,1,chinese,japanese
+nb,top300,34448,1,chinese,korean
 nb,top300,16646,1,japanese,chinese
 nb,top300,46903,3,southern_us,southern_us
 nb,top300,7282,4,french,french
@@ -29216,7 +29216,7 @@ nb,top300,40785,1,southern_us,southern_us
 nb,top300,2495,2,indian,indian
 nb,top300,33413,4,southern_us,southern_us
 nb,top300,44701,3,southern_us,southern_us
-nb,top300,10742,3,russian,southern_us
+nb,top300,10742,3,russian,british
 nb,top300,36319,1,southern_us,southern_us
 nb,top300,48155,1,cajun_creole,french
 nb,top300,38482,1,southern_us,southern_us
@@ -29229,9 +29229,9 @@ nb,top300,12012,5,moroccan,moroccan
 nb,top300,12127,4,southern_us,southern_us
 nb,top300,19224,2,southern_us,southern_us
 nb,top300,23351,2,russian,russian
-nb,top300,47271,4,southern_us,chinese
+nb,top300,47271,4,southern_us,cajun_creole
 nb,top300,31852,1,southern_us,cajun_creole
-nb,top300,1765,1,brazilian,southern_us
+nb,top300,1765,1,brazilian,british
 nb,top300,23184,3,cajun_creole,cajun_creole
 nb,top300,28127,3,southern_us,mexican
 nb,top300,25331,4,thai,chinese
@@ -29377,7 +29377,7 @@ nb,top300,5860,4,japanese,italian
 nb,top300,24789,4,french,french
 nb,top300,16392,3,southern_us,southern_us
 nb,top300,8800,2,indian,indian
-nb,top300,31402,2,chinese,french
+nb,top300,31402,2,chinese,indian
 nb,top300,35403,3,southern_us,southern_us
 nb,top300,4813,5,greek,french
 nb,top300,32278,5,southern_us,southern_us
@@ -29404,7 +29404,7 @@ nb,top300,24713,5,chinese,chinese
 nb,top300,47020,5,southern_us,southern_us
 nb,top300,9582,2,southern_us,southern_us
 nb,top300,5871,1,southern_us,southern_us
-nb,top300,18071,1,southern_us,italian
+nb,top300,18071,1,southern_us,cajun_creole
 nb,top300,29907,3,southern_us,spanish
 nb,top300,12265,5,thai,thai
 nb,top300,8183,5,korean,korean
@@ -29559,7 +29559,7 @@ nb,top300,11290,5,greek,italian
 nb,top300,45044,3,southern_us,southern_us
 nb,top300,1093,3,vietnamese,thai
 nb,top300,45048,2,southern_us,southern_us
-nb,top300,3421,2,british,southern_us
+nb,top300,3421,2,british,british
 nb,top300,19333,5,thai,thai
 nb,top300,12007,5,spanish,spanish
 nb,top300,43880,3,chinese,chinese
@@ -29583,18 +29583,18 @@ nb,top300,49436,5,french,italian
 nb,top300,41816,4,southern_us,italian
 nb,top300,29452,1,french,british
 nb,top300,25979,5,french,italian
-nb,top300,7082,5,filipino,filipino
+nb,top300,7082,5,filipino,brazilian
 nb,top300,42613,2,british,southern_us
-nb,top300,8544,5,southern_us,cajun_creole
+nb,top300,8544,5,southern_us,mexican
 nb,top300,44645,1,southern_us,southern_us
 nb,top300,3874,5,indian,indian
 nb,top300,6334,5,southern_us,southern_us
 nb,top300,1855,5,chinese,chinese
 nb,top300,6859,3,moroccan,southern_us
-nb,top300,15935,2,southern_us,french
+nb,top300,15935,2,southern_us,chinese
 nb,top300,13186,5,southern_us,southern_us
 nb,top300,48673,4,southern_us,southern_us
-nb,top300,35977,3,japanese,southern_us
+nb,top300,35977,3,japanese,british
 nb,top300,15198,1,cajun_creole,cajun_creole
 nb,top300,12088,1,jamaican,jamaican
 nb,top300,22151,2,southern_us,southern_us
@@ -29628,12 +29628,12 @@ nb,top300,17896,4,southern_us,southern_us
 nb,top300,22317,5,korean,korean
 nb,top300,8322,1,southern_us,italian
 nb,top300,20064,1,southern_us,southern_us
-nb,top300,6287,5,thai,chinese
+nb,top300,6287,5,thai,thai
 nb,top300,4071,1,southern_us,southern_us
 nb,top300,9563,2,southern_us,spanish
 nb,top300,46594,1,japanese,irish
 nb,top300,19489,2,korean,korean
-nb,top300,28917,3,japanese,japanese
+nb,top300,28917,3,japanese,korean
 nb,top300,16922,2,thai,indian
 nb,top300,12428,2,southern_us,italian
 nb,top300,7481,4,russian,southern_us
@@ -29768,7 +29768,7 @@ nb,top300,8726,2,indian,indian
 nb,top300,102,4,filipino,filipino
 nb,top300,32766,1,moroccan,southern_us
 nb,top300,10940,3,irish,southern_us
-nb,top300,20288,4,southern_us,southern_us
+nb,top300,20288,4,southern_us,british
 nb,top300,27576,3,southern_us,southern_us
 nb,top300,23967,1,french,british
 nb,top300,30122,5,moroccan,moroccan
@@ -29894,7 +29894,7 @@ nb,top300,12381,1,irish,southern_us
 nb,top300,32131,5,southern_us,irish
 nb,top300,41975,5,indian,italian
 nb,top300,27442,3,japanese,japanese
-nb,top300,8033,4,southern_us,southern_us
+nb,top300,8033,4,southern_us,british
 nb,top300,19223,3,southern_us,southern_us
 nb,top300,26960,1,southern_us,jamaican
 nb,top300,20556,2,jamaican,jamaican
@@ -30165,7 +30165,7 @@ nb,top300,21553,2,cajun_creole,cajun_creole
 nb,top300,10806,4,french,italian
 nb,top300,47500,4,filipino,filipino
 nb,top300,25526,5,irish,southern_us
-nb,top300,18067,5,southern_us,southern_us
+nb,top300,18067,5,southern_us,british
 nb,top300,14990,3,thai,vietnamese
 nb,top300,38120,1,southern_us,russian
 nb,top300,3125,2,thai,thai
@@ -30204,7 +30204,7 @@ nb,top300,11431,4,vietnamese,filipino
 nb,top300,27294,5,southern_us,italian
 nb,top300,27899,2,french,italian
 nb,top300,48169,1,greek,italian
-nb,top300,5822,3,russian,russian
+nb,top300,5822,3,russian,filipino
 nb,top300,40144,4,southern_us,southern_us
 nb,top300,6428,2,southern_us,southern_us
 nb,top300,44904,4,spanish,french
@@ -30220,7 +30220,7 @@ nb,top300,11956,4,cajun_creole,southern_us
 nb,top300,12416,5,japanese,chinese
 nb,top300,20946,2,brazilian,brazilian
 nb,top300,40753,3,cajun_creole,cajun_creole
-nb,top300,37403,5,thai,vietnamese
+nb,top300,37403,5,thai,thai
 nb,top300,31104,5,indian,indian
 nb,top300,14535,1,chinese,chinese
 nb,top300,20125,1,indian,indian
@@ -30240,7 +30240,7 @@ nb,top300,40267,4,southern_us,southern_us
 nb,top300,15389,2,spanish,spanish
 nb,top300,31743,2,southern_us,southern_us
 nb,top300,7269,5,indian,indian
-nb,top300,22521,1,french,southern_us
+nb,top300,22521,1,french,french
 nb,top300,14829,5,spanish,italian
 nb,top300,10593,5,southern_us,southern_us
 nb,top300,2847,5,chinese,chinese
@@ -30309,7 +30309,7 @@ nb,top300,24386,1,thai,greek
 nb,top300,48205,2,greek,italian
 nb,top300,17192,2,southern_us,southern_us
 nb,top300,42101,2,chinese,filipino
-nb,top300,2822,4,southern_us,southern_us
+nb,top300,2822,4,southern_us,filipino
 nb,top300,41755,3,southern_us,vietnamese
 nb,top300,38726,1,southern_us,southern_us
 nb,top300,11607,4,japanese,southern_us
@@ -30354,7 +30354,7 @@ nb,top300,7242,5,greek,italian
 nb,top300,11717,1,southern_us,southern_us
 nb,top300,20483,5,southern_us,southern_us
 nb,top300,12526,3,chinese,chinese
-nb,top300,18462,4,thai,filipino
+nb,top300,18462,4,thai,jamaican
 nb,top300,917,3,southern_us,southern_us
 nb,top300,14873,3,french,southern_us
 nb,top300,45847,4,japanese,japanese
@@ -30502,7 +30502,7 @@ nb,top300,38300,2,southern_us,mexican
 nb,top300,45959,5,southern_us,southern_us
 nb,top300,16421,4,thai,thai
 nb,top300,33622,4,french,french
-nb,top300,44995,3,southern_us,southern_us
+nb,top300,44995,3,southern_us,brazilian
 nb,top300,28331,2,french,italian
 nb,top300,33432,4,russian,mexican
 nb,top300,43080,3,french,french
@@ -30561,7 +30561,7 @@ nb,top300,29243,1,french,italian
 nb,top300,14583,2,indian,indian
 nb,top300,24628,2,southern_us,french
 nb,top300,11601,1,southern_us,southern_us
-nb,top300,2145,5,vietnamese,thai
+nb,top300,2145,5,vietnamese,vietnamese
 nb,top300,20779,2,cajun_creole,cajun_creole
 nb,top300,22922,5,southern_us,southern_us
 nb,top300,31747,5,cajun_creole,cajun_creole
@@ -30645,7 +30645,7 @@ nb,top300,13592,4,cajun_creole,southern_us
 nb,top300,7696,4,chinese,chinese
 nb,top300,2230,3,chinese,chinese
 nb,top300,10008,5,chinese,chinese
-nb,top300,24544,3,russian,southern_us
+nb,top300,24544,3,russian,japanese
 nb,top300,24378,5,russian,southern_us
 nb,top300,20003,1,southern_us,italian
 nb,top300,14801,2,southern_us,southern_us
@@ -30657,7 +30657,7 @@ nb,top300,29162,4,chinese,southern_us
 nb,top300,35328,5,southern_us,cajun_creole
 nb,top300,46210,4,japanese,southern_us
 nb,top300,10342,2,southern_us,southern_us
-nb,top300,22851,5,southern_us,british
+nb,top300,22851,5,southern_us,irish
 nb,top300,33436,5,brazilian,filipino
 nb,top300,2788,2,russian,russian
 nb,top300,29059,3,southern_us,mexican
@@ -30753,16 +30753,16 @@ nb,top300,16707,1,greek,greek
 nb,top300,5747,5,indian,indian
 nb,top300,25174,4,cajun_creole,cajun_creole
 nb,top300,19337,1,cajun_creole,russian
-nb,top300,20115,5,southern_us,french
+nb,top300,20115,5,southern_us,italian
 nb,top300,38888,4,southern_us,french
-nb,top300,30051,4,southern_us,indian
+nb,top300,30051,4,southern_us,thai
 nb,top300,36939,5,cajun_creole,southern_us
 nb,top300,12113,2,chinese,chinese
 nb,top300,6299,5,cajun_creole,cajun_creole
 nb,top300,38791,1,southern_us,southern_us
 nb,top300,6135,4,southern_us,italian
 nb,top300,10215,5,thai,chinese
-nb,top300,9441,1,southern_us,southern_us
+nb,top300,9441,1,southern_us,jamaican
 nb,top300,18057,2,southern_us,southern_us
 nb,top300,42302,1,southern_us,french
 nb,top300,30547,3,southern_us,southern_us
@@ -30770,7 +30770,7 @@ nb,top300,8598,4,indian,indian
 nb,top300,1019,4,indian,indian
 nb,top300,15769,4,chinese,chinese
 nb,top300,25025,4,japanese,japanese
-nb,top300,35467,2,southern_us,moroccan
+nb,top300,35467,2,southern_us,indian
 nb,top300,44279,4,southern_us,southern_us
 nb,top300,22111,3,chinese,chinese
 nb,top300,5610,4,indian,indian
@@ -30866,7 +30866,7 @@ nb,top300,30266,4,japanese,chinese
 nb,top300,28572,2,southern_us,southern_us
 nb,top300,45319,3,southern_us,southern_us
 nb,top300,16914,5,southern_us,french
-nb,top300,30498,4,french,southern_us
+nb,top300,30498,4,french,british
 nb,top300,41540,1,spanish,italian
 nb,top300,28009,2,chinese,chinese
 nb,top300,32880,5,southern_us,southern_us
@@ -30960,7 +30960,7 @@ nb,top300,15813,4,jamaican,jamaican
 nb,top300,23764,5,southern_us,southern_us
 nb,top300,40973,4,moroccan,moroccan
 nb,top300,33456,2,french,french
-nb,top300,16125,3,indian,indian
+nb,top300,16125,3,indian,moroccan
 nb,top300,24687,2,thai,thai
 nb,top300,29065,3,southern_us,southern_us
 nb,top300,19701,3,thai,thai
@@ -30987,7 +30987,7 @@ nb,top300,19054,4,southern_us,italian
 nb,top300,24642,1,southern_us,thai
 nb,top300,33127,2,southern_us,southern_us
 nb,top300,26907,4,greek,greek
-nb,top300,37330,3,southern_us,southern_us
+nb,top300,37330,3,southern_us,russian
 nb,top300,27092,2,moroccan,moroccan
 nb,top300,28446,3,southern_us,italian
 nb,top300,46107,4,chinese,chinese
@@ -31036,7 +31036,7 @@ nb,top300,45092,5,british,southern_us
 nb,top300,46238,5,indian,indian
 nb,top300,31689,5,chinese,chinese
 nb,top300,14975,4,southern_us,southern_us
-nb,top300,10890,2,british,southern_us
+nb,top300,10890,2,british,brazilian
 nb,top300,3522,1,southern_us,french
 nb,top300,35915,1,indian,indian
 nb,top300,14745,4,southern_us,cajun_creole
@@ -31099,7 +31099,7 @@ nb,top300,31062,2,greek,greek
 nb,top300,33141,3,irish,filipino
 nb,top300,48583,1,chinese,chinese
 nb,top300,9777,2,southern_us,southern_us
-nb,top300,38449,4,southern_us,southern_us
+nb,top300,38449,4,southern_us,british
 nb,top300,15659,4,thai,thai
 nb,top300,17803,2,cajun_creole,spanish
 nb,top300,33572,4,southern_us,southern_us
@@ -31134,7 +31134,7 @@ nb,top300,30458,2,southern_us,cajun_creole
 nb,top300,41756,1,french,french
 nb,top300,3425,4,southern_us,cajun_creole
 nb,top300,5903,2,southern_us,southern_us
-nb,top300,26147,4,chinese,chinese
+nb,top300,26147,4,chinese,filipino
 nb,top300,1151,2,southern_us,french
 nb,top300,3334,3,japanese,indian
 nb,top300,28123,2,chinese,korean
@@ -31235,7 +31235,7 @@ nb,top300,47072,1,japanese,southern_us
 nb,top300,3479,1,spanish,mexican
 nb,top300,17899,5,indian,indian
 nb,top300,11964,3,filipino,filipino
-nb,top300,24009,4,irish,italian
+nb,top300,24009,4,irish,french
 nb,top300,42131,3,japanese,italian
 nb,top300,8009,1,vietnamese,vietnamese
 nb,top300,23797,1,chinese,japanese
@@ -31284,7 +31284,7 @@ nb,top300,30467,2,indian,indian
 nb,top300,19356,4,indian,indian
 nb,top300,14895,4,french,french
 nb,top300,18781,2,french,italian
-nb,top300,17701,3,irish,southern_us
+nb,top300,17701,3,irish,irish
 nb,top300,17002,2,japanese,japanese
 nb,top300,18438,2,southern_us,italian
 nb,top300,47991,3,thai,thai
@@ -31326,7 +31326,7 @@ nb,top300,36709,2,greek,greek
 nb,top300,32200,2,irish,french
 nb,top300,27852,3,southern_us,southern_us
 nb,top300,272,1,british,jamaican
-nb,top300,5359,4,filipino,southern_us
+nb,top300,5359,4,filipino,thai
 nb,top300,9078,4,southern_us,southern_us
 nb,top300,26650,5,moroccan,moroccan
 nb,top300,15200,5,southern_us,southern_us
@@ -31366,7 +31366,7 @@ nb,top300,16781,4,indian,southern_us
 nb,top300,3149,4,southern_us,italian
 nb,top300,7088,5,japanese,chinese
 nb,top300,35268,5,southern_us,italian
-nb,top300,46178,2,southern_us,southern_us
+nb,top300,46178,2,southern_us,brazilian
 nb,top300,5789,2,southern_us,italian
 nb,top300,14454,4,southern_us,cajun_creole
 nb,top300,20437,2,cajun_creole,cajun_creole
@@ -31396,7 +31396,7 @@ nb,top300,1613,2,cajun_creole,southern_us
 nb,top300,38357,4,moroccan,moroccan
 nb,top300,41444,3,thai,southern_us
 nb,top300,6652,4,southern_us,mexican
-nb,top300,5151,1,southern_us,southern_us
+nb,top300,5151,1,southern_us,chinese
 nb,top300,48901,2,southern_us,southern_us
 nb,top300,49159,1,indian,indian
 nb,top300,10832,2,thai,mexican
@@ -31412,14 +31412,14 @@ nb,top300,17685,2,cajun_creole,cajun_creole
 nb,top300,41351,5,japanese,japanese
 nb,top300,31243,3,indian,indian
 nb,top300,7906,3,korean,korean
-nb,top300,20806,2,filipino,chinese
+nb,top300,20806,2,filipino,filipino
 nb,top300,43180,5,indian,indian
 nb,top300,10542,2,cajun_creole,cajun_creole
 nb,top300,34232,2,korean,korean
 nb,top300,32297,5,southern_us,southern_us
 nb,top300,35821,4,chinese,chinese
 nb,top300,25062,5,chinese,chinese
-nb,top300,48338,5,southern_us,southern_us
+nb,top300,48338,5,southern_us,irish
 nb,top300,13565,4,southern_us,cajun_creole
 nb,top300,39731,4,british,southern_us
 nb,top300,28410,2,southern_us,southern_us
@@ -31443,7 +31443,7 @@ nb,top300,24726,1,chinese,chinese
 nb,top300,39692,2,southern_us,southern_us
 nb,top300,19399,2,vietnamese,thai
 nb,top300,14943,5,indian,thai
-nb,top300,20522,4,southern_us,southern_us
+nb,top300,20522,4,southern_us,british
 nb,top300,7654,2,russian,french
 nb,top300,8273,3,indian,indian
 nb,top300,37011,3,irish,french
@@ -31523,7 +31523,7 @@ nb,top300,35465,2,southern_us,southern_us
 nb,top300,2917,3,greek,greek
 nb,top300,15192,3,southern_us,french
 nb,top300,12618,4,southern_us,mexican
-nb,top300,1004,1,vietnamese,southern_us
+nb,top300,1004,1,vietnamese,brazilian
 nb,top300,28566,2,southern_us,british
 nb,top300,26322,3,moroccan,moroccan
 nb,top300,13069,3,thai,vietnamese
@@ -31555,10 +31555,10 @@ nb,top300,4030,2,spanish,italian
 nb,top300,34789,2,southern_us,southern_us
 nb,top300,47442,2,southern_us,mexican
 nb,top300,46782,1,southern_us,southern_us
-nb,top300,28960,1,spanish,italian
+nb,top300,28960,1,spanish,spanish
 nb,top300,12358,3,korean,thai
 nb,top300,7135,2,greek,italian
-nb,top300,24847,5,spanish,italian
+nb,top300,24847,5,spanish,spanish
 nb,top300,14077,1,southern_us,southern_us
 nb,top300,928,4,cajun_creole,cajun_creole
 nb,top300,1419,3,japanese,japanese
@@ -31572,7 +31572,7 @@ nb,top300,7106,1,southern_us,southern_us
 nb,top300,7492,3,chinese,vietnamese
 nb,top300,42962,2,indian,indian
 nb,top300,11039,2,chinese,chinese
-nb,top300,45275,2,indian,moroccan
+nb,top300,45275,2,indian,indian
 nb,top300,14405,2,chinese,jamaican
 nb,top300,30126,4,southern_us,southern_us
 nb,top300,24372,4,greek,greek
@@ -31611,7 +31611,7 @@ nb,top300,39936,3,southern_us,southern_us
 nb,top300,44584,2,southern_us,italian
 nb,top300,7511,5,southern_us,mexican
 nb,top300,11781,5,chinese,filipino
-nb,top300,30920,2,korean,chinese
+nb,top300,30920,2,korean,korean
 nb,top300,40510,2,thai,thai
 nb,top300,31650,1,british,filipino
 nb,top300,26233,5,southern_us,southern_us
@@ -31643,7 +31643,7 @@ nb,top300,9144,2,french,southern_us
 nb,top300,42474,4,french,french
 nb,top300,33821,1,jamaican,brazilian
 nb,top300,5703,5,southern_us,southern_us
-nb,top300,23186,1,thai,indian
+nb,top300,23186,1,thai,thai
 nb,top300,36556,5,southern_us,southern_us
 nb,top300,48307,2,chinese,chinese
 nb,top300,7651,1,southern_us,cajun_creole
@@ -31711,15 +31711,15 @@ nb,top300,4055,4,southern_us,italian
 nb,top300,34836,3,indian,indian
 nb,top300,21173,5,southern_us,french
 nb,top300,2587,3,southern_us,southern_us
-nb,top300,43365,2,southern_us,southern_us
-nb,top300,4486,1,russian,southern_us
+nb,top300,43365,2,southern_us,vietnamese
+nb,top300,4486,1,russian,french
 nb,top300,9317,4,southern_us,southern_us
 nb,top300,17801,5,spanish,greek
 nb,top300,28659,4,southern_us,mexican
 nb,top300,48657,4,chinese,chinese
 nb,top300,48557,1,southern_us,southern_us
 nb,top300,5149,4,southern_us,southern_us
-nb,top300,2551,5,brazilian,mexican
+nb,top300,2551,5,brazilian,thai
 nb,top300,35419,2,french,french
 nb,top300,17535,2,southern_us,french
 nb,top300,39854,4,southern_us,mexican
@@ -31785,7 +31785,7 @@ nb,top300,46499,3,chinese,korean
 nb,top300,41588,1,irish,russian
 nb,top300,37510,5,southern_us,cajun_creole
 nb,top300,1832,4,southern_us,southern_us
-nb,top300,18666,4,moroccan,greek
+nb,top300,18666,4,moroccan,mexican
 nb,top300,45996,3,southern_us,cajun_creole
 nb,top300,42222,1,southern_us,southern_us
 nb,top300,1782,1,southern_us,southern_us

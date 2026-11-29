@@ -1,2 +1,2 @@
 model,variant,owner,package,package_version,settings,n_features,cv_seconds,fit_seconds,predict_seconds,threads,r_version,date,notes
-nb,top300,Teagan Tobias,naivebayes,1.0.0,"Bernoulli, laplace = 0.5",300,0.7,0,0.05,1,4.6.1,2026-11-25,n_ingredients dropped (Bernoulli model needs 0/1 inputs)
+nb,top300,Teagan Tobias,naivebayes,1.0.0,"Bernoulli, laplace = 0.1",300,2.1,0,0.06,1,4.5.3,2026-11-28,n_ingredients dropped (Bernoulli model needs 0/1 inputs)
