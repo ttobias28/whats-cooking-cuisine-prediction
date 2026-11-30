@@ -9,7 +9,7 @@
 # test score is looked at. Test scores are computed here, once, and are not
 # used to choose or retune anything.
 #
-# Output: results/summary_metrics.csv          one row per model: CV and test metrics, settings, runtimes
+# Output: results/summary_metrics.csv          one row per model (plus an always-most-common-cuisine baseline): CV and test metrics, settings, runtimes
 #         results/per_class_test.csv           test precision, recall and F1 for each cuisine and model
 #         results/mcnemar_tests.csv            McNemar test for every pair of models (Holm-adjusted)
 #         results/confusion_<model>_<variant>.csv   test confusion matrix of the chosen model
@@ -106,7 +106,31 @@ summary_metrics <- runs %>%
   mutate(chosen_by_cv = row_number() == 1)
 
 chosen <- filter(summary_metrics, chosen_by_cv)
-write_csv(select(summary_metrics, -run), "results/summary_metrics.csv")
+
+# Baseline for reference: always predict the most common cuisine in the training
+# set (the CV files hold the training recipes). It is added to the summary table
+# only, not to the figures or McNemar tests, and is never the chosen model.
+train_truth <- distinct(cv, id, fold, truth)
+majority <- names(which.max(table(train_truth$truth)))
+test_truth <- distinct(test, id, truth)
+baseline_cv <- train_truth %>%
+  group_by(fold) %>%
+  summarise(acc = mean(truth == majority), f1 = macro_f1(truth, rep(majority, n()), classes), .groups = "drop")
+baseline_ci <- binom.test(sum(test_truth$truth == majority), nrow(test_truth))$conf.int
+baseline <- tibble(
+  model = "baseline", variant = "none", run = "baseline",
+  label = sprintf("Always %s (baseline)", str_to_title(pretty_cuisine(majority))),
+  cv_accuracy = mean(baseline_cv$acc), cv_accuracy_sd = sd(baseline_cv$acc), cv_macro_f1 = mean(baseline_cv$f1),
+  test_accuracy = mean(test_truth$truth == majority),
+  test_acc_low = baseline_ci[1], test_acc_high = baseline_ci[2],
+  test_macro_recall = macro_recall(test_truth$truth, rep(majority, nrow(test_truth))),
+  test_macro_f1 = macro_f1(test_truth$truth, rep(majority, nrow(test_truth)), classes),
+  test_kappa = cohen_kappa(test_truth$truth, rep(majority, nrow(test_truth))),
+  settings = sprintf("always predicts %s, the most common training cuisine", majority),
+  n_features = 0L, chosen_by_cv = FALSE)
+
+summary_with_baseline <- bind_rows(summary_metrics, baseline)
+write_csv(select(summary_with_baseline, -run), "results/summary_metrics.csv")
 
 # precision, recall and F1 for each cuisine on the test set
 per_class <- test %>%
@@ -227,7 +251,7 @@ ggsave("figures/fig7_confusion_matrix.png", p7, width = 9, height = 8, dpi = 300
 
 pct <- function(x) sprintf("%.1f%%", 100 * x)
 cat(sprintf("\nChosen model (highest CV accuracy): %s, %s\n\n", chosen$label, chosen$settings))
-summary_metrics %>%
+summary_with_baseline %>%
   transmute(model = label, cv_acc = pct(cv_accuracy), cv_sd = pct(cv_accuracy_sd),
             test_acc = pct(test_accuracy),
             test_95ci = sprintf("%s-%s", pct(test_acc_low), pct(test_acc_high)),

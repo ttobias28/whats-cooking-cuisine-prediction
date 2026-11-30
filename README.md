@@ -26,7 +26,7 @@ your-project-folder/
 
 ## Cleaning the data
 `01_clean_data.R`:
-1. Splits the data 80/20 into training and test sets, stratified by cuisine (seed `3220`), right after loading and before any step that learns from the data.
+1. Splits the data 80/20 into training and test sets, stratified by cuisine (seed `3220`), right after loading and before any step that learns from the data. With `rsample`'s default `pool = 0.1`, only cuisines above 10% of recipes (Italian, Mexican, Southern US) are their own strata; the other 17 are assigned to those strata at random, so their shares can vary slightly between sets.
 2. Splits each recipe into one row per ingredient.
 3. Cleans ingredient names (lowercase; removes symbols, accents, punctuation, numbers, and text in parentheses) and removes duplicates within a recipe.
 4. Ranks ingredients by how many **training** recipes use them, so the test set has no influence on which features exist.
@@ -46,7 +46,7 @@ Every version has the same recipes in the same row order, so the CV folds work f
 `02_eda.R` prints summary statistics and saves the four EDA figures (`fig1` to `fig4`) to `figures/`.
 
 ## Modeling
-`03_setup_modeling.R` creates the 5 cross-validation folds every model is tuned on (stratified by cuisine, seed `3220`) and saves them to `data/processed/fold_ids.rds` (and the `rsample` object to `folds.rds`).
+`03_setup_modeling.R` creates the 5 cross-validation folds every model is tuned on (stratified by cuisine the same way, seed `3220`) and saves them to `data/processed/fold_ids.rds` (and the `rsample` object to `folds.rds`).
 
 `helpers.R` holds the shared functions: `load_split()` loads a feature set with the folds, `make_x()` builds the predictor matrix, and `save_results()` checks and saves each model's results.
 
