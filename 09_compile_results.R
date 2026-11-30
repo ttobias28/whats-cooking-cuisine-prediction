@@ -61,6 +61,15 @@ runs <- runs %>% mutate(label = if (multi_variant) sprintf("%s (%s)", MODEL_LABE
                         else unname(MODEL_LABELS[model]))
 pretty_cuisine <- function(x) str_replace_all(x, "_", " ")
 
+# Rounds numbers only when saving; all calculations keep full precision.
+# Metrics get 4 decimals; p-values keep 3 significant digits (rounding would turn
+# the tiny ones into 0); runtimes are left as recorded in the info files.
+round_for_csv <- function(df) {
+  df %>%
+    mutate(across(where(is.double) & !any_of(c("p_value", "p_holm")) & !ends_with("_seconds"), ~ round(.x, 4)),
+           across(any_of(c("p_value", "p_holm")), ~ signif(.x, 3)))
+}
+
 # ---- Metrics ---------------------------------------------------------------
 
 # share of each cuisine's recipes predicted correctly, averaged over the cuisines
@@ -130,7 +139,7 @@ baseline <- tibble(
   n_features = 0L, chosen_by_cv = FALSE)
 
 summary_with_baseline <- bind_rows(summary_metrics, baseline)
-write_csv(select(summary_with_baseline, -run), "results/summary_metrics.csv")
+write_csv(round_for_csv(select(summary_with_baseline, -run)), "results/summary_metrics.csv")
 
 # precision, recall and F1 for each cuisine on the test set
 per_class <- test %>%
@@ -146,7 +155,7 @@ per_class <- test %>%
     })
   }) %>%
   ungroup()
-write_csv(per_class, "results/per_class_test.csv")
+write_csv(round_for_csv(per_class), "results/per_class_test.csv")
 
 # ---- McNemar tests on the test set ----------------------------------------
 # For each pair of models, compares the recipes that exactly one of them gets right.
@@ -169,7 +178,7 @@ mcnemar <- combn(summary_metrics$run, 2, simplify = FALSE) %>%
   }) %>%
   mutate(p_holm = p.adjust(p_value, method = "holm"),
          significant = p_holm < 0.05)
-write_csv(mcnemar, "results/mcnemar_tests.csv")
+write_csv(round_for_csv(mcnemar), "results/mcnemar_tests.csv")
 
 # ---- Confusion matrix of the chosen model ---------------------------------
 
