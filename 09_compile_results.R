@@ -63,6 +63,11 @@ pretty_cuisine <- function(x) str_replace_all(x, "_", " ")
 
 # ---- Metrics ---------------------------------------------------------------
 
+# share of each cuisine's recipes predicted correctly, averaged over the cuisines
+macro_recall <- function(truth, pred) {
+  mean(map_dbl(classes, ~ mean(pred[truth == .x] == .x)))
+}
+
 cohen_kappa <- function(truth, pred) {
   tab <- table(factor(truth, classes), factor(pred, classes))
   n <- sum(tab)
@@ -78,13 +83,14 @@ cv_metrics <- cv %>%
   group_by(model, variant) %>%
   summarise(cv_accuracy = mean(acc), cv_accuracy_sd = sd(acc), cv_macro_f1 = mean(f1), .groups = "drop")
 
-# Test: accuracy with an exact 95% confidence interval, macro F1, Cohen's kappa
+# Test: accuracy with an exact 95% confidence interval, macro recall, macro F1, Cohen's kappa
 test_metrics <- test %>%
   group_by(model, variant) %>%
   summarise(n_correct = sum(pred == truth),
             test_accuracy = mean(pred == truth),
             test_acc_low  = binom.test(n_correct, n())$conf.int[1],
             test_acc_high = binom.test(n_correct, n())$conf.int[2],
+            test_macro_recall = macro_recall(truth, pred),
             test_macro_f1 = macro_f1(truth, pred, classes),
             test_kappa    = cohen_kappa(truth, pred),
             .groups = "drop") %>%
@@ -225,6 +231,7 @@ summary_metrics %>%
   transmute(model = label, cv_acc = pct(cv_accuracy), cv_sd = pct(cv_accuracy_sd),
             test_acc = pct(test_accuracy),
             test_95ci = sprintf("%s-%s", pct(test_acc_low), pct(test_acc_high)),
+            test_macro_recall = round(test_macro_recall, 3),
             test_macro_f1 = round(test_macro_f1, 3), test_kappa = round(test_kappa, 3)) %>%
   print(n = Inf, width = Inf)
 
